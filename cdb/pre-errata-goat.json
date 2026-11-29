@@ -764,8 +764,8 @@
   "alias": 74153887,
   "name_en": "Dark Scorpion - Meanae the Thorn",
   "name_es": "Escorpión Oscuro - Meanae la Espina",
-  "desc_en": "When this card inflicts Battle Damage to your opponent's Life Points, you can select and activate 1 of the following effects:",
-  "desc_es": "Cuando esta carta inflige Daño de Batalla a los Life Points de tu adversario, puedes seleccionar y activar 1 de los siguientes efectos:"
+  "desc_en": "When this card inflicts Battle Damage to your opponent's Life Points, you can select and activate 1 of the following effects:\n● Add 1 card that includes \"Dark Scorpion\" in its card name, or is named \"Cliff the Trap Remover\", from your Deck to your hand.\n● Add 1 card that includes \"Dark Scorpion\" in its card name, or is named \"Cliff the Trap Remover\", from your Graveyard to your hand.",
+  "desc_es": "Cuando esta carta inflige Daño de Batalla a los Life Points de tu adversario, puedes seleccionar y activar 1 de los siguientes efectos:\n● Añade a tu mano 1 carta de tu Deck que incluya \"Escorpión Oscuro\" en su nombre, o que se llame \"Cliff el Quita Trampas\".\n● Añade a tu mano 1 carta de tu Cementerio que incluya \"Escorpión Oscuro\" en su nombre, o que se llame \"Cliff el Quita Trampas\"."
  },
  {
   "code": 504700139,
@@ -900,8 +900,8 @@
   "alias": 42386471,
   "name_en": "Toon Gemini Elf",
   "name_es": "Elfo Géminis Toon",
-  "desc_en": "Cannot attack the turn it is Summoned. If \"Toon World\" on the field is destroyed, destroy this card. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: Discard 1 random card from your opponent's hand.",
-  "desc_es": "No puede atacar en el turno en el que es Invocada. Si \"Mundo Toon\" en el Campo es destruido, destruye esta carta. Mientras controles \"Mundo Toon\" y tu adversario no controle monstruos Toon, esta carta puede atacar a tu adversario directamente. Si esta carta inflige daño de batalla a tu adversario: descarta 1 carta al azar de la mano de tu adversario."
+  "desc_en": "This card cannot attack during the turn that it is Normal Summoned, Flip Summoned, or Special Summoned. When \"Toon World\" on the field is destroyed, destroy this card. If \"Toon World\" is on your side of the field and your opponent does not control a Toon Monster, this card can attack your opponent's Life Points directly. When this card inflicts Battle Damage to your opponent's Life Points, your opponent discards 1 random card from their hand.",
+  "desc_es": "Esta carta no puede atacar durante el turno en el que es Invocada de Modo Normal, Invocada por Volteo o Invocada de Modo Especial. Cuando \"Mundo Toon\" en el Campo es destruido, destruye esta carta. Si \"Mundo Toon\" está en tu lado del Campo y tu adversario no controla ningún Monstruo Toon, esta carta puede atacar directamente a los Life Points de tu adversario. Cuando esta carta inflige Daño de Batalla a los Life Points de tu adversario, tu adversario descarta 1 carta al azar de su mano."
  },
  {
   "code": 504700185,
