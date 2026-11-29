@@ -20,64 +20,64 @@
   "alias": 8131171,
   "name_en": "Sinister Serpent",
   "name_es": "Serpiente Siniestra",
-  "desc_en": "During your Standby Phase, if there is a \"Sinister Serpent\" in your Graveyard: you can add this card from your Graveyard to your hand.",
-  "desc_es": "Durante tu Standby Phase, si hay una \"Serpiente Siniestra\" en tu Cementerio: puedes añadir esta carta de tu Cementerio a tu mano."
+  "desc_en": "During your Standby Phase, if a \"Sinister Serpent\" exists in your Graveyard, you can return the \"Sinister Serpent\" to your hand.",
+  "desc_es": "Durante tu Standby Phase, si hay una \"Serpiente Siniestra\" en tu Cementerio, puedes devolver esa \"Serpiente Siniestra\" a tu mano."
  },
  {
   "code": 511000824,
   "alias": 83555666,
   "name_en": "Ring of Destruction",
   "name_es": "Anillo de Destrucción",
-  "desc_en": "Target 1 face-up monster; Destroy it, and if you do, inflict damage to both players equal to its ATK.",
-  "desc_es": "Selecciona 1 monstruo boca arriba; destrúyelo y, si lo haces, inflige daño a ambos jugadores igual a su ATK."
+  "desc_en": "Destroy 1 face-up Monster Card and inflict damage equal to the destroyed card's ATK to the Life Points of both you and your opponent.",
+  "desc_es": "Destruye 1 Carta de Monstruo boca arriba e inflige a los Life Points de ambos jugadores, tú y tu adversario, un daño igual al ATK de la carta destruida."
  },
  {
   "code": 511000868,
   "alias": 43586926,
   "name_en": "Twin-Headed Behemoth",
   "name_es": "Behemoth de Dos Cabezas",
-  "desc_en": "During the End Phase, if this card was destroyed on the field and sent to the Graveyard this turn: Special Summon it from the Graveyard, and if you do, its ATK/DEF become 1000. You can only use the effect of each \"Twin-Headed Behemoth\" once per Duel.",
-  "desc_es": "Durante la End Phase, si esta carta fue destruida en el Campo y mandada al Cementerio este turno: Invócala de Modo Especial desde el Cementerio y, si lo haces, su ATK/DEF se convierten en 1000. Solo puedes usar el efecto de cada \"Behemoth de Dos Cabezas\" una vez por Duelo."
+  "desc_en": "If this card is destroyed and sent from the field to the Graveyard, it will be Special Summoned during the End Phase with ATK and DEF of 1000. You can only use this effect once in the Duel.",
+  "desc_es": "Si esta carta es destruida y mandada del Campo al Cementerio, será Invocada de Modo Especial durante la End Phase con 1000 ATK y 1000 DEF. Solo puedes usar este efecto una vez por Duelo."
  },
  {
   "code": 511003006,
   "alias": 45894482,
   "name_en": "Gilasaurus",
   "name_es": "Gilasaurio",
-  "desc_en": "You can Special Summon this card (from your hand). When you do: Your opponent can target 1 monster in their Graveyard; your opponent Special Summons that target to their side of the field.",
-  "desc_es": "Puedes Invocar esta carta de Modo Especial (desde tu mano). Cuando lo hagas: tu adversario puede seleccionar 1 monstruo en su Cementerio; tu adversario Invoca ese objetivo de Modo Especial a su lado del Campo."
+  "desc_en": "You can treat the Normal Summon of this card as a Special Summon. If you select Special Summon, your opponent can Special Summon 1 monster from their Graveyard.",
+  "desc_es": "Puedes considerar la Invocación Normal de esta carta como una Invocación Especial. Si eliges la Invocación Especial, tu adversario puede Invocar de Modo Especial 1 monstruo de su Cementerio."
  },
  {
   "code": 511001039,
   "alias": 40737112,
   "name_en": "Dark Magician of Chaos",
   "name_es": "Mago Oscuro del Caos",
-  "desc_en": "When this card is Normal or Special Summoned: You can target 1 Spell in your Graveyard; add it to your hand. Banish any monster this card destroys by battle, instead of sending it to the Graveyard. If this face-up card would leave the field, banish it instead.",
-  "desc_es": "Cuando esta carta es Invocada de Modo Normal o Especial: puedes seleccionar 1 Mágica en tu Cementerio; añádela a tu mano. Destierra cualquier monstruo que esta carta destruya en batalla, en vez de mandarlo al Cementerio. Si esta carta boca arriba fuera a dejar el Campo, destiérrala en su lugar."
+  "desc_en": "When this card is Normal Summoned or Special Summoned successfully, you can add 1 Spell Card from your Graveyard to your hand. A monster that is destroyed by this monster as a result of battle is removed from play instead of going to the Graveyard. When this card is destroyed or removed from the field, it is removed from play.",
+  "desc_es": "Cuando esta carta es Invocada de Modo Normal o Especial correctamente, puedes añadir 1 Carta Mágica de tu Cementerio a tu mano. Un monstruo destruido por este monstruo como resultado de una batalla es retirado del juego en vez de ir al Cementerio. Cuando esta carta es destruida o retirada del Campo, es retirada del juego."
  },
  {
   "code": 511002982,
   "alias": 16227556,
   "name_en": "Inspection",
   "name_es": "Inspección",
-  "desc_en": "During your opponent's Standby Phase: You can pay 500 LP; randomly choose 1 card in your opponent's hand and look at it.",
-  "desc_es": "Durante la Standby Phase de tu adversario: puedes pagar 500 LP; elige al azar 1 carta en la mano de tu adversario y mírala."
+  "desc_en": "During your opponent's Standby Phase, you can pay 500 Life Points to randomly select 1 card in your opponent's hand and look at it.",
+  "desc_es": "Durante la Standby Phase de tu adversario, puedes pagar 500 Life Points para elegir al azar 1 carta de la mano de tu adversario y mirarla."
  },
  {
   "code": 511002983,
   "alias": 96316857,
   "name_en": "Recycle",
   "name_es": "Reciclar",
-  "desc_en": "During your Standby Phase: You can pay 300 LP, then target 1 non-monster in your Graveyard; return it to the bottom of your Deck.",
-  "desc_es": "Durante tu Standby Phase: puedes pagar 300 LP y después seleccionar 1 carta que no sea de monstruo en tu Cementerio; devuélvela al fondo de tu Deck."
+  "desc_en": "During your Standby Phase, pay 300 Life Points to select 1 non-Monster Card in your Graveyard and return it to the bottom of your Deck.",
+  "desc_es": "Durante tu Standby Phase, paga 300 Life Points para seleccionar 1 carta que no sea de Monstruo en tu Cementerio y devolverla al fondo de tu Deck."
  },
  {
   "code": 511003027,
   "alias": 75043725,
   "name_en": "Emissary of the Afterlife",
   "name_es": "Emisario del Más Allá",
-  "desc_en": "If this card is sent from the field to the Graveyard: Each player adds 1 Level 3 or lower Normal Monster from their Deck to their hand. Each player who didn't add a monster to their hand must reveal their Deck to their opponent.",
-  "desc_es": "Si esta carta es mandada del Campo al Cementerio: cada jugador añade 1 Monstruo Normal de Nivel 3 o menor de su Deck a su mano. Cada jugador que no haya añadido un monstruo a su mano debe mostrar su Deck a su adversario."
+  "desc_en": "When this card is sent from the field to the Graveyard, each player selects 1 Level 3 or lower Normal Monster from his/her Deck, and adds it to his/her hand after showing it to the opponent. The Decks are then shuffled.",
+  "desc_es": "Cuando esta carta es mandada del Campo al Cementerio, cada jugador selecciona 1 Monstruo Normal de Nivel 3 o menor de su Deck y lo añade a su mano después de mostrárselo a su adversario. Después se barajan los Decks."
  },
  {
   "code": 504700054,
@@ -164,16 +164,16 @@
   "alias": 16226786,
   "name_en": "Night Assailant",
   "name_es": "Asaltante Nocturno",
-  "desc_en": "FLIP: Target 1 monster your opponent controls; destroy that target. When this card is sent from the hand to the GY: Target 1 Flip monster in your GY, except this card; return that target to the hand.",
-  "desc_es": "VOLTEO: selecciona 1 monstruo que controle tu adversario; destruye ese objetivo. Cuando esta carta es mandada de la mano al Cementerio: selecciona 1 monstruo de Volteo en tu Cementerio, excepto esta carta; devuelve ese objetivo a la mano."
+  "desc_en": "FLIP: Select 1 monster on your opponent's side of the field and destroy it. When this card is sent directly from your hand to the Graveyard, return 1 Flip Effect Monster from your Graveyard to your hand.",
+  "desc_es": "VOLTEO: selecciona 1 monstruo en el lado del Campo de tu adversario y destrúyelo. Cuando esta carta es mandada directamente de tu mano al Cementerio, devuelve 1 Monstruo de Efecto de Volteo de tu Cementerio a tu mano."
  },
  {
   "code": 65240394,
   "alias": 65240384,
   "name_en": "Big Shield Gardna",
   "name_es": "Gran Escudo Gardna",
-  "desc_en": "Negate the activation of any Spell Card that targets this 1 face-down monster. At that time, flip this card into face-up Defense Position. If this card is attacked, change it to Attack Position at the end of the Damage Step.",
-  "desc_es": "Niega la activación de cualquier Carta Mágica que seleccione a este monstruo boca abajo. En ese momento, voltea esta carta a Posición de Defensa boca arriba. Si esta carta es atacada, cámbiala a Posición de Ataque al final del Damage Step."
+  "desc_en": "Negate the activation of a Spell Card that designates this 1 face-down monster. At that time, flip this card into face-up Defense Position. If this card is attacked, change the Battle Position of this card to Attack Position at the end of the Damage Step.",
+  "desc_es": "Niega la activación de una Carta Mágica que designe a este 1 monstruo boca abajo. En ese momento, voltea esta carta a Posición de Defensa boca arriba. Si esta carta es atacada, cambia la posición de batalla de esta carta a Posición de Ataque al final del Damage Step."
  },
  {
   "code": 504700123,
@@ -196,8 +196,8 @@
   "alias": 47355498,
   "name_en": "Necrovalley",
   "name_es": "Necrovalle",
-  "desc_en": "All \"Gravekeeper's\" monsters gain 500 ATK/DEF. Cards in the Graveyard cannot be banished. Negate any card effect that would move a card in the Graveyard, other than itself, to a different place.",
-  "desc_es": "Todos los monstruos \"Cuidador de Tumbas\" ganan 500 ATK/DEF. Las cartas en el Cementerio no pueden ser desterradas. Niega cualquier efecto de carta que fuera a mover una carta en el Cementerio, que no sea esta, a un lugar distinto."
+  "desc_en": "As long as this card remains on the field, negate the effects of Spell, Trap, and Monster Cards that affect a card(s) in the Graveyard, and neither player can remove cards in the Graveyards from play. Also, as long as this card remains on the field, increase the ATK and DEF of all monsters that include \"Gravekeeper's\" in their card name by 500 points.",
+  "desc_es": "Mientras esta carta permanezca en el Campo, niega los efectos de Cartas Mágicas, de Trampa y de Monstruo que afecten a una o más cartas en el Cementerio, y ningún jugador puede retirar del juego cartas de los Cementerios. Además, mientras esta carta permanezca en el Campo, aumenta en 500 puntos el ATK y la DEF de todos los monstruos que incluyan \"Cuidador de Tumbas\" en su nombre."
  },
  {
   "code": 504700118,
@@ -1132,8 +1132,8 @@
   "alias": 23265594,
   "name_en": "Heavy Mech Support Platform",
   "name_es": "Plataforma de Apoyo de Mechs Pesados",
-  "desc_en": "Once per turn, you can either: Target 1 Machine-Type monster you control, equip this card to that target, OR: Unequip this card and Special Summon it in Attack Position. While equipped by this effect, the equipped monster gains 500 ATK/DEF. (A monster can only be equipped with 1 Union monster at a time. If the equipped monster would be destroyed, destroy this card instead.)",
-  "desc_es": "Una vez por turno, puedes: seleccionar 1 monstruo de Tipo Máquina que controles y equipar esta carta a ese objetivo; o desequipar esta carta e Invocarla de Modo Especial en Posición de Ataque. Mientras esté equipada por este efecto, el monstruo equipado gana 500 ATK/DEF. (A un monstruo sólo se le puede equipar 1 monstruo de Unión a la vez. Si el monstruo equipado fuese a ser destruido, destruye esta carta en su lugar.)"
+  "desc_en": "Once per turn, during your Main Phase, if you control this monster on the field, you can equip it to a face-up Machine-Type monster on your side of the field as an Equip Spell Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. When equipped to a monster by this card's effect, that monster's ATK/DEF is increased by 500 points. (1 monster can only be equipped with 1 Union Monster at a time. If the monster that this card is equipped to is destroyed, this card is destroyed instead.)",
+  "desc_es": "Una vez por turno, durante tu Main Phase, si controlas este monstruo en el Campo, puedes equiparlo a un monstruo de Tipo Máquina boca arriba en tu lado del Campo como una Carta Mágica de Equipo, O desequipar la Unión e Invocar esta carta de Modo Especial en Posición de Ataque boca arriba. Mientras esté equipada a un monstruo por el efecto de esta carta, el ATK/DEF de ese monstruo aumenta 500 puntos. (Un monstruo solo puede estar equipado con 1 Monstruo de Unión a la vez. Si el monstruo al que está equipada esta carta es destruido, en su lugar se destruye esta carta.)"
  },
  {
   "code": 504700095,
