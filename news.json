@@ -82,6 +82,7 @@
       "date": "2026-11-19",
       "tone": "gold",
       "kind": "season",
+      "banner": "https://raw.githubusercontent.com/diangogav/evolution-assets/main/banners/advent-calendar.webp",
       "link": "/events/advent",
       "eventAt": "2026-12-01T00:00:00-04:00",
       "eventEndAt": "2026-12-24T23:59:00-04:00",
