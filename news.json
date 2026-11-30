@@ -82,6 +82,7 @@
       "date": "2026-11-19",
       "tone": "gold",
       "kind": "season",
+      "link": "/events/advent",
       "eventAt": "2026-12-01T00:00:00-04:00",
       "eventEndAt": "2026-12-24T23:59:00-04:00",
       "expiresAt": "2026-12-25T00:00:00-04:00",
