@@ -1,0 +1,46 @@
+name: Update Master Duel ban list
+
+on:
+  schedule:
+    # Daily: Master Duel changes its list about once a month, and the run only
+    # commits when an entry changed.
+    - cron: "30 7 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
+
+      - name: Generate Master Duel ban list
+        run: npm run md
+
+      - name: Validate ban lists
+        run: node scripts/validate-lflist.mjs
+
+      - name: Commit if the list changed
+        run: |
+          if [ -n "$(git status --porcelain lflist/md.lflist.conf)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add lflist/md.lflist.conf
+            git commit -m "chore(md): refresh Master Duel ban list"
+            git pull --rebase --autostash origin main || true
+            git push
+          else
+            echo "No changes to the Master Duel ban list."
+          fi

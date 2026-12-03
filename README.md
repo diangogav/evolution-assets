@@ -119,6 +119,14 @@ card's source, ruling and first-print date.
 
 ## Genesys ban list
 
+`lflist/md.lflist.conf` is the Master Duel list the duel server uses for `md`
+rooms. It is generated, not hand-edited: `npm run md` reads the Forbidden,
+Limited and Semi-Limited cards from the masterduelmeta.com card API and turns
+each name into its passcode with `cdb/base.en.cdb`. A name the database cannot
+resolve stops the run without writing. The file changes only when an entry
+changes, and it is then named after the current month (`!2026.12 MD`). The
+`Update Master Duel ban list` workflow runs it every day.
+
 `lflist/genesys.lflist.conf` is generated, not hand-edited. It encodes the
 official Genesys point costs in EDOPro's three-column lflist format:
 
