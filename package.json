@@ -6,6 +6,7 @@
   "description": "Static game assets (card DBs, decks, ban lists) for the Evolution YGO server, plus the generators that produce them.",
   "scripts": {
     "genesys": "node scripts/generate-genesys-lflist.mjs",
+    "md": "node scripts/generate-md-lflist.mjs",
     "pack": "node scripts/build-client-pack.mjs",
     "rush-pack": "node scripts/build-rush-pack.mjs",
     "deck-index": "node scripts/build-deck-index.mjs",

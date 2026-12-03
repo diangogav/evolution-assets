@@ -21,6 +21,7 @@ const LFLISTS = [
 	"lflist/goat.lflist.conf",
 	"lflist/jtp.lflist.conf",
 	"lflist/jtp-advanced-marzo-2007.lflist.conf",
+	"lflist/md.lflist.conf",
 	"lflist/tcg.lflist.conf",
 ];
 
