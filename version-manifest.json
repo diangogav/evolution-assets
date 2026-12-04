@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:14:27.951Z",
+  "generatedAt": "2026-12-04T07:38:45.962Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -84,13 +84,13 @@
     },
     "lflist:evolution:genesys": {
       "path": "lflist/genesys.lflist.conf",
-      "sha256": "4c092ad8701fa5fedf8a278c96a6e921496244af9d3e061bccdd92e468af3292",
-      "bytes": 32366,
+      "sha256": "d28933c892c43e19a7b3d20012d9411a988c0fd5f807cf3cfde289fc256e15e7",
+      "bytes": 29703,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-11-24T09:06:12.720Z",
-      "commitSha": "95326fac68aa71cf865dd5adb7e9ed8b1b382163",
-      "commitDate": "2026-11-22T23:25:51Z"
+      "mirroredAt": "2026-12-04T07:38:45.962Z",
+      "commitSha": "1c8f7d7ceb8e3eae77922edac3020dab565ced9b",
+      "commitDate": "2026-11-24T09:06:12Z"
     },
     "lflist:evolution:edison": {
       "path": "lflist/edison.lflist.conf",
