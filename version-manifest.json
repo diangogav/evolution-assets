@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:19:14.641Z",
+  "generatedAt": "2026-12-05T15:19:22.309Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -144,41 +144,41 @@
     },
     "cdb:rush": {
       "path": "cdb/rush.cdb.gz",
-      "sha256": "faa2f58e65bcd901cb3b728e97e977a4414c855328a7c6b89b5685e7bd5a5521",
+      "sha256": "ee9593bd673f8bebd402a65a448a80201ce00395290869c552c6e6c454ebec9d",
       "bytes": 1880064,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-04T14:29:00.145Z",
+      "mirroredAt": "2026-12-05T15:19:22.309Z",
       "commitSha": "9e5117a0ddae35fcdac95a765bba8edee95f6a08",
       "commitDate": "2026-11-23T17:36:49Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "d0e476eec40f0a86f4d64cad1bd358b9cf51a4bd"
+        "ElderLich/MDPro4_Data": "3323726e8abdf969db72e540313a941d7e0b9632"
       }
     },
     "cdb:rush:en": {
       "path": "cdb/rush.en.cdb.gz",
-      "sha256": "467b5acda5eb9cc50fc5b8fe125e62a589314135b33e4b78463548e15ab590ac",
+      "sha256": "0eca372d0c35d3746f88de41972c4f8bb0633f6bbcb0f0dd161f55aa64a8599d",
       "bytes": 1888256,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-04T14:29:00.145Z",
+      "mirroredAt": "2026-12-05T15:19:22.309Z",
       "commitSha": "9e5117a0ddae35fcdac95a765bba8edee95f6a08",
       "commitDate": "2026-11-23T17:36:49Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "d0e476eec40f0a86f4d64cad1bd358b9cf51a4bd"
+        "ElderLich/MDPro4_Data": "3323726e8abdf969db72e540313a941d7e0b9632"
       }
     },
     "cdb:rush:es": {
       "path": "cdb/rush.es.cdb.gz",
-      "sha256": "63a2eeea6c6084f55d89c0de619d64ef77ef1e5692092135805639ef87b1c2a3",
+      "sha256": "d4f363c5e57de4d12ac7214ad1b5b58574465084aa1ce77dfb8823910196f68f",
       "bytes": 2220032,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-04T14:29:00.145Z",
+      "mirroredAt": "2026-12-05T15:19:22.309Z",
       "commitSha": "9e5117a0ddae35fcdac95a765bba8edee95f6a08",
       "commitDate": "2026-11-23T17:36:49Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "d0e476eec40f0a86f4d64cad1bd358b9cf51a4bd"
+        "ElderLich/MDPro4_Data": "3323726e8abdf969db72e540313a941d7e0b9632"
       }
     },
     "lflist:evolution:rush": {
