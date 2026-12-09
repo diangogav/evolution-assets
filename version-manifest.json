@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:08:50.956Z",
+  "generatedAt": "2026-12-09T22:36:24.176Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -54,33 +54,33 @@
     },
     "cdb:prerelease": {
       "path": "cdb/prerelease.cdb.gz",
-      "sha256": "d69f5278947cf6e5efc14444d5393ef9a56146c9f26bda685fdb3db26a6858fc",
-      "bytes": 81920,
+      "sha256": "71dde005984a4445736a5cbacf8f097782b4d9303b42cefa677e4c4aa4c0ab05",
+      "bytes": 86016,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T19:38:19.120Z",
+      "mirroredAt": "2026-12-09T22:36:24.176Z",
       "commitSha": "69c4f155995c74a7c2d8d904f12a5fb18ba2b1bc",
       "commitDate": "2026-12-07T20:54:26Z"
     },
     "cdb:prerelease:en": {
       "path": "cdb/prerelease.en.cdb.gz",
-      "sha256": "603c48ac24af5d4c5998514cf535d5604221c3cc028cc945e49e436ba3b33026",
-      "bytes": 81920,
+      "sha256": "610e52a25ce7fb241c977460e1eca446d3a0c0444e82e91a59156979ca049c10",
+      "bytes": 86016,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T19:38:19.120Z",
+      "mirroredAt": "2026-12-09T22:36:24.176Z",
       "commitSha": "69c4f155995c74a7c2d8d904f12a5fb18ba2b1bc",
       "commitDate": "2026-12-07T20:54:26Z"
     },
     "cdb:prerelease:es": {
       "path": "cdb/prerelease.es.cdb.gz",
-      "sha256": "ff3a473a488a9d14e771487f13c0d793f60147713aa9e03dc4399040008fcf40",
-      "bytes": 81920,
+      "sha256": "b5bd8a5d4f6b39498b67f77d1978cacb8f2e08780a2fcbb054b3c4fea3498704",
+      "bytes": 86016,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T19:38:19.120Z",
-      "commitSha": "69c4f155995c74a7c2d8d904f12a5fb18ba2b1bc",
-      "commitDate": "2026-12-07T20:54:26Z"
+      "mirroredAt": "2026-12-09T22:36:24.176Z",
+      "commitSha": "042b5a0830bfd829c03f9159f8a011e97fd6055c",
+      "commitDate": "2026-12-08T19:38:19Z"
     },
     "lflist:evolution:genesys": {
       "path": "lflist/genesys.lflist.conf",
