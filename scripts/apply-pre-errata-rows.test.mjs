@@ -62,6 +62,32 @@ test("uses the Spanish name and text for the es overlay and replaces an existing
 	}
 });
 
+test("fills Spanish prompts the official card leaves empty, never replacing one it has", () => {
+	const { dir, officialPath, outPath } = makeDbs();
+	try {
+		const row = { ...ROW, strs_es: { str1: "No debe usarse", str2: "Carta de Monstruo" } };
+		applyRows({ rows: [row], marker: "GOAT", officialPath, outPath, lang: "es" });
+		const db = new DatabaseSync(outPath, { readOnly: true });
+		const texts = db.prepare("SELECT str1, str2, str3 FROM texts WHERE id = ?").get(504700052);
+		assert.deepEqual({ ...texts }, { str1: "Hint 1", str2: "Carta de Monstruo", str3: "" });
+		db.close();
+	} finally {
+		rmSync(dir, { recursive: true, force: true });
+	}
+});
+
+test("keeps the English prompts as they are when a row has Spanish ones", () => {
+	const { dir, officialPath, outPath } = makeDbs();
+	try {
+		applyRows({ rows: [{ ...ROW, strs_es: { str2: "Carta de Monstruo" } }], marker: "GOAT", officialPath, outPath, lang: "en" });
+		const db = new DatabaseSync(outPath, { readOnly: true });
+		assert.equal(db.prepare("SELECT str2 FROM texts WHERE id = ?").get(504700052).str2, "");
+		db.close();
+	} finally {
+		rmSync(dir, { recursive: true, force: true });
+	}
+});
+
 test("fails without writing when the official card is missing", () => {
 	const { dir, officialPath, outPath } = makeDbs();
 	try {

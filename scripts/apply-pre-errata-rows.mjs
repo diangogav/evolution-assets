@@ -7,7 +7,10 @@
  * cdb/pre-errata.es.cdb: `datas` is the official card's row with id = code
  * and alias = official code; `texts` carries the era name (with the marker)
  * and the era text, and the official card's str1..str16 in each language.
- * Idempotent: rows are replaced.
+ * A row may carry `strs_es` ({ "str2": "…" }): Spanish prompts for the ones the
+ * official Spanish card leaves empty (the upstream Spanish data lacks some),
+ * so a duel in Spanish does not show "Option N". They never replace a prompt
+ * the official card has. Idempotent: rows are replaced.
  *
  * Usage:
  *   node scripts/apply-pre-errata-rows.mjs --rows cdb/pre-errata-goat.json --marker GOAT \
@@ -55,7 +58,8 @@ export function applyRows({ rows, marker, officialPath, outPath, lang }) {
 			putDatas.run(...DATAS_COLUMNS.map((c) => (c === "id" ? row.code : c === "alias" ? row.alias : datas[c])));
 			const name = `${lang === "es" ? row.name_es : row.name_en} (${marker})`;
 			const desc = lang === "es" ? row.desc_es : row.desc_en;
-			putTexts.run(row.code, name, desc, ...STR_COLUMNS.map((c) => texts[c] ?? ""));
+			const fill = lang === "es" ? (row.strs_es ?? {}) : {};
+			putTexts.run(row.code, name, desc, ...STR_COLUMNS.map((c) => texts[c] || fill[c] || ""));
 			applied.push({ code: row.code, name });
 		}
 		out.exec("COMMIT");
@@ -75,6 +79,9 @@ export function main(argv) {
 	for (const row of rows) {
 		for (const key of ["code", "alias", "name_en", "name_es", "desc_en", "desc_es"]) {
 			if (row[key] === undefined || row[key] === "") throw new Error(`row ${row.code ?? "?"} is missing ${key}`);
+		}
+		for (const key of Object.keys(row.strs_es ?? {})) {
+			if (!STR_COLUMNS.includes(key)) throw new Error(`row ${row.code} has an unknown strs_es key ${key}`);
 		}
 	}
 	const en = applyRows({ rows, marker: opts.marker, officialPath: opts.officialEn, outPath: opts.outEn, lang: "en" });

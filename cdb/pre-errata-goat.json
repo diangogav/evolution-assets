@@ -181,7 +181,10 @@
   "name_en": "Scapegoat",
   "name_es": "Scapegoat",
   "desc_en": "If you activate this card, you cannot Normal Summon, Flip Summon or Special Summon during this turn. Special Summon 4 \"Sheep Tokens\" (Beast-Type/EARTH/Level 1/ATK 0/DEF 0) in Defense Position to your side of the field. The \"Sheep Tokens\" cannot be used as a Tribute for a Tribute Summon (or Set).",
-  "desc_es": "Si activas esta carta, no puedes Invocar de Modo Normal, por Volteo ni de Modo Especial durante este turno. Invoca de Modo Especial 4 \"Fichas Oveja\" (Bestia/TIERRA/Nivel 1/ATK 0/DEF 0) en Posición de Defensa a tu lado del Campo. Las \"Fichas Oveja\" no pueden usarse como Sacrificio para una Invocación por Sacrificio (ni Colocar)."
+  "desc_es": "Si activas esta carta, no puedes Invocar de Modo Normal, por Volteo ni de Modo Especial durante este turno. Invoca de Modo Especial 4 \"Fichas Oveja\" (Bestia/TIERRA/Nivel 1/ATK 0/DEF 0) en Posición de Defensa a tu lado del Campo. Las \"Fichas Oveja\" no pueden usarse como Sacrificio para una Invocación por Sacrificio (ni Colocar).",
+  "strs_es": {
+   "str1": "Invocar de Modo Especial una Ficha"
+  }
  },
  {
   "code": 504700188,
@@ -293,7 +296,12 @@
   "name_en": "Vampire Lord",
   "name_es": "Señor de los Vampiros",
   "desc_en": "Each time this card inflicts Battle Damage to your opponent's Life Points, declare 1 card type (Monster, Spell, or Trap). Your opponent selects 1 card of that type from his/her Deck and sends it to the Graveyard. Also, if this card is destroyed and sent to your Graveyard by your opponent's card effect, it is Special Summoned to the field during your next Standby Phase.",
-  "desc_es": "Cada vez que esta carta inflija daño de batalla a los LP de tu adversario, declara 1 tipo de carta (Monstruo, Mágica o Trampa). Tu adversario selecciona 1 carta de ese tipo de su Deck y la manda al Cementerio. Además, si esta carta es destruida y mandada a tu Cementerio por el efecto de una carta de tu adversario, es Invocada de Modo Especial al Campo durante tu próxima Standby Phase."
+  "desc_es": "Cada vez que esta carta inflija daño de batalla a los LP de tu adversario, declara 1 tipo de carta (Monstruo, Mágica o Trampa). Tu adversario selecciona 1 carta de ese tipo de su Deck y la manda al Cementerio. Además, si esta carta es destruida y mandada a tu Cementerio por el efecto de una carta de tu adversario, es Invocada de Modo Especial al Campo durante tu próxima Standby Phase.",
+  "strs_es": {
+   "str2": "Carta de Monstruo",
+   "str3": "Carta Mágica",
+   "str4": "Carta de Trampa"
+  }
  },
  {
   "code": 504700182,
@@ -597,7 +605,10 @@
   "name_en": "Insect Princess",
   "name_es": "Princesa Insecto",
   "desc_en": "While this card is face-up on the field, battle positions of all face-up Insect-Type monsters on your opponent's side of the field are changed into Attack Position. Each time this card destroys an Insect-Type monster as a result of battle, increase the ATK of this card by 500 points.",
-  "desc_es": "Mientras esta carta esté boca arriba en el Campo, todos los monstruos de Tipo Insecto boca arriba del lado del Campo de tu adversario se cambian a Posición de Ataque. Cada vez que esta carta destruya un monstruo de Tipo Insecto como resultado de una batalla, aumenta el ATK de esta carta en 500 puntos."
+  "desc_es": "Mientras esta carta esté boca arriba en el Campo, todos los monstruos de Tipo Insecto boca arriba del lado del Campo de tu adversario se cambian a Posición de Ataque. Cada vez que esta carta destruya un monstruo de Tipo Insecto como resultado de una batalla, aumenta el ATK de esta carta en 500 puntos.",
+  "strs_es": {
+   "str1": "Incrementar el ATK"
+  }
  },
  {
   "code": 504700081,
@@ -701,7 +712,10 @@
   "name_en": "Curse of Royal",
   "name_es": "Maldición Real",
   "desc_en": "Negate the activation and the effect of a Spell or Trap Card that includes the effect of destroying 1 Spell or Trap Card and destroy it.",
-  "desc_es": "Niega la activación y el efecto de una Carta Mágica o de Trampa que incluya el efecto de destruir 1 Carta Mágica o de Trampa, y destrúyela."
+  "desc_es": "Niega la activación y el efecto de una Carta Mágica o de Trampa que incluya el efecto de destruir 1 Carta Mágica o de Trampa, y destrúyela.",
+  "strs_es": {
+   "str1": "Destruir"
+  }
  },
  {
   "code": 504700127,
@@ -805,7 +819,10 @@
   "name_en": "Super Rejuvenation",
   "name_es": "Súper Rejuvenecimiento",
   "desc_en": "During the End Phase of the turn this card is activated, draw 1 card from your Deck for each Dragon-Type monster discarded from your hand and/or Tributed during this turn.",
-  "desc_es": "Durante la End Phase del turno en que esta carta es activada, roba 1 carta de tu Deck por cada monstruo de Tipo Dragón descartado de tu mano y/o Sacrificado durante este turno."
+  "desc_es": "Durante la End Phase del turno en que esta carta es activada, roba 1 carta de tu Deck por cada monstruo de Tipo Dragón descartado de tu mano y/o Sacrificado durante este turno.",
+  "strs_es": {
+   "str1": "Robar"
+  }
  },
  {
   "code": 504700051,
@@ -965,7 +982,10 @@
   "name_en": "Rivalry of Warlords",
   "name_es": "Rivalidad de los Señores de la Guerra",
   "desc_en": "Each player sends monsters from his/her side of the field to the Graveyard so that he/she only controls 1 Type of monster. As long as this card remains on the field, each player can only have 1 Type of monster on the field.",
-  "desc_es": "Cada jugador manda monstruos de su lado del Campo al Cementerio de modo que sólo controle 1 Tipo de monstruo. Mientras esta carta permanezca en el Campo, cada jugador sólo puede tener 1 Tipo de monstruo en el Campo."
+  "desc_es": "Cada jugador manda monstruos de su lado del Campo al Cementerio de modo que sólo controle 1 Tipo de monstruo. Mientras esta carta permanezca en el Campo, cada jugador sólo puede tener 1 Tipo de monstruo en el Campo.",
+  "strs_es": {
+   "str1": "Selecciona el Tipo que conservarás"
+  }
  },
  {
   "code": 504700001,
@@ -1013,7 +1033,10 @@
   "name_en": "Relinquished",
   "name_es": "Renunciado",
   "desc_en": "Select 1 monster on your opponent's side of the field and equip it to this card (this effect can only be used once per turn and you can only equip 1 monster at a time to this card). The ATK and DEF of this card become the same amounts as the monster equipped to this card. If this card is destroyed as a result of battle, the equipped monster is destroyed instead, and any battle damage you received from the battle is also inflicted to your opponent's Life Points.",
-  "desc_es": "Selecciona 1 monstruo en el lado del Campo de tu adversario y equípalo a esta carta (este efecto sólo puede usarse una vez por turno y sólo puedes equipar 1 monstruo a la vez a esta carta). El ATK y la DEF de esta carta pasan a ser iguales a los del monstruo equipado a esta carta. Si esta carta fuera destruida como resultado de una batalla, el monstruo equipado es destruido en su lugar, y cualquier daño de batalla que hayas recibido en esa batalla también se inflige a los Life Points de tu adversario."
+  "desc_es": "Selecciona 1 monstruo en el lado del Campo de tu adversario y equípalo a esta carta (este efecto sólo puede usarse una vez por turno y sólo puedes equipar 1 monstruo a la vez a esta carta). El ATK y la DEF de esta carta pasan a ser iguales a los del monstruo equipado a esta carta. Si esta carta fuera destruida como resultado de una batalla, el monstruo equipado es destruido en su lugar, y cualquier daño de batalla que hayas recibido en esa batalla también se inflige a los Life Points de tu adversario.",
+  "strs_es": {
+   "str2": "Tu adversario recibe el daño de batalla"
+  }
  },
  {
   "code": 504700164,
@@ -1077,7 +1100,10 @@
   "name_en": "Reasoning",
   "name_es": "Razonamiento",
   "desc_en": "Your opponent declares a monster Level. Then pick up cards from the top of your Deck until a monster that can be Normal Summoned is picked up. If that monster is the same Level as the one declared by your opponent, send all picked up cards to the Graveyard. If not, Special Summon the picked up monster and send the remaining cards to the Graveyard.",
-  "desc_es": "Tu adversario declara un Nivel de monstruo. Después, toma cartas de la parte superior de tu Deck hasta tomar un monstruo que pueda ser Invocado de Modo Normal. Si ese monstruo es del mismo Nivel que el declarado por tu adversario, manda al Cementerio todas las cartas tomadas. Si no, Invoca de Modo Especial el monstruo tomado y manda al Cementerio las cartas restantes."
+  "desc_es": "Tu adversario declara un Nivel de monstruo. Después, toma cartas de la parte superior de tu Deck hasta tomar un monstruo que pueda ser Invocado de Modo Normal. Si ese monstruo es del mismo Nivel que el declarado por tu adversario, manda al Cementerio todas las cartas tomadas. Si no, Invoca de Modo Especial el monstruo tomado y manda al Cementerio las cartas restantes.",
+  "strs_es": {
+   "str1": "Declarar el Nivel del monstruo"
+  }
  },
  {
   "code": 504700071,
@@ -1133,7 +1159,11 @@
   "name_en": "Heavy Mech Support Platform",
   "name_es": "Plataforma de Apoyo de Mechs Pesados",
   "desc_en": "Once per turn, during your Main Phase, if you control this monster on the field, you can equip it to a face-up Machine-Type monster on your side of the field as an Equip Spell Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. When equipped to a monster by this card's effect, that monster's ATK/DEF is increased by 500 points. (1 monster can only be equipped with 1 Union Monster at a time. If the monster that this card is equipped to is destroyed, this card is destroyed instead.)",
-  "desc_es": "Una vez por turno, durante tu Main Phase, si controlas este monstruo en el Campo, puedes equiparlo a un monstruo de Tipo Máquina boca arriba en tu lado del Campo como una Carta Mágica de Equipo, O desequipar la Unión e Invocar esta carta de Modo Especial en Posición de Ataque boca arriba. Mientras esté equipada a un monstruo por el efecto de esta carta, el ATK/DEF de ese monstruo aumenta 500 puntos. (Un monstruo solo puede estar equipado con 1 Monstruo de Unión a la vez. Si el monstruo al que está equipada esta carta es destruido, en su lugar se destruye esta carta.)"
+  "desc_es": "Una vez por turno, durante tu Main Phase, si controlas este monstruo en el Campo, puedes equiparlo a un monstruo de Tipo Máquina boca arriba en tu lado del Campo como una Carta Mágica de Equipo, O desequipar la Unión e Invocar esta carta de Modo Especial en Posición de Ataque boca arriba. Mientras esté equipada a un monstruo por el efecto de esta carta, el ATK/DEF de ese monstruo aumenta 500 puntos. (Un monstruo solo puede estar equipado con 1 Monstruo de Unión a la vez. Si el monstruo al que está equipada esta carta es destruido, en su lugar se destruye esta carta.)",
+  "strs_es": {
+   "str1": "Equipar",
+   "str2": "Invocar de Modo Especial"
+  }
  },
  {
   "code": 504700095,
@@ -1245,7 +1275,10 @@
   "name_en": "Hino-Kagu-Tsuchi",
   "name_es": "Hino-Kagu-Tsuchi",
   "desc_en": "This card cannot be Special Summoned. This card returns to the owner's hand during the End Phase of the turn that this card is Normal Summoned or flipped face-up. If this card inflicts Battle Damage to your opponent's Life Points, your opponent discards all cards in their hand during the next Draw Phase, before they draw.",
-  "desc_es": "Esta carta no puede ser Invocada de Modo Especial. Esta carta regresa a la mano de su propietario durante la End Phase del turno en que es Invocada de Modo Normal o volteada boca arriba. Si esta carta inflige Daño de Batalla a los LP de tu adversario, tu adversario descarta todas las cartas de su mano durante su siguiente Draw Phase, antes de robar."
+  "desc_es": "Esta carta no puede ser Invocada de Modo Especial. Esta carta regresa a la mano de su propietario durante la End Phase del turno en que es Invocada de Modo Normal o volteada boca arriba. Si esta carta inflige Daño de Batalla a los LP de tu adversario, tu adversario descarta todas las cartas de su mano durante su siguiente Draw Phase, antes de robar.",
+  "strs_es": {
+   "str1": "Regresar a la mano"
+  }
  },
  {
   "code": 504700036,
@@ -1333,7 +1366,10 @@
   "name_en": "Pandemonium",
   "name_es": "Pandemonium",
   "desc_en": "Neither player has to pay Life Points during the Standby Phase for Archfiend monsters. Each time a player's Archfiend Monster Card(s) are destroyed and sent to the Graveyard, except as a result of battle, that player can select 1 Archfiend Monster Card from his/her Deck that has a lower Level than the destroyed card and add it to his/her hand.",
-  "desc_es": "Ningún jugador tiene que pagar LP durante la Standby Phase por monstruos \"Archidemonio\". Cada vez que una o más Cartas de Monstruo \"Archidemonio\" de un jugador sean destruidas y mandadas al Cementerio, excepto como resultado de una batalla, ese jugador puede seleccionar 1 Carta de Monstruo \"Archidemonio\" de su Deck con un Nivel menor que el de la carta destruida y añadirla a su mano."
+  "desc_es": "Ningún jugador tiene que pagar LP durante la Standby Phase por monstruos \"Archidemonio\". Cada vez que una o más Cartas de Monstruo \"Archidemonio\" de un jugador sean destruidas y mandadas al Cementerio, excepto como resultado de una batalla, ese jugador puede seleccionar 1 Carta de Monstruo \"Archidemonio\" de su Deck con un Nivel menor que el de la carta destruida y añadirla a su mano.",
+  "strs_es": {
+   "str2": "¿Usar el efecto de \"Pandemonium\" sin pagar LP?"
+  }
  },
  {
   "code": 504700166,
@@ -1373,7 +1409,10 @@
   "name_en": "Bubonic Vermin",
   "name_es": "Alimaña Bubónica",
   "desc_en": "FLIP: You can Special Summon 1 \"Bubonic Vermin\" from your Deck in face-down Defense Position. Then shuffle your Deck.",
-  "desc_es": "VOLTEO: Puedes Invocar mediante una Invocación Especial 1 \"Alimaña Bubónica\" de tu Deck boca abajo en Posición de Defensa. Luego baraja tu Deck."
+  "desc_es": "VOLTEO: Puedes Invocar mediante una Invocación Especial 1 \"Alimaña Bubónica\" de tu Deck boca abajo en Posición de Defensa. Luego baraja tu Deck.",
+  "strs_es": {
+   "str2": "¿Invocar de Modo Especial 1 \"Alimaña Bubónica\" en Posición de Defensa boca abajo?"
+  }
  },
  {
   "code": 504700041,
@@ -1493,7 +1532,10 @@
   "name_en": "Crimson Sentry",
   "name_es": "Centinela Escarlata",
   "desc_en": "Offer this face-up card as a Tribute to return 1 of your monsters destroyed in battle during this turn to the bottom of your Deck.",
-  "desc_es": "Ofrece esta carta boca arriba como Sacrificio para devolver a la parte inferior de tu Deck 1 monstruo destruido como resultado de una batalla y mandado a tu Cementerio durante este turno."
+  "desc_es": "Ofrece esta carta boca arriba como Sacrificio para devolver a la parte inferior de tu Deck 1 monstruo destruido como resultado de una batalla y mandado a tu Cementerio durante este turno.",
+  "strs_es": {
+   "str1": "Regresar al Deck"
+  }
  },
  {
   "code": 504700035,
