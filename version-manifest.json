@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T23:27:14.716Z",
+  "generatedAt": "2026-12-10T13:48:02.049Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -88,9 +88,9 @@
       "bytes": 29703,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T17:55:39.954Z",
-      "commitSha": "383a3418b4265062b534ed87c27580ba15fe9524",
-      "commitDate": "2026-12-04T07:38:45Z"
+      "mirroredAt": "2026-12-10T13:48:02.049Z",
+      "commitSha": "9da15d49c475a7b5b4ff8e22f6bdd21503811842",
+      "commitDate": "2026-12-08T17:55:39Z"
     },
     "lflist:evolution:edison": {
       "path": "lflist/edison.lflist.conf",
