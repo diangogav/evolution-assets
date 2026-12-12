@@ -1,6 +1,6 @@
 local cm,m=GetID()
 local list={120312002}
-cm.name="枯木的金尼"
+cm.name="枯木精尼"
 function cm.initial_effect(c)
 	RD.AddCodeList(c,list)
 	--Union

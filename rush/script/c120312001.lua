@@ -1,5 +1,5 @@
 local cm,m=GetID()
-cm.name="涂足的调色少女"
+cm.name="涂足之调色板画手"
 function cm.initial_effect(c)
 	--To Grave
 	local e1=Effect.CreateEffect(c)
@@ -21,14 +21,14 @@ end
 function cm.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>2 end
 end
-function cm.activate(e,tp,eg,ep,ev,re,r,rp)
+function cm.operation(e,tp,eg,ep,ev,re,r,rp)
 	if Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)<3 then return end
 	RD.SendDeckBottomToTop(tp,3)
 	local sg=RD.RevealDeckTopAndCanSelect(tp,3,aux.Stringid(m,1),HINTMSG_TOGRAVE,cm.filter,1,1)
 	local tc=nil
 	if sg:GetCount()>0 then
 		Duel.DisableShuffleCheck()
-		if RD.SendToGraveAndExists(sg,e,tp,REASON_EFFECT) then
+		if RD.SendToGraveAndExists(sg) then
 			tc=Duel.GetOperatedGroup():GetFirst()
 		end
 	end
