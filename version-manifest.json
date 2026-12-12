@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T01:30:46.486Z",
+  "generatedAt": "2026-12-12T21:44:35.647Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -144,11 +144,11 @@
     },
     "cdb:rush": {
       "path": "cdb/rush.cdb.gz",
-      "sha256": "ee9593bd673f8bebd402a65a448a80201ce00395290869c552c6e6c454ebec9d",
+      "sha256": "746ab38ffe256beea2077179fa6a09bdbfdd2f2fa84909aca9f0b845d00736dd",
       "bytes": 1880064,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T17:49:25.645Z",
+      "mirroredAt": "2026-12-12T21:44:35.647Z",
       "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
       "commitDate": "2026-12-05T15:19:22Z",
       "upstreamCommits": {
@@ -157,11 +157,11 @@
     },
     "cdb:rush:en": {
       "path": "cdb/rush.en.cdb.gz",
-      "sha256": "0eca372d0c35d3746f88de41972c4f8bb0633f6bbcb0f0dd161f55aa64a8599d",
+      "sha256": "fbb7e56163541fd18e92f2f97f3ec8171beb89341abeb1dd1d23c800c233796f",
       "bytes": 1888256,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T17:49:25.645Z",
+      "mirroredAt": "2026-12-12T21:44:35.647Z",
       "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
       "commitDate": "2026-12-05T15:19:22Z",
       "upstreamCommits": {
@@ -170,11 +170,11 @@
     },
     "cdb:rush:es": {
       "path": "cdb/rush.es.cdb.gz",
-      "sha256": "d4f363c5e57de4d12ac7214ad1b5b58574465084aa1ce77dfb8823910196f68f",
+      "sha256": "11dfb07dd167f205f6c0d9d52a8dbf9bcd316560475628b439a3cd474989559f",
       "bytes": 2220032,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-08T17:49:25.645Z",
+      "mirroredAt": "2026-12-12T21:44:35.647Z",
       "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
       "commitDate": "2026-12-05T15:19:22Z",
       "upstreamCommits": {
