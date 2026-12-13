@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:01:34.542Z",
+  "generatedAt": "2026-12-13T21:01:42.810Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -148,9 +148,9 @@
       "bytes": 1880064,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-12T21:44:35.647Z",
-      "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
-      "commitDate": "2026-12-05T15:19:22Z",
+      "mirroredAt": "2026-12-13T21:01:42.810Z",
+      "commitSha": "a4899056f8703f698a899ea5988db6aa88e1cd37",
+      "commitDate": "2026-12-12T21:44:35Z",
       "upstreamCommits": {
         "ElderLich/MDPro4_Data": "4b8b659f615f3e93133dfdd4f0b8a6c022692fdc"
       }
@@ -161,9 +161,9 @@
       "bytes": 1888256,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-12T21:44:35.647Z",
-      "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
-      "commitDate": "2026-12-05T15:19:22Z",
+      "mirroredAt": "2026-12-13T21:01:42.810Z",
+      "commitSha": "a4899056f8703f698a899ea5988db6aa88e1cd37",
+      "commitDate": "2026-12-12T21:44:35Z",
       "upstreamCommits": {
         "ElderLich/MDPro4_Data": "4b8b659f615f3e93133dfdd4f0b8a6c022692fdc"
       }
@@ -174,9 +174,9 @@
       "bytes": 2220032,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-12T21:44:35.647Z",
-      "commitSha": "2bde4c7936cd59189b53b370afe51fa29bd3c98b",
-      "commitDate": "2026-12-05T15:19:22Z",
+      "mirroredAt": "2026-12-13T21:01:42.810Z",
+      "commitSha": "a4899056f8703f698a899ea5988db6aa88e1cd37",
+      "commitDate": "2026-12-12T21:44:35Z",
       "upstreamCommits": {
         "ElderLich/MDPro4_Data": "4b8b659f615f3e93133dfdd4f0b8a6c022692fdc"
       }
