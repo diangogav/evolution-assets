@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:53:40.541Z",
+  "generatedAt": "2026-12-15T05:05:18.369Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -98,7 +98,7 @@
       "bytes": 113019,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "80d03efec8af39db52fc874064aaf30d4f63f32e",
       "commitDate": "2026-12-13T23:41:16-04:00"
     },
@@ -108,7 +108,7 @@
       "bytes": 12121,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "f41474d92df913e54a198a8526b4d8756f14ad6e",
       "commitDate": "2026-05-25T18:33:30-04:00"
     },
@@ -118,7 +118,7 @@
       "bytes": 12458,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "2eb86ebcde58624ab408d74e6e484c404df4bd46",
       "commitDate": "2026-07-28T14:25:06-04:00"
     },
@@ -128,7 +128,7 @@
       "bytes": 90112,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "2c7142ef9401e52ecb9c92d3451d5bac99e9c57a",
       "commitDate": "2026-11-29T13:54:18-04:00"
     },
@@ -138,7 +138,7 @@
       "bytes": 106496,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "2acc5f57a069709e9bb13afcfe3cd7da4f1ff364",
       "commitDate": "2026-12-08T23:08:31-04:00"
     },
@@ -187,7 +187,7 @@
       "bytes": 7929,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "0cfb9b32958558f841c2ea40124e14a8dc80ec95",
       "commitDate": "2026-11-23T17:36:39Z"
     },
@@ -197,7 +197,7 @@
       "bytes": 8627,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "ff0f84fa613d6ad21cb343eaa6d6205711ca507f",
       "commitDate": "2026-10-31T08:27:04-04:00"
     },
@@ -217,17 +217,17 @@
       "bytes": 51806,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "1c76dc69f7c97a7044bcdeb83cd93b389b6862f1",
       "commitDate": "2026-11-29T13:24:54-04:00"
     },
     "edopro:prompts": {
       "path": "edopro/prompts.cdb.gz",
-      "sha256": "4a0fa046b080a3d9c996cb345934a0fb3c8f71d2218adc0f48b723d86540dc4f",
-      "bytes": 1449984,
+      "sha256": "cbcec035130d21f8320f7fe9026dae478e0a87d83389382890055639f4ab3834",
+      "bytes": 1454080,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "0888903b13e962ea3c132cbb36780e27e291e3ad",
       "commitDate": "2026-12-13T00:07:16Z"
     },
@@ -237,7 +237,7 @@
       "bytes": 54252,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "3a1ca5d71e40f78a174203a8b63e5e76414148d0",
       "commitDate": "2026-11-17T11:04:11-04:00"
     },
@@ -247,37 +247,37 @@
       "bytes": 57474,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "77ad55ed09d45cb41ab9dad1a52b8de1db110ab7",
       "commitDate": "2026-11-18T09:08:33-04:00"
     },
     "edopro:cards": {
       "path": "edopro/cards.cdb.gz",
-      "sha256": "fafadf6486cc648162c1099e1d096c47fde099f655ab60dec6d0ed40e9c29f5e",
+      "sha256": "fce1ed9be1a5a1d1b12220d2ffb3ba83432454c6d4f5934b339c6ee7860faa4f",
       "bytes": 3485696,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "0888903b13e962ea3c132cbb36780e27e291e3ad",
       "commitDate": "2026-12-13T00:07:16Z"
     },
     "edopro:prerelease-ids": {
       "path": "edopro/prerelease-ids.json",
-      "sha256": "cd2230e135913baaab703812c7ccdd26daab2d630ebf83c28e8753358a570870",
-      "bytes": 5207,
+      "sha256": "0ef6186654f205b16b8444a15035e6bc73edc95f627e39b8b0e532b11c19211c",
+      "bytes": 5233,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "0888903b13e962ea3c132cbb36780e27e291e3ad",
       "commitDate": "2026-12-13T00:07:16Z"
     },
     "edopro:deck-ids": {
       "path": "edopro/deck-ids.json",
-      "sha256": "837aec5cba0082842773c22d4c691d6360da12b8a4c5f7a18a5a4b0fbd76e9b4",
-      "bytes": 60063,
+      "sha256": "c5be1a317157ee9bb7debfaee51bc9224596b16f48ffc7ea65c048d36ddf6676",
+      "bytes": 60089,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "0888903b13e962ea3c132cbb36780e27e291e3ad",
       "commitDate": "2026-12-13T00:07:16Z"
     },
@@ -287,7 +287,7 @@
       "bytes": 47528,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-14T03:41:34.942Z",
+      "mirroredAt": "2026-12-15T05:05:18.369Z",
       "commitSha": "c0033ce77e9f5b60e707c5886b3debb1183a8adf",
       "commitDate": "2026-11-20T14:41:52-04:00"
     }
