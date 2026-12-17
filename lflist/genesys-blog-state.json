@@ -4299,6 +4299,781 @@
           "code": 96205925
         }
       ]
+    },
+    {
+      "url": "https://yugiohblog.konami.com/2026/genesys/december-genesys-points-update/",
+      "status": "pending",
+      "publishedAt": "2026-12-17",
+      "deltas": [
+        {
+          "name": "Category",
+          "oldPoints": null,
+          "newPoints": 1,
+          "code": null
+        },
+        {
+          "name": "Crackle Blitzclique",
+          "oldPoints": 5,
+          "newPoints": 7,
+          "code": 58916810
+        },
+        {
+          "name": "Blitzclique – Breakaway",
+          "oldPoints": 3,
+          "newPoints": 7,
+          "code": 64049762
+        },
+        {
+          "name": "Whisker Blitzclique",
+          "oldPoints": 11,
+          "newPoints": 20,
+          "code": 85523502
+        },
+        {
+          "name": "Angelechy Bastion",
+          "oldPoints": 0,
+          "newPoints": 11,
+          "code": 28904860
+        },
+        {
+          "name": "Angelechy Destrier",
+          "oldPoints": 1,
+          "newPoints": 11,
+          "code": 55393975
+        },
+        {
+          "name": "Angelechy Opposition",
+          "oldPoints": 0,
+          "newPoints": 11,
+          "code": 86457955
+        },
+        {
+          "name": "Angelechy Problem",
+          "oldPoints": 0,
+          "newPoints": 40,
+          "code": 17782288
+        },
+        {
+          "name": "Fairy Tail – Luna",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 86937530
+        },
+        {
+          "name": "Fairy Tail – Snow",
+          "oldPoints": 10,
+          "newPoints": 15,
+          "code": 55623480
+        },
+        {
+          "name": "Teller of Fairy Tails",
+          "oldPoints": 11,
+          "newPoints": 15,
+          "code": 4026187
+        },
+        {
+          "name": "Category",
+          "oldPoints": null,
+          "newPoints": 2,
+          "code": null
+        },
+        {
+          "name": "Endymion Empire",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 34041788
+        },
+        {
+          "name": "Genni, the Maid of Endymion",
+          "oldPoints": 0,
+          "newPoints": 3,
+          "code": 7656689
+        },
+        {
+          "name": "Regulus, the Prince of Endymion",
+          "oldPoints": 0,
+          "newPoints": 3,
+          "code": 96228804
+        },
+        {
+          "name": "Verre Magic – Lacrima of Light",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 73664385
+        },
+        {
+          "name": "Spell Power Mastery",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 38943357
+        },
+        {
+          "name": "Amano-Iwato",
+          "oldPoints": 0,
+          "newPoints": 20,
+          "code": 32181268
+        },
+        {
+          "name": "Arms of Genex Return Zero",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 61775475
+        },
+        {
+          "name": "Artifact Lancea",
+          "oldPoints": 1,
+          "newPoints": 2,
+          "code": 34267821
+        },
+        {
+          "name": "Ashtra’s Domain",
+          "oldPoints": 0,
+          "newPoints": 2,
+          "code": 37839434
+        },
+        {
+          "name": "Assault Blackwing – Kusanagi the Gathering Storm",
+          "oldPoints": 0,
+          "newPoints": 20,
+          "code": 31114334
+        },
+        {
+          "name": "Blizzard",
+          "oldPoints": 0,
+          "newPoints": 3,
+          "code": 51706604
+        },
+        {
+          "name": "Chimera the King of Phantom Beasts",
+          "oldPoints": 0,
+          "newPoints": 11,
+          "code": 1769875
+        },
+        {
+          "name": "Crystal Wing Synchro Dragon",
+          "oldPoints": 0,
+          "newPoints": 13,
+          "code": 50954680
+        },
+        {
+          "name": "Dark Ceruvim Irisfil",
+          "oldPoints": 0,
+          "newPoints": 3,
+          "code": 64626565
+        },
+        {
+          "name": "Elfnote Lucina",
+          "oldPoints": 1,
+          "newPoints": 8,
+          "code": 13597785
+        },
+        {
+          "name": "Ghost Ogre & Snow Rabbit",
+          "oldPoints": 4,
+          "newPoints": 5,
+          "code": 59438930
+        },
+        {
+          "name": "Jurrac Astero",
+          "oldPoints": 0,
+          "newPoints": 5,
+          "code": 52553102
+        },
+        {
+          "name": "Light and Darkness Ritual",
+          "oldPoints": 5,
+          "newPoints": 8,
+          "code": 33599853
+        },
+        {
+          "name": "Link Apple",
+          "oldPoints": 0,
+          "newPoints": 11,
+          "code": 7925734
+        },
+        {
+          "name": "Magistus Chorozo",
+          "oldPoints": 10,
+          "newPoints": 33,
+          "code": 66532962
+        },
+        {
+          "name": "Mixousia the Confounder",
+          "oldPoints": 0,
+          "newPoints": 3,
+          "code": 80843006
+        },
+        {
+          "name": "Planet Pathfinder",
+          "oldPoints": 3,
+          "newPoints": 4,
+          "code": 97526666
+        },
+        {
+          "name": "Pot of Sloth",
+          "oldPoints": 10,
+          "newPoints": 11,
+          "code": 98476659
+        },
+        {
+          "name": "Radiant Typhoon Swen",
+          "oldPoints": 0,
+          "newPoints": 4,
+          "code": 80538047
+        },
+        {
+          "name": "Skull Archfiend of Chaos",
+          "oldPoints": 20,
+          "newPoints": 33,
+          "code": 24088928
+        },
+        {
+          "name": "Skull Meister",
+          "oldPoints": 1,
+          "newPoints": 2,
+          "code": 67750322
+        },
+        {
+          "name": "Sorcerer of the Swamp",
+          "oldPoints": 0,
+          "newPoints": 4,
+          "code": 45223540
+        },
+        {
+          "name": "Traptantalizing Tune",
+          "oldPoints": 0,
+          "newPoints": 2,
+          "code": 48805472
+        },
+        {
+          "name": "Vanquish Soul Hollie Sue",
+          "oldPoints": 33,
+          "newPoints": 40,
+          "code": 93156774
+        },
+        {
+          "name": "Zoroa, the Magistus Verethragna",
+          "oldPoints": 0,
+          "newPoints": 11,
+          "code": 37260677
+        },
+        {
+          "name": "Adamancipator Mates",
+          "oldPoints": 10,
+          "newPoints": 7,
+          "code": 30068809
+        },
+        {
+          "name": "Alligator’s Dragon Knight",
+          "oldPoints": 4,
+          "newPoints": 3,
+          "code": 4881365
+        },
+        {
+          "name": "Ancient Gear Advance",
+          "oldPoints": 33,
+          "newPoints": 20,
+          "code": 4064925
+        },
+        {
+          "name": "Ancient Gear Statue",
+          "oldPoints": 33,
+          "newPoints": 20,
+          "code": 32762201
+        },
+        {
+          "name": "Angelechy Castellan",
+          "oldPoints": 20,
+          "newPoints": 10,
+          "code": 50284408
+        },
+        {
+          "name": "Big Welcome Labrynth",
+          "oldPoints": 15,
+          "newPoints": 13,
+          "code": 92714517
+        },
+        {
+          "name": "Bystial Baldrake",
+          "oldPoints": 13,
+          "newPoints": 10,
+          "code": 72656408
+        },
+        {
+          "name": "Bystial Druiswurm",
+          "oldPoints": 12,
+          "newPoints": 8,
+          "code": 6637331
+        },
+        {
+          "name": "Bystial Magnamhut",
+          "oldPoints": 20,
+          "newPoints": 18,
+          "code": 33854624
+        },
+        {
+          "name": "Celtic Mystic",
+          "oldPoints": 5,
+          "newPoints": 0,
+          "code": 50073633
+        },
+        {
+          "name": "Chaos Space",
+          "oldPoints": 13,
+          "newPoints": 11,
+          "code": 99266988
+        },
+        {
+          "name": "Charge of the Light Brigade",
+          "oldPoints": 15,
+          "newPoints": 13,
+          "code": 94886282
+        },
+        {
+          "name": "Crystron Sulfador",
+          "oldPoints": 3,
+          "newPoints": 1,
+          "code": 25865565
+        },
+        {
+          "name": "Crystron Sulfefnir",
+          "oldPoints": 2,
+          "newPoints": 0,
+          "code": 3422200
+        },
+        {
+          "name": "Dark City at Midnight",
+          "oldPoints": 5,
+          "newPoints": 4,
+          "code": 4663194
+        },
+        {
+          "name": "Destiny HERO – Destroyer Phoenix Enforcer",
+          "oldPoints": 7,
+          "newPoints": 4,
+          "code": 60461804
+        },
+        {
+          "name": "Destiny HERO – Doom Overlord",
+          "oldPoints": 5,
+          "newPoints": 4,
+          "code": 62542673
+        },
+        {
+          "name": "Dinowrestler Pankratops",
+          "oldPoints": 3,
+          "newPoints": 1,
+          "code": 82385847
+        },
+        {
+          "name": "Drytron Mu Beta Fafnir",
+          "oldPoints": 23,
+          "newPoints": 18,
+          "code": 1174075
+        },
+        {
+          "name": "Effect Veiler",
+          "oldPoints": 7,
+          "newPoints": 6,
+          "code": 97268402
+        },
+        {
+          "name": "EMERGENCY!",
+          "oldPoints": 7,
+          "newPoints": 3,
+          "code": 61292243
+        },
+        {
+          "name": "Evenly Matched",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 15693423
+        },
+        {
+          "name": "Exosister Betrayal",
+          "oldPoints": 18,
+          "newPoints": 15,
+          "code": 52335937
+        },
+        {
+          "name": "Exosister Mikailis",
+          "oldPoints": 11,
+          "newPoints": 10,
+          "code": 42741437
+        },
+        {
+          "name": "Exosister Pax",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 77913594
+        },
+        {
+          "name": "Fire King Courtier Ulcanix",
+          "oldPoints": 11,
+          "newPoints": 5,
+          "code": 44455560
+        },
+        {
+          "name": "Fire King High Avatar Kirin",
+          "oldPoints": 4,
+          "newPoints": 2,
+          "code": 2526224
+        },
+        {
+          "name": "Forbidden Crown",
+          "oldPoints": 10,
+          "newPoints": 8,
+          "code": 98829635
+        },
+        {
+          "name": "Forbidden Droplet",
+          "oldPoints": 10,
+          "newPoints": 7,
+          "code": 24299458
+        },
+        {
+          "name": "Gagaga Magician – Gagaga Magic",
+          "oldPoints": 6,
+          "newPoints": 4,
+          "code": 12908094
+        },
+        {
+          "name": "Ghost Belle & Haunted Mansion",
+          "oldPoints": 6,
+          "newPoints": 4,
+          "code": 73642296
+        },
+        {
+          "name": "Giant Trunade",
+          "oldPoints": 15,
+          "newPoints": 10,
+          "code": 42703248
+        },
+        {
+          "name": "Goblin Biker Big Gabonga",
+          "oldPoints": 11,
+          "newPoints": 10,
+          "code": 34001672
+        },
+        {
+          "name": "Goblin Biker Grand Breakout",
+          "oldPoints": 7,
+          "newPoints": 3,
+          "code": 29111045
+        },
+        {
+          "name": "Goblin Biker Grand Entrance",
+          "oldPoints": 15,
+          "newPoints": 10,
+          "code": 90711610
+        },
+        {
+          "name": "Gorgonic Umbral Horror",
+          "oldPoints": 10,
+          "newPoints": 5,
+          "code": 76548531
+        },
+        {
+          "name": "Illusion Gate",
+          "oldPoints": 10,
+          "newPoints": 4,
+          "code": 33017964
+        },
+        {
+          "name": "Iron Thunder",
+          "oldPoints": 11,
+          "newPoints": 8,
+          "code": 12682213
+        },
+        {
+          "name": "Incredible Ecclesia, the Virtuous",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 55273560
+        },
+        {
+          "name": "Infinite Impermanence",
+          "oldPoints": 8,
+          "newPoints": 7,
+          "code": 10045474
+        },
+        {
+          "name": "Junk Meister",
+          "oldPoints": 6,
+          "newPoints": 4,
+          "code": 73218792
+        },
+        {
+          "name": "Kashtira Fenrir",
+          "oldPoints": 20,
+          "newPoints": 11,
+          "code": 32909498
+        },
+        {
+          "name": "Lady Labrynth of the Silver Castle",
+          "oldPoints": 40,
+          "newPoints": 27,
+          "code": 81497285
+        },
+        {
+          "name": "Legendary Fire King Ponix",
+          "oldPoints": 7,
+          "newPoints": 2,
+          "code": 90681088
+        },
+        {
+          "name": "Lightning Storm",
+          "oldPoints": 10,
+          "newPoints": 8,
+          "code": 14532163
+        },
+        {
+          "name": "Malefic Paradigm Shift",
+          "oldPoints": 8,
+          "newPoints": 1,
+          "code": 5125629
+        },
+        {
+          "name": "Mimighoul Dungeon",
+          "oldPoints": 5,
+          "newPoints": 0,
+          "code": 86809440
+        },
+        {
+          "name": "Miscellaneousaurus",
+          "oldPoints": 67,
+          "newPoints": 51,
+          "code": 38572779
+        },
+        {
+          "name": "N.As.H. Knight",
+          "oldPoints": 10,
+          "newPoints": 7,
+          "code": 34876719
+        },
+        {
+          "name": "Nekroz of Brionac",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 26674724
+        },
+        {
+          "name": "Nibiru, the Primal Being",
+          "oldPoints": 8,
+          "newPoints": 7,
+          "code": 27204311
+        },
+        {
+          "name": "Noh-P.U.N.K. Foxy Tune",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 55920742
+        },
+        {
+          "name": "Psychic End Punisher",
+          "oldPoints": 15,
+          "newPoints": 11,
+          "code": 60465049
+        },
+        {
+          "name": "Quick Launch",
+          "oldPoints": 25,
+          "newPoints": 20,
+          "code": 31443476
+        },
+        {
+          "name": "Radiant Typhoon Chant",
+          "oldPoints": 7,
+          "newPoints": 4,
+          "code": 67115133
+        },
+        {
+          "name": "Radiant Typhoon Eldam",
+          "oldPoints": 7,
+          "newPoints": 4,
+          "code": 54143349
+        },
+        {
+          "name": "Radiant Typhoon Krosea",
+          "oldPoints": 20,
+          "newPoints": 18,
+          "code": 16922142
+        },
+        {
+          "name": "Radiant Typhoon Vision",
+          "oldPoints": 10,
+          "newPoints": 7,
+          "code": 20508881
+        },
+        {
+          "name": "Reasoning",
+          "oldPoints": 15,
+          "newPoints": 11,
+          "code": 58577036
+        },
+        {
+          "name": "Rescue-ACE Preventer",
+          "oldPoints": 3,
+          "newPoints": 0,
+          "code": 41443249
+        },
+        {
+          "name": "Runick Tip",
+          "oldPoints": 7,
+          "newPoints": 3,
+          "code": 31562086
+        },
+        {
+          "name": "Seventh Tachyon",
+          "oldPoints": 11,
+          "newPoints": 7,
+          "code": 7477101
+        },
+        {
+          "name": "Sengenjin Wakes from a Millennium",
+          "oldPoints": 21,
+          "newPoints": 13,
+          "code": 38775407
+        },
+        {
+          "name": "Shining Umbral Horror",
+          "oldPoints": 7,
+          "newPoints": 2,
+          "code": 3064783
+        },
+        {
+          "name": "Sky Striker Mobilize – Engage!",
+          "oldPoints": 7,
+          "newPoints": 4,
+          "code": 63166095
+        },
+        {
+          "name": "Sixth Sense",
+          "oldPoints": 21,
+          "newPoints": 15,
+          "code": 3280747
+        },
+        {
+          "name": "Speedroid Terrortop",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 81275020
+        },
+        {
+          "name": "Spell Card “Soul Exchange”",
+          "oldPoints": 13,
+          "newPoints": 11,
+          "code": 15735108
+        },
+        {
+          "name": "Spell Power Attainment",
+          "oldPoints": 11,
+          "newPoints": 7,
+          "code": 39123673
+        },
+        {
+          "name": "Spell Shattering Sword",
+          "oldPoints": 5,
+          "newPoints": 3,
+          "code": 77456448
+        },
+        {
+          "name": "Superconductive Plasma Blast",
+          "oldPoints": 5,
+          "newPoints": 3,
+          "code": 51869363
+        },
+        {
+          "name": "Swordsoul Grandmaster – Chixiao",
+          "oldPoints": 10,
+          "newPoints": 7,
+          "code": 69248256
+        },
+        {
+          "name": "The Fallen & The Virtuous",
+          "oldPoints": 40,
+          "newPoints": 22,
+          "code": 30271097
+        },
+        {
+          "name": "The Phantom Knights of Break Sword",
+          "oldPoints": 1,
+          "newPoints": 0,
+          "code": 62709239
+        },
+        {
+          "name": "The Zombie Vampire",
+          "oldPoints": 40,
+          "newPoints": 33,
+          "code": 73082255
+        },
+        {
+          "name": "Trirealm Rift Delectation",
+          "oldPoints": 13,
+          "newPoints": 10,
+          "code": 96205925
+        },
+        {
+          "name": "Trirealm Rift Vilvortex",
+          "oldPoints": 20,
+          "newPoints": 15,
+          "code": 33700664
+        },
+        {
+          "name": "Trishula, Dragon of the Ice Barrier",
+          "oldPoints": 13,
+          "newPoints": 11,
+          "code": 52687916
+        },
+        {
+          "name": "Ultimate Slayer",
+          "oldPoints": 1,
+          "newPoints": 0,
+          "code": 2263869
+        },
+        {
+          "name": "V Umbral Horror",
+          "oldPoints": 7,
+          "newPoints": 2,
+          "code": 39053882
+        },
+        {
+          "name": "Vanquish Soul Jiaolong",
+          "oldPoints": 11,
+          "newPoints": 7,
+          "code": 9091064
+        },
+        {
+          "name": "Vanquish Soul Razen",
+          "oldPoints": 11,
+          "newPoints": 7,
+          "code": 29302858
+        },
+        {
+          "name": "Winged Kuriboh Sabatiel LV10",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 40237839
+        },
+        {
+          "name": "Zenet Per Aarkh",
+          "oldPoints": 7,
+          "newPoints": 5,
+          "code": 72278590
+        },
+        {
+          "name": "Zenet Revelator Nefertari",
+          "oldPoints": 5,
+          "newPoints": 3,
+          "code": 84512726
+        },
+        {
+          "name": "Zenet-Nakhte Sphinx",
+          "oldPoints": 25,
+          "newPoints": 20,
+          "code": 47095439
+        }
+      ]
     }
   ]
 }
