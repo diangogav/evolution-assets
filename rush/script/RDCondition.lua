@@ -421,6 +421,16 @@ end
 function RushDuel.IsPlayerCanActivateTrapBattle(player)
     return RushDuel.IsPlayerCanActivateTrap(player) and not Duel.IsPlayerAffectedByEffect(player, EFFECT_PLAYER_CANNOT_ACTIVATE_TRAP_BATTLE)
 end
+-- 条件: 玩家是否能够进行 X 次以上的攻击宣言
+function RushDuel.IsPlayerCanAttackXTimes(player, count)
+    local effects = {Duel.IsPlayerAffectedByEffect(player, EFFECT_MAX_ATTACK_ANNOUNCE_COUNT)}
+    for i, effect in ipairs(effects) do
+        if effect:GetValue() < count then
+            return false
+        end
+    end
+    return true
+end
 
 -- 额外条件: 最后的操作是否包含某种卡
 function RushDuel.IsOperatedGroupExists(filter, count, expect)

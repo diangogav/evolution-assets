@@ -37,22 +37,10 @@ function cm.condition2(e,tp,eg,ep,ev,re,r,rp)
 end
 cm.cost=RD.CostSendMZoneToGrave(Card.IsAbleToGraveAsCost,1,1,false)
 function cm.target(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.GetFlagEffect(tp,m)==0 end
+	if chk==0 then return RD.IsPlayerCanAttackXTimes(tp,2) end
 end
 function cm.activate(e,tp,eg,ep,ev,re,r,rp)
-	if Duel.GetFlagEffect(tp,m)~=0 then return end
-	RD.CreateHintEffect(e,aux.Stringid(m,1),tp,0,1,RESET_PHASE+PHASE_END)
-	--Attack Once
-	local e1=Effect.CreateEffect(e:GetHandler())
-	e1:SetType(EFFECT_TYPE_FIELD)
-	e1:SetCode(EFFECT_ATTACK_COST)
-	e1:SetProperty(EFFECT_FLAG_PLAYER_TARGET)
-	e1:SetTargetRange(0,1)
-	e1:SetCost(cm.atkcost)
-	e1:SetOperation(cm.atkop)
-	e1:SetReset(RESET_PHASE+PHASE_END)
-	Duel.RegisterEffect(e1,tp)
-	Duel.RegisterFlagEffect(tp,m,RESET_PHASE+PHASE_END,0,1)
+	RD.CreateLimitAttackCountEffect(e,aux.Stringid(m,1),1,tp,0,1,RESET_PHASE+PHASE_END)
 	RD.CanSelectAndDoAction(aux.Stringid(m,2),HINTMSG_CONTROL,cm.ntrfilter,tp,0,LOCATION_MZONE,1,1,nil,function(g)
 		Duel.GetControl(g,tp)
 	end)

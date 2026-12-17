@@ -291,7 +291,15 @@ function RushDuel.CreateLimitAttackCountEffect(e, desc, count, player, s_range, 
     end)
     e2:SetReset(reset)
     Duel.RegisterEffect(e2, player)
-    return e1, e2
+    local e3 = Effect.CreateEffect(e:GetHandler())
+    e3:SetType(EFFECT_TYPE_FIELD)
+    e3:SetCode(EFFECT_MAX_ATTACK_ANNOUNCE_COUNT)
+    e3:SetProperty(EFFECT_FLAG_PLAYER_TARGET)
+    e3:SetTargetRange(s_range, o_range)
+    e3:SetValue(count)
+    e3:SetReset(reset)
+    Duel.RegisterEffect(e3, player)
+    return e1, e2, e3
 end
 -- 创建限制: 不能发动卡的效果
 function RushDuel.CreateCannotActivateMix(e, desc, player, s_range, o_range, reset, value)
