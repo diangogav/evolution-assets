@@ -791,6 +791,14 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120109071": {
+    "en": "Felt the Virtuous Lamb",
+    "en_lore": "Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn.",
+    "en_req": "During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120110001": {
     "en": "Multistrike Dragon Dragias",
     "en_lore": "This turn, if this card destroyed a monster by battle, it can make a second attack during that Battle Phase.",

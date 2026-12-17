@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "pipeline": "rush",
-  "generatedAt": "2026-11-23T17:36:49.149Z",
-  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/45229488464",
+  "generatedAt": "2026-12-17T12:34:13.814Z",
+  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/50053849423",
   "steps": [
     {
       "step": "check-mdpro4",
       "status": "unchanged",
-      "upstreamCommit": "02019d6b686b348dff1a25d9cec375af8c08ed58",
-      "previousCommit": "02019d6b686b348dff1a25d9cec375af8c08ed58",
+      "upstreamCommit": "4da40c89c492204b80e61aabe70f1ee23680cb28",
+      "previousCommit": "4da40c89c492204b80e61aabe70f1ee23680cb28",
       "counts": {
         "en": {
           "datas": 4264,
@@ -30,7 +30,7 @@
     },
     {
       "step": "build-lflist",
-      "status": "changed",
+      "status": "unchanged",
       "regulation": "2026.10 Rush Duel",
       "counts": {
         "forbidden": 3,
@@ -44,20 +44,8 @@
       "status": "changed",
       "mapped": [
         {
-          "id": "120313001",
-          "title": "Elemental HERO Prisma (Rush Duel)"
-        },
-        {
-          "id": "120313019",
-          "title": "Vampire Lord (Rush Duel)"
-        },
-        {
-          "id": "120313021",
-          "title": "Vampire Genesis (Rush Duel)"
-        },
-        {
-          "id": "120313067",
-          "title": "Vampire Lady (Rush Duel)"
+          "id": "120109071",
+          "title": "Felt the Virtuous Lamb"
         }
       ],
       "unresolved": {
@@ -116,19 +104,17 @@
       "step": "fetch-translations",
       "status": "changed",
       "gained": [
-        "120313019",
-        "120313021",
-        "120313067"
+        "120109071"
       ],
       "missing": [
         "Dynamight Dino Dynamix",
         "Dynamail Dino Dynamix"
       ],
-      "entries": 3462,
+      "entries": 3463,
       "coverage": {
-        "en": 3462,
-        "en_lore": 3455,
-        "en_req": 3026,
+        "en": 3463,
+        "en_lore": 3456,
+        "en_req": 3027,
         "es": 529,
         "es_lore": 419,
         "es_req": 302
@@ -145,7 +131,7 @@
           },
           {
             "name": "RD Patch.cdb",
-            "rows": 59
+            "rows": 60
           },
           {
             "name": "RD Alternate.cdb",
@@ -153,18 +139,18 @@
           }
         ],
         "aliasRows": 747,
-        "total": 4380
+        "total": 4381
       },
       "variants": {
         "en": {
           "name": {
-            "translations": 4192,
+            "translations": 4193,
             "mdpro4": 93,
             "alias.mdpro4": 95,
             "zh": 0
           },
           "desc": {
-            "translations": 4183,
+            "translations": 4184,
             "mdpro4": 91,
             "alias.mdpro4": 95,
             "zh": 11
@@ -174,9 +160,9 @@
           "name": {
             "translations": 603,
             "base": 421,
-            "mdpro4": 2180,
+            "mdpro4": 2185,
             "alias.mdpro4": 76,
-            "en.translations": 1040,
+            "en.translations": 1036,
             "en.mdpro4": 29,
             "en.alias.mdpro4": 31,
             "zh": 0
@@ -186,13 +172,13 @@
             "base": 120,
             "mdpro4": 3648,
             "alias.mdpro4": 111,
-            "en.translations": 7,
+            "en.translations": 8,
             "en.mdpro4": 0,
             "en.alias.mdpro4": 0,
             "zh": 11
           },
           "telltales": {
-            "count": 762,
+            "count": 757,
             "sample": [
               120102002,
               120102010,
@@ -217,27 +203,27 @@
         ]
       },
       "effectStrings": {
-        "total": 5959,
+        "total": 5963,
         "en": {
-          "replaced": 4776,
-          "nonChinese": 5942,
+          "replaced": 4774,
+          "nonChinese": 5939,
           "sources": {
             "dictionary": 3771,
-            "mdpro4": 1005,
+            "mdpro4": 1003,
             "mdpro4.en": 0,
-            "original": 1166,
-            "zh": 17
+            "original": 1165,
+            "zh": 24
           }
         },
         "es": {
-          "replaced": 4776,
-          "nonChinese": 5942,
+          "replaced": 4774,
+          "nonChinese": 5939,
           "sources": {
             "dictionary": 3758,
-            "mdpro4": 1018,
-            "mdpro4.en": 0,
-            "original": 1166,
-            "zh": 17
+            "mdpro4": 1011,
+            "mdpro4.en": 5,
+            "original": 1165,
+            "zh": 24
           }
         }
       },
@@ -280,27 +266,9 @@
   "events": {
     "cardsAdded": [
       {
-        "id": "120313001",
-        "zh": "元素英雄 棱镜侠",
-        "en": "Elemental HERO Prisma",
-        "es": null
-      },
-      {
-        "id": "120313019",
-        "zh": "吸血鬼领主",
-        "en": "Vampire Lord",
-        "es": null
-      },
-      {
-        "id": "120313021",
-        "zh": "吸血鬼创世主",
-        "en": "Vampire Genesis",
-        "es": null
-      },
-      {
-        "id": "120313067",
-        "zh": "吸血鬼女郎",
-        "en": "Vampire Lady",
+        "id": "120109071",
+        "zh": "善良的羔羊 菲鲁特",
+        "en": "Felt the Virtuous Lamb",
         "es": null
       }
     ],
