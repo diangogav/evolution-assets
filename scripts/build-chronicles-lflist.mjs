@@ -20,6 +20,10 @@ export const LIMITED_CARDS = [
 	83764719, // Monster Reborn
 	4031928, // Change of Heart
 	78010363, // Witch of the Black Forest
+	17375316, // Confiscation
+	42829885, // The Forceful Sentry
+	74191942, // Painful Choice
+	61740673, // Imperial Order
 ];
 
 const HEADER = `#[${NAME}]
