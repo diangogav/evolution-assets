@@ -26,6 +26,7 @@ const MANIFEST_PATH = "version-manifest.json";
 // gzip names the uncompressed file in `raw`: the hash is taken over that one,
 // because the client hashes the bytes it has after decompressing.
 export const REPO_ASSETS = [
+	{ id: "lflist:evolution:chronicles", path: "lflist/chronicles.lflist.conf" },
 	{ id: "lflist:evolution:edison", path: "lflist/edison.lflist.conf" },
 	{ id: "lflist:evolution:goat", path: "lflist/goat.lflist.conf" },
 	{ id: "lflist:evolution:jtp", path: "lflist/jtp.lflist.conf" },

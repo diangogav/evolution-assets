@@ -117,6 +117,13 @@ idempotent, so re-run it after editing the JSON. The scripts themselves live in
 the private pre-errata repository, which also holds the registry with each
 card's source, ruling and first-print date.
 
+## Chronicles ban list
+
+`lflist/chronicles.lflist.conf` is the Goat Format list with five of its
+forbidden cards allowed at one copy. It is generated, not hand-edited: run
+`node scripts/build-chronicles-lflist.mjs` after any change to the Goat list. A
+test fails when the two drift apart.
+
 ## Genesys ban list
 
 `lflist/md.lflist.conf` is the Master Duel list the duel server uses for `md`

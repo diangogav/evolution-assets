@@ -17,6 +17,7 @@
 import { readFileSync } from "node:fs";
 
 const LFLISTS = [
+	"lflist/chronicles.lflist.conf",
 	"lflist/edison.lflist.conf",
 	"lflist/goat.lflist.conf",
 	"lflist/jtp.lflist.conf",
