@@ -8,6 +8,7 @@ on:
     branches:
       - main
     paths:
+      - "lflist/chronicles.lflist.conf"
       - "lflist/edison.lflist.conf"
       - "lflist/goat.lflist.conf"
       - "lflist/jtp.lflist.conf"
