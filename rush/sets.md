@@ -43,7 +43,8 @@ https://yugipedia.com/wiki/Category:Rush_Duel_cards
 - **November 7, 2026**: Jointech of Passion (RD/KP27-JP): `120310XXX`
 - **January 21, 2027**: Limited Pack Another Style Edition (RD/LP02-JP): `120311XXX`
 - **December 19, 2026**: Rush Duel Promotion Pack 2027 (RD/27PR-JP): `120312XXX`
-- **February 13, 2027**: Shaman Bandit of the Ensemble (RD/KP28): `120313XXX`
+- **February 13, 2027**: Shaman Bandit of the Ensemble (RD/KP28-JP): `120313XXX`
+- **October 1, 2026**: Special Victory Pack 2026 Vol.3 (RD/S263-JP): `120314XXX`
 
 # Archived
 - **April 3, 2020** : Saikyō Jump May 2020 promotional card (RD/SJMP-JP) : `120100XXX`
@@ -178,7 +179,7 @@ https://yugipedia.com/wiki/Category:Rush_Duel_cards
 - **June 4, 2024**: Yu-Gi-Oh! GO RUSH!! Volume 4 promotional card (RD/CGR4-JP): `120245003`
 - **July 4, 2024**: Saikyō Jump August 2024 promotional card (RD/SJMP-JP): `120109XXX`
 - **July 13, 2024**: Structure Deck: Birth of Hero (RD/SD0B-JP) `120263XXX`
-- **July 21, 2024**: Jump Victory Carnival 2024 promotional card (RD/VC24) `120267XXX`
+- **July 21, 2024**: Jump Victory Carnival 2024 promotional card (RD/VC24-JP) `120267XXX`
 - **August 2, 2024**: Saikyō Jump September 2024 promotional card (RD/SJMP-JP): `120109XXX`
 - **August 10, 2024**: Dark Matter of Phantoms (RD/KP18-JP): `120264XXX`
 - **September 4, 2024**: Saikyō Jump October 2024 promotional card (RD/SJMP-JP): `120109XXX`

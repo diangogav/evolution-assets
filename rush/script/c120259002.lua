@@ -8,7 +8,7 @@ function cm.initial_effect(c)
 	e1:SetProperty(EFFECT_FLAG_PLAYER_TARGET)
 	e1:SetRange(LOCATION_MZONE)
 	e1:SetTargetRange(1,0)
-	e2:SetCondition(cm.drawcon)
+	e1:SetCondition(cm.drawcon)
 	e1:SetValue(cm.drawval)
 	c:RegisterEffect(e1)
 	--Continuous Effect
