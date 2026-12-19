@@ -2,6 +2,71 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-city-challenges",
+      "date": "2026-12-19",
+      "tone": "blue",
+      "title": {
+        "es-419": "Retos en la ciudad",
+        "en": "Challenges in the city"
+      },
+      "summary": {
+        "es-419": "La piedra de la plaza muestra quién está en la ciudad. Toca a un duelista para retarlo a un duelo de arena: si acepta, se paga como cualquier duelo de arena. Puedes silenciar los retos si prefieres jugar tranquilo.",
+        "en": "The stone in the square shows who is in the city. Tap a duelist to challenge them to an arena duel: if they accept, it pays like any arena duel. You can mute challenges if you want to play in peace."
+      }
+    },
+    {
+      "id": "chronicles-blessings-per-type",
+      "date": "2026-12-19",
+      "tone": "arcane",
+      "title": {
+        "es-419": "Una bendición de cada tipo",
+        "en": "One blessing of each type"
+      },
+      "summary": {
+        "es-419": "Ahora puedes tener activa una bendición de experiencia y otra de runas a la vez, y sus bonos se suman. Elígelas en el palacio; la barra de arriba muestra las que llevas.",
+        "en": "You can now keep one experience blessing and one rune blessing active at the same time, and their bonuses add up. Pick them in the palace; the top bar shows the ones you carry."
+      }
+    },
+    {
+      "id": "chronicles-square-chat-day",
+      "date": "2026-12-19",
+      "tone": "blue",
+      "title": {
+        "es-419": "La plaza recuerda un día",
+        "en": "The square remembers a day"
+      },
+      "summary": {
+        "es-419": "Las palabras de la plaza ya no se borran a la hora: duran un día, hasta los últimos 100 mensajes. Si vuelves más tarde, verás lo que se dijo.",
+        "en": "Words in the square no longer fade after an hour: they last a day, up to the last 100 messages. Come back later and you will see what was said."
+      }
+    },
+    {
+      "id": "chronicles-mythology-avatars",
+      "date": "2026-12-19",
+      "tone": "gold",
+      "title": {
+        "es-419": "Zeus, Kitsune y Quetzalcóatl",
+        "en": "Zeus, Kitsune and Quetzalcóatl"
+      },
+      "summary": {
+        "es-419": "Llegan tres avatares animados de donador, uno por mitología: Zeus, Kitsune y Quetzalcóatl. Son un adelanto de los panteones que vienen a Evolution.",
+        "en": "Three animated donor avatars arrive, one per mythology: Zeus, Kitsune and Quetzalcóatl. They are a first look at the pantheons coming to Evolution."
+      }
+    },
+    {
+      "id": "chronicles-new-cards-tag",
+      "date": "2026-12-19",
+      "tone": "arcane",
+      "title": {
+        "es-419": "Tus cartas nuevas, marcadas",
+        "en": "Your new cards, marked"
+      },
+      "summary": {
+        "es-419": "Las cartas que acabas de conseguir llevan una cinta roja de «nueva» en el taller de mazos, hasta que guardes el mazo. Así ves de un vistazo qué ganaste.",
+        "en": "Cards you just got carry a red “new” ribbon in the deck workshop until you save your deck. You can see at a glance what you won."
+      }
+    },
+    {
       "id": "chronicles-temple-offering",
       "date": "2026-12-19",
       "tone": "gold",
