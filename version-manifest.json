@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:30:56.658Z",
+  "generatedAt": "2026-12-21T16:59:32.665Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -58,7 +58,7 @@
       "bytes": 106496,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-20T13:36:05.077Z",
+      "mirroredAt": "2026-12-21T16:59:32.665Z",
       "commitSha": "518e2918ac9a88a927ec3633514560f077166e88",
       "commitDate": "2026-12-19T13:26:09Z"
     },
@@ -68,9 +68,9 @@
       "bytes": 106496,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-20T13:36:05.077Z",
-      "commitSha": "518e2918ac9a88a927ec3633514560f077166e88",
-      "commitDate": "2026-12-19T13:26:09Z"
+      "mirroredAt": "2026-12-21T16:59:32.665Z",
+      "commitSha": "00639b53eeea09484c97e694c271211ea051164f",
+      "commitDate": "2026-12-20T13:36:05Z"
     },
     "cdb:prerelease:es": {
       "path": "cdb/prerelease.es.cdb.gz",
@@ -78,9 +78,9 @@
       "bytes": 106496,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-20T13:36:05.077Z",
-      "commitSha": "518e2918ac9a88a927ec3633514560f077166e88",
-      "commitDate": "2026-12-19T13:26:09Z"
+      "mirroredAt": "2026-12-21T16:59:32.665Z",
+      "commitSha": "00639b53eeea09484c97e694c271211ea051164f",
+      "commitDate": "2026-12-20T13:36:05Z"
     },
     "lflist:evolution:genesys": {
       "path": "lflist/genesys.lflist.conf",
