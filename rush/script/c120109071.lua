@@ -1,5 +1,5 @@
 local cm,m=GetID()
-cm.name="善良的羔羊 菲鲁特"
+cm.name="善良的羔羊 小羊皮"
 function cm.initial_effect(c)
 	Duel.AddCustomActivityCounter(m,ACTIVITY_CHAIN,cm.chainfilter)
 	--No Damage

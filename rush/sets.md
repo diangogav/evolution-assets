@@ -45,6 +45,7 @@ https://yugipedia.com/wiki/Category:Rush_Duel_cards
 - **December 19, 2026**: Rush Duel Promotion Pack 2027 (RD/27PR-JP): `120312XXX`
 - **February 13, 2027**: Shaman Bandit of the Ensemble (RD/KP28-JP): `120313XXX`
 - **October 1, 2026**: Special Victory Pack 2026 Vol.3 (RD/S263-JP): `120314XXX`
+- **January 1, 2027**: Special Victory Pack 2026 Vol.4 (RD/S264-JP): `120315XXX`
 
 # Archived
 - **April 3, 2020** : Saikyō Jump May 2020 promotional card (RD/SJMP-JP) : `120100XXX`

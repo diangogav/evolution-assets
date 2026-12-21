@@ -26,6 +26,8 @@ end
 function RushDuel.InitRule()
     -- 禁用最左与最右列
     RushDuel.CreateFieldGlobalEffect(false, EFFECT_DISABLE_FIELD, function()
+        -- 极大魔法机制不明，作为备用方案 (Plan B)
+        -- return 0x0A6A0A6A
         return 0x11711171
     end)
     -- 抽卡阶段, 抽卡至5张, 超过5张时改为抽1张

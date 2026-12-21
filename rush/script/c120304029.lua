@@ -15,9 +15,6 @@ function cm.initial_effect(c)
 	c:RegisterEffect(e1)
 end
 --To Hand
-function cm.confilter(c)
-	return c:IsType(TYPE_MONSTER)
-end
 function cm.filter(c)
 	return (cm.filter1(c) or cm.filter2(c)) and c:IsAbleToHand()
 end

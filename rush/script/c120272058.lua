@@ -29,7 +29,7 @@ function cm.activate(e,tp,eg,ep,ev,re,r,rp)
 	if tc:IsRelateToEffect(e) then
 		if e:GetLabel()==1 then
 			local og=tc:GetMaterial()
-			if Duel.SpecialSummon(tc,0,tp,tc:GetPreviousControler(),false,false,tc:GetPreviousPosition())~=0 then
+			if Duel.SpecialSummon(tc,0,tp,tc:GetPreviousControler(),false,false,tc:GetPreviousPosition(),0x4)~=0 then
 				tc:SetMaterial(og)
 				Duel.Overlay(tc,og)
 				RD.EnableMaximumMode(tc,RESET_EVENT+RESETS_STANDARD)

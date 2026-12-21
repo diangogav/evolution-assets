@@ -529,6 +529,22 @@ function RushDuel.SendDeckTopToGraveAndCanSelectGroup(player, count, desc, hint,
     end
     return Group.CreateGroup(), Group.CreateGroup()
 end
+-- 操作: 可以从卡组上面把卡送去墓地, 并可以选择被送去墓地的卡片
+function RushDuel.CanSendDeckTopToGraveAndCanSelect(desc1, player, count, break_effect, desc2, hint, filter, min, max, ...)
+    if RushDuel.CanDiscardDeck(desc1, player, count, count, break_effect) ~= 0 then
+        local g = Duel.GetOperatedGroup()
+        local mg = g:Filter(filter, nil, ...)
+        if #mg >= min then
+            local sg = RushDuel.CanSelect(desc2, hint, player, mg, nil, min, max)
+            if sg and #sg > 0 then
+                g:Sub(sg)
+                return sg, g
+            end
+        end
+        return Group.CreateGroup(), g
+    end
+    return Group.CreateGroup(), Group.CreateGroup()
+end
 -- 可选操作: 把怪兽或魔陷盖放
 function RushDuel.CanSetCard(player, desc, card, effect, break_effect)
     local b1 = card:IsType(TYPE_MONSTER) and Duel.GetLocationCount(player, LOCATION_MZONE) > 0 and card:IsCanBeSpecialSummoned(effect, 0, player, false, false, POS_FACEDOWN_DEFENSE)
