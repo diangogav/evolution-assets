@@ -2,6 +2,32 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-arena-tournament",
+      "date": "2026-12-21",
+      "tone": "gold",
+      "title": {
+        "es-419": "Torneo de la arena cada viernes",
+        "en": "Arena tournament every Friday"
+      },
+      "summary": {
+        "es-419": "Cada viernes de 15:00 a 16:00 (hora de Venezuela) la arena es un torneo: victoria contra un jugador 3 puntos, contra el bot 2 y derrota 1. Premios: 1º 3 sobres y 300 runas, 2º 2 sobres y 150, 3º 1 sobre y 100, y 1 sobre para quien juegue 3 duelos o más. El podio queda grabado en el muro. Abre la arena para ver la tabla en vivo.",
+        "en": "Every Friday from 19:00 to 20:00 UTC the arena becomes a tournament: a win over a player is 3 points, over the bot 2, a loss 1. Prizes: 1st 3 packs and 300 runes, 2nd 2 packs and 150, 3rd 1 pack and 100, and 1 pack for anyone who plays 3 duels or more. The podium is carved on the wall. Open the arena to see the live table."
+      }
+    },
+    {
+      "id": "chronicles-weekly-calendar",
+      "date": "2026-12-21",
+      "tone": "arcane",
+      "title": {
+        "es-419": "Cada día trae algo",
+        "en": "Every day brings something"
+      },
+      "summary": {
+        "es-419": "Lunes: arena con runas ×1.5. Martes: los rivales sueltan su carta el doble. Miércoles: XP ×2. Jueves: sobres −20% en el bazar. Viernes: torneo de la arena. Fin de semana: runas ×1.5 en todos los duelos. Toca la etiqueta del día en el mapa para ver la semana y a qué hora empieza cada día en tu zona.",
+        "en": "Monday: arena runes ×1.5. Tuesday: rivals drop their cards twice as often. Wednesday: XP ×2. Thursday: packs −20% at the bazaar. Friday: the arena tournament. Weekend: runes ×1.5 in every duel. Tap the day's tag on the map to see the week and when each day starts where you live."
+      }
+    },
+    {
       "id": "chronicles-city-challenges",
       "date": "2026-12-19",
       "tone": "blue",
