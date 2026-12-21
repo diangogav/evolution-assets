@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - "lflist/*.conf"
+      - "cdb/jtp.en.cdb"
+      - "cdb/jtp.es.cdb"
+      - "scripts/jtp-card-pool.test.mjs"
       - "scripts/validate-lflist.mjs"
       - "scripts/validate-lflist.test.mjs"
   workflow_dispatch: {}
