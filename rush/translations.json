@@ -27679,6 +27679,46 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313003": {
+    "en": "Mug Rebab",
+    "en_lore": "Excavate the top 3 cards of your Deck. You can add 1 excavated WIND Attribute Psychic Type monster and/or 1 Equip Spell Card to your hand. Place the other cards on the bottom of your Deck in any order. This turn, you cannot activate the effect of \"Mug Rebab\".",
+    "en_req": "Change the battle position of this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313004": {
+    "en": "Open Serena - Banjyoti",
+    "en_lore": "Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, you can Special Summon 1 Level 7 WIND Attribute Psychic Type Effect Monster from your hand face-up to your field. ●The equipped monster gains 600 ATK/DEF.",
+    "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313005": {
+    "en": "Open Serena - Plectral",
+    "en_lore": "Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, you can destroy 1 face-up Spell Card on your opponent's field. ●The equipped monster gains 400 ATK/DEF, and during your turn, your opponent cannot activate Trap Cards when it declares an attack.",
+    "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313006": {
+    "en": "Igil Flageoraider",
+    "en_lore": "This turn, this face-up card can be treated as 2 Tributes for the Tribute Summon of a WIND Attribute Psychic Type monster in Attack Position. Then, you can add 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your hand.",
+    "en_req": "Send 1 card from your hand to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313007": {
+    "en": "Open Serena - Harpa Anima",
+    "en_lore": "Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, if your opponent has 2 or less cards in their hand, they draw 3 cards. ●The equipped monster gains 400 ATK/DEF, and cannot be destroyed by card effects.",
+    "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313019": {
     "en": "Vampire Lord",
     "en_lore": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of the Draw Phase of your next turn, you can Special Summon 1 \"Vampire Lord\" from your Graveyard face-up to your field.",
@@ -27695,10 +27735,82 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313036": {
+    "en": "Prodigy Phrase the Ode to the Colors of the Moon",
+    "en_lore": "Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\".",
+    "en_req": "During your Main Phase that you Fusion Summoned this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313037": {
+    "en": "Mahavaioray the Melody Maker Whirlwind",
+    "en_lore": "Equip 1 Equip Spell Card from your Graveyard to this card that can equip to it. Then, this card gains 500 ATK until the end of this turn.",
+    "en_req": "During your Main Phase that you Fusion Summoned this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313038": {
+    "en": "Pirate of the Aportless Supreme Sea Winds",
+    "en_lore": "Destroy 1 card on your opponent's field. Then, you can look at your opponent's hand. If you do, you can Special Summon 1 monster from their hand face-up to your field.",
+    "en_req": "During your Main Phase that you Fusion Summoned this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313051": {
+    "en": "Doubletime Bliss Thief",
+    "en_lore": "Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower WIND Attribute Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent.",
+    "en_req": "During a turn you have not activated \"Doubletime Bliss Thief\".",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313067": {
     "en": "Vampire Lady",
     "en_lore": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck.",
     "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120315001": {
+    "en": "Mad Rare Amy",
+    "en_lore": "Increase or reduce the Level of 1 face-up Level 4 or higher monster on the field by 1-3 until the end of this turn. Then, you can add 1 \"Mad Rare Beeko\" from your Graveyard to your hand. Until the end of this turn, you cannot Special Summon monsters or activate the effect of \"Mad Rare Amy\".",
+    "en_req": "Send the top card of your Deck to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120315002": {
+    "en": "Mad Rare Beeko",
+    "en_lore": "Increase or reduce the Level of 1 face-up Level 4 or higher monster on the field by 1-3 until the end of this turn. Then, you can add 1 \"Mad Rare Amy\" from your Graveyard to your hand. Until the end of this turn, you cannot Special Summon monsters or activate the effect of \"Mad Rare Beeko\".",
+    "en_req": "Send the top card of your Deck to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120315003": {
+    "en": "Chaos Winged Dragon",
+    "en_lore": "Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+    "en_req": "During your Main Phase that you Normal or Special Summoned this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120315004": {
+    "en": "Dynamajesty Dino Dynakaiser",
+    "en_lore": "Make 1 face-up monster on the field lose 800 ATK until the end of this turn. Then, you can add 1 Dinosaur Type Maximum Monster from your Graveyard to your hand.",
+    "en_req": "Send the top card of your Deck to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120315005": {
+    "en": "Sacrificial Summon",
+    "en_lore": "Special Summon 1 Effect Monster from your hand face-up to your field. If you sent an Effect Monster whose original Level is 7 or higher to the Graveyard to meet the requirement, the monster Special Summoned by this effect can make up to 2 attacks on monsters this turn.",
+    "en_req": "Send 1 face-up monster with 1600 or more ATK from your field to the Graveyard.",
     "es": "",
     "es_lore": "",
     "es_req": ""
