@@ -1,0 +1,1377 @@
+{
+  "schema": 1,
+  "releases": {
+    "es-419": [
+      {
+        "version": "1.8.1",
+        "date": "1 de diciembre de 2026",
+        "title": "Temporada 8",
+        "summary": "Empieza la Temporada 8: los puntos y los rangos arrancan de cero y tu ELO sigue donde lo dejaste.",
+        "chapters": [
+          {
+            "eyebrow": "Temporada",
+            "title": "Temporada 8",
+            "description": "Un ranking nuevo, con el mismo ELO.",
+            "tone": "gold",
+            "items": [
+              "Los puntos y los rangos empiezan de cero",
+              "Tu ELO se mantiene: sigues con el que tenías al cerrar la Temporada 7",
+              "Tu perfil ya no muestra un puesto en el ranking antes de tu primera partida de la temporada"
+            ]
+          },
+          {
+            "eyebrow": "Podio",
+            "title": "Campeones de la Temporada 7",
+            "description": "Felicidades a quienes cerraron arriba.",
+            "tone": "arcane",
+            "items": [
+              "TCG: 1.º Fuku, 2.º Kiiro, 3.º K R O N N O",
+              "Edison: 1.º IA, 2.º AVIATOR2001, 3.º Chazz_666",
+              "Global: 1.º Fuku, 2.º Kiiro, 3.º YamiHenri",
+              "Los campeones estrenan su tapete de campeón, y todo el podio recibe el avatar Laureate y esencia",
+              "ELO más alto al cierre: DON en TCG (1252) y AVIATOR2001 en Edison (1226)"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.8.0",
+        "date": "30 de noviembre de 2026",
+        "title": "Adviento e Invierno",
+        "summary": "Llega diciembre a Evolution: el Calendario de Adviento abre una puerta cada día con un duelo en formato Goat contra los Centinelas de Escarcha, y toda la web se viste de invierno.",
+        "chapters": [
+          {
+            "eyebrow": "Evento",
+            "title": "Calendario de Adviento",
+            "description": "Del 1 al 24 de diciembre, una puerta cada día.",
+            "tone": "gold",
+            "items": [
+              "Cada día un Centinela de Escarcha distinto, en duelos de formato Goat",
+              "Juega con uno de los tres mazos del evento",
+              "Recompensas en esencia y cosméticos, y un dado rúnico tras cada victoria",
+              "Al ganar una puerta, una ceremonia la abre y te muestra tu botín, con un botón para equipar el premio al instante",
+              "Elige el mazo del evento con un toque, con los tres mazos a la vista"
+            ]
+          },
+          {
+            "eyebrow": "Temporada",
+            "title": "Invierno en toda la web",
+            "description": "Cambia el fondo y cambia la temporada.",
+            "tone": "blue",
+            "items": [
+              "La Aldea de Escarcha y la nieve en todas las pantallas",
+              "Fuera de temporada, Evolution estrena su propio fondo: el santuario arcano bajo el Nexo",
+              "Inicio renovado para todas las pantallas, con \"Duelo en línea\" siempre a la vista y el evento del momento arriba",
+              "Paneles translúcidos en toda la web",
+              "El Santuario helado y el Estanque de la Rana, renovados; en Navidad, el Santuario helado es el tapete por defecto"
+            ]
+          },
+          {
+            "eyebrow": "Comunidad",
+            "title": "Juega en cualquier lugar",
+            "description": "Tus mazos y tus duelos te siguen.",
+            "tone": "arcane",
+            "items": [
+              "Pantalla en línea: mira quién está conectado, reta a cualquiera en su formato (también al mejor de tres) y sigue el top del ranking",
+              "Tus mazos se guardan en la nube y te siguen a cualquier dispositivo",
+              "¿Empezaste un duelo en otro dispositivo? Ahora puedes retomarlo desde aquí",
+              "Avisos con sonido cuando te retan, cuando se encuentra una partida o cuando el duelo te espera en otra pestaña",
+              "En la sala puedes cambiarte de asiento o pasar a espectador, y en los torneos relámpago puedes importar un mazo al inscribirte",
+              "Salas en línea más claras: nombres completos y solo los ajustes que se salen de lo normal"
+            ]
+          },
+          {
+            "eyebrow": "Duelos",
+            "title": "Más vida en el tablero",
+            "description": "Cada jugada se siente.",
+            "tone": "arcane",
+            "items": [
+              "Al activar un efecto, la carta se alza, su borde brilla con el color de su tipo y suelta chispas, también desde el cementerio",
+              "Las cartas destruidas se rompen en pedazos y los ataques directos sacuden la pantalla",
+              "Ajusta las partículas desde Ajustes",
+              "Nueva pantalla de práctica contra la IA: elige tu mazo y tu rival cara a cara",
+              "El tablero queda centrado en la línea de fases y ves mejor la mano del rival"
+            ]
+          },
+          {
+            "eyebrow": "Correcciones",
+            "title": "Arreglos",
+            "description": "Detalles que molestaban.",
+            "tone": "blue",
+            "items": [
+              "Un monstruo de doble sacrificio, como Double Coston, ya se puede usar como sacrificio único",
+              "El tapete del rival llega hasta la línea de fases y se funde con el tuyo",
+              "Muchos ajustes del modo vertical en el teléfono: textos, mano, botones y pantalla de victoria",
+              "Los duelos en tag siguen bien el cambio de duelista"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.7.0",
+        "date": "19 de noviembre de 2026",
+        "title": "EDOPro, Discord y Calendario",
+        "summary": "Juega con tus amigos de EDOPro sin salir de Evolution: sus salas aparecen en tu lista y entras con tu mismo mazo. Además llegan el inicio de sesión con Discord, el calendario de eventos y una vista vertical para el teléfono.",
+        "chapters": [
+          {
+            "eyebrow": "EDOPro",
+            "title": "Juega con tus amigos de EDOPro",
+            "description": "Sus salas, tu mazo de siempre.",
+            "tone": "arcane",
+            "items": [
+              "Las salas creadas desde EDOPro aparecen en la lista con su insignia",
+              "Entras con tu mazo de siempre, también en ranked",
+              "Al importar un mazo de EDOPro, las cartas se ajustan solas a las impresiones de cada formato y a los códigos de Evolution",
+              "Elige tu mazo en la sala viendo sus cartas, en lugar de una lista desplegable"
+            ]
+          },
+          {
+            "eyebrow": "Cuenta",
+            "title": "Entra con Discord",
+            "description": "Menos pasos para entrar.",
+            "tone": "blue",
+            "items": [
+              "Regístrate o inicia sesión con tu cuenta de Discord",
+              "Vincúlala o desvincúlala desde las herramientas de cuenta"
+            ]
+          },
+          {
+            "eyebrow": "Orden",
+            "title": "Calendario de eventos",
+            "description": "Lo que viene, en un solo lugar.",
+            "tone": "gold",
+            "items": [
+              "Una agenda en el inicio con torneos, temporadas y novedades de la tienda",
+              "Ya puedes ver ahí el Calendario de Adviento, del 1 al 24 de diciembre",
+              "Aporte de Beretta, ¡gracias!",
+              "Aviso de rival: elige los formatos que sigues y te avisamos cuando alguien espera duelo en uno de ellos"
+            ]
+          },
+          {
+            "eyebrow": "Duelos",
+            "title": "Teléfono en vertical",
+            "description": "Opcional, desde Ajustes.",
+            "tone": "arcane",
+            "items": [
+              "Juega con el teléfono de pie, con el tablero, tu mano y los botones a una mano de distancia",
+              "Los menús de carta ya no se cortan cerca del borde derecho y la mano del rival ya no queda tapada por su placa",
+              "La barra de LP propia vuelve a verse en duelos por equipos"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.6.0",
+        "date": "13 de noviembre de 2026",
+        "title": "Genesys y Torneos Relámpago",
+        "summary": "Genesys llega al ranked: sube de rango en el formato por puntos y entrena contra tres bots con mazos del meta. Y la Orden estrena los torneos relámpago, con chat propio.",
+        "chapters": [
+          {
+            "eyebrow": "Genesys",
+            "title": "El formato por puntos, en ranked",
+            "description": "Una cola nueva y rivales para entrenar.",
+            "tone": "arcane",
+            "items": [
+              "Nueva cola clasificatoria de Genesys, con su propia tabla",
+              "Jugar Ranked abre una lista de formatos, con el último que jugaste primero",
+              "Practica contra Blitzclique, Labrynth y Dark Time Wizard, tres mazos del meta armados bajo el límite de 100 puntos",
+              "El formato libre de práctica ya no aplica banlist: entra con cualquier mazo, con prelanzamientos y cartas pre-errata de Edison o Goat"
+            ]
+          },
+          {
+            "eyebrow": "Torneos",
+            "title": "La Prueba del Rayo",
+            "description": "Duelos breves, uno tras otro.",
+            "tone": "gold",
+            "items": [
+              "Torneos relámpago en modo arena o suizo: inscribe un mazo y la Orden te convoca contra un rival apenas quedas libre",
+              "Cada torneo tiene su propio chat",
+              "Activa las notificaciones y te avisamos cuando te toca duelar, aunque la app esté cerrada"
+            ]
+          },
+          {
+            "eyebrow": "Duelos",
+            "title": "Cadena más clara y Formato Goat",
+            "description": "Lo que se nota partida a partida.",
+            "tone": "blue",
+            "items": [
+              "La cadena se ve en el panel lateral con las cartas completas, su dueño, el orden de resolución y a qué apunta cada una",
+              "En Ajustes eliges el modo de cadena por defecto",
+              "Formato Goat: arma mazos y abre salas con las cartas en su texto de la época",
+              "Entras antes al duelo: la intro VS se reproduce antes de piedra-papel-tijera y el tablero se prepara mientras tanto"
+            ]
+          },
+          {
+            "eyebrow": "Santuario",
+            "title": "Mejor en el móvil",
+            "description": "Pantallas pequeñas y una imagen nueva.",
+            "tone": "arcane",
+            "items": [
+              "Selector de bots, editor de mazos, Colección, inicio y tabla de posiciones rediseñados para pantallas pequeñas",
+              "Arrastre de cartas más fluido en el editor de mazos",
+              "Evolution estrena logo, isotipo y banner",
+              "El contador de misiones marca la hora real de reinicio y el arte de prelanzamiento se actualiza a diario"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.5.0",
+        "date": "30 de octubre de 2026",
+        "title": "Marcos de carta",
+        "summary": "Ahora tú eliges el marco de tus cartas. El marco anime de siempre sigue siendo el estándar, y llega el primero que puedes coleccionar: Arcano. Lo mejor: tu rival lo ve en pleno duelo.",
+        "chapters": [
+          {
+            "eyebrow": "Colección",
+            "title": "Marcos de carta",
+            "description": "El marco de tus cartas ya no es fijo.",
+            "tone": "arcane",
+            "items": [
+              "Cambia el marco y todo tu mazo, Rush incluidas, se viste con él",
+              "Marco Arcano: consíguelo en la tienda con tu esencia y equípalo desde Marcos en tu Colección",
+              "Cada jugador duela con su propio marco, así que tu rival verá el tuyo y tú el suyo",
+              "¿Prefieres las imágenes oficiales? Actívalas en Ajustes con Imágenes clásicas de cartas"
+            ]
+          },
+          {
+            "eyebrow": "Mazos",
+            "title": "Encuentra tu próximo mazo",
+            "description": "Listos para usar en segundos.",
+            "tone": "gold",
+            "items": [
+              "Explora mazos y plantillas listos para usar, incluidos mazos populares de la comunidad",
+              "Al mirar una carta ves su arquetipo, si está limitada en el formato y su nivel, rango o link",
+              "Tus cosméticos aparecen al instante cada vez que vuelves"
+            ]
+          },
+          {
+            "eyebrow": "Duelos",
+            "title": "Correcciones",
+            "description": "Detalles que se notan.",
+            "tone": "blue",
+            "items": [
+              "Cuando una carta tiene varios efectos, ves cuál estás activando",
+              "Las cartas boca abajo que se revelan se giran en su sitio, sin saltos",
+              "Textos más fáciles de leer y una carga más uniforme entre pantallas"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "date": "26 de octubre de 2026",
+        "title": "El Altar y la Noche de los Huecos",
+        "summary": "Llega la Esencia, la moneda que ganas duelando: consíguela con misiones y logros, y gástala en la nueva tienda, que estrena el set de Halloween Noche de los Huecos. Y todo Evolution se viste de magia arcana.",
+        "chapters": [
+          {
+            "eyebrow": "Esencia",
+            "title": "Misiones que pagan",
+            "description": "Hazañas diarias y semanales con recompensa.",
+            "tone": "arcane",
+            "items": [
+              "Nueva pantalla El Altar con misiones diarias y semanales, y la cuenta atrás de cada período",
+              "Al reclamar, una lluvia de esencia vuela hasta tu contador; reclamar las tres del día paga un bono",
+              "Los logros del Atlas también pagan, y la pantalla de victoria muestra qué misiones avanzaste",
+              "Solo cuentan los duelos contra jugadores registrados"
+            ]
+          },
+          {
+            "eyebrow": "Tienda",
+            "title": "Noche de los Huecos",
+            "description": "Gasta la esencia en piezas para tu colección.",
+            "tone": "gold",
+            "items": [
+              "La tienda abre la Colección como galería, y Misiones te lleva directo a ella",
+              "Estreno: el set Noche de los Huecos, con el dorso Farol, el avatar Retornado y el escenario Cripta",
+              "Cada pieza muestra su precio y cuánto te falta; al comprar se desbloquea y puedes equiparla al momento"
+            ]
+          },
+          {
+            "eyebrow": "Santuario",
+            "title": "Evolution arcano",
+            "description": "Un mundo con su propia historia.",
+            "tone": "blue",
+            "items": [
+              "Nuevo logo, sello e iconos de la app",
+              "Arte nuevo en el inicio, los rangos, la pantalla de victoria, los logros, las misiones, el perfil, la Colección y la ceremonia previa al duelo",
+              "Mientras esperas rival, los consejos se alternan con fragmentos del Grimorio sobre el Nexo, sus corrientes y sus personajes",
+              "La búsqueda ranked muestra cuántos jugadores buscan en cada formato y ofrece un bot si nadie aparece"
+            ]
+          },
+          {
+            "eyebrow": "Duelos",
+            "title": "Más claro y más cómodo",
+            "description": "Lo que se nota partida a partida.",
+            "tone": "arcane",
+            "items": [
+              "Registro del duelo renovado: filas por carta agrupadas por cadena, y qué ataca o selecciona cada una",
+              "El tablero dibuja las cadenas como eslabones, las almas de tributo y los materiales Xyz",
+              "En el móvil, el chat es una barra sobre el teclado, la pantalla no se apaga y una pestaña oculta te avisa",
+              "Los espectadores pueden salir en cualquier momento, y la reconexión muestra su paso y permite reintentar"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "date": "18 de octubre de 2026",
+        "title": "Nuevo tablero",
+        "summary": "El tablero se ha reconstruido de arriba abajo: un lienzo fluido con escenarios low-poly, placas de zona que eliges tú y el campo del rival pintado en su mitad. Además llegan los emotes propios, el atlas de logros, la clasificación de temporada y un perfil nuevo.",
+        "chapters": [
+          {
+            "eyebrow": "Tablero",
+            "title": "Un lienzo a 60 fps",
+            "description": "Campo, manos, pilas, fases y efectos dibujados en un solo lienzo.",
+            "tone": "arcane",
+            "items": [
+              "Ataques con embestida y marcador, dados y monedas que caen sobre la mesa",
+              "ATK y DEF siempre visibles bajo cada monstruo, y relaciones entre cartas marcadas con glifos discretos",
+              "Seis escenarios low-poly: tu mitad muestra tu escenario y la del rival el suyo",
+              "Placas de zona en lugar de carriles: estándar, bronce, musgo y hielo"
+            ]
+          },
+          {
+            "eyebrow": "Interfaz",
+            "title": "Paneles y pantallas renovados",
+            "description": "Un mismo lenguaje de placas facetadas en todo el duelo.",
+            "tone": "gold",
+            "items": [
+              "Menús, selectores, chat, registro, lobby, piedra-papel-tijera, VS y victoria con el estilo del tablero",
+              "La tablet juega en vertical con las manos en filas; en el teléfono apaisado la mano es más grande y los botones dejan libre la franja de cartas",
+              "Inicio con noticias en carrusel, salas en vivo a la vista y tu escenario equipado de fondo"
+            ]
+          },
+          {
+            "eyebrow": "Perfil",
+            "title": "Emotes, logros y clasificación",
+            "description": "Tu identidad en el Santuario, con más que decir.",
+            "tone": "blue",
+            "items": [
+              "Arma tu barra de emotes desde el inventario con los packs que tengas y lánzalos en el duelo",
+              "Atlas de logros, desbloqueos en la pantalla de victoria y perfil que los muestra sin depender del ranking",
+              "Perfil rediseñado con vitrina de trofeos y una clasificación de temporada por formato",
+              "Copias pre-errata con insignia 2010 y marco envejecido; edita tu mazo desde el lobby de la sala"
+            ]
+          },
+          {
+            "eyebrow": "Correcciones",
+            "title": "Duelos que se leen bien",
+            "description": "Lo que estorbaba durante la partida.",
+            "tone": "arcane",
+            "items": [
+              "Los ataques directos apuntan al lado correcto y un monstruo robado con control mental mira hacia su nuevo dueño",
+              "La carta revelada en el centro ya no queda tapada por el cambio de fase, y revivir una carta no deja objetivos fantasma",
+              "Los paneles no tapan las placas de los jugadores en ninguna resolución, y las animaciones de sala, VS y piedra-papel-tijera vuelven a ser fluidas",
+              "El chat oculta los mensajes internos de MDPro3, las cartas de Rush se resuelven en cualquier duelo y aceptar la actualización siempre recarga"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "date": "6 de octubre de 2026",
+        "title": "Noche de brujas",
+        "summary": "Llega Halloween: toda la web se viste de cementerio, con playmat, funda y avatar nuevos. Y el duelo se siente más vivo: cartas en abanico, zonas que se iluminan con círculos de invocación y un ritmo más ágil.",
+        "chapters": [
+          {
+            "eyebrow": "Temporada",
+            "title": "Halloween en todo el Santuario",
+            "description": "La web entera se viste de cementerio durante octubre.",
+            "tone": "gold",
+            "items": [
+              "Ambientación de Halloween en toda la web",
+              "Playmat, funda y avatar de temporada con el estilo artesanal del set"
+            ]
+          },
+          {
+            "eyebrow": "Tablero",
+            "title": "Cartas que se abren en abanico",
+            "description": "Robos, pilas y zonas se leen de un vistazo.",
+            "tone": "arcane",
+            "items": [
+              "Un robo o un grupo de cartas que entra a una pila se abre en abanico antes de asentarse",
+              "Visor de pilas renovado, con bandeja compacta en el teléfono",
+              "Zonas disponibles con círculo de invocación y sellos de fase que solo brillan cuando puedes pulsarlos"
+            ]
+          },
+          {
+            "eyebrow": "Partidas",
+            "title": "Nadie se queda atrapado",
+            "description": "Un rival que abandona ya no te deja esperando para siempre.",
+            "tone": "blue",
+            "items": [
+              "Si tu rival se va entre duelos, tiene 60 segundos para volver; si no, el match se cancela o ganas tú",
+              "Puedes rendirte en piedra-papel-tijera y en el side deck, y recargar ya no te devuelve a una sala muerta",
+              "Si el servidor cancela una sala rankeada antes de empezar, vuelves a la cola automáticamente"
+            ]
+          },
+          {
+            "eyebrow": "Correcciones",
+            "title": "Animaciones que llegan a su sitio",
+            "description": "Cada carta vuela desde y hacia su lugar real.",
+            "tone": "arcane",
+            "items": [
+              "Robos, descartes, rebotes y revelaciones aterrizan en su lugar y ya no se detienen a mitad de camino",
+              "El aviso para guardar la repetición aparece desde que ganas y ya no pregunta dos veces",
+              "Registro del duelo inspeccionable y constructor de mazos más legible en iPad y en horizontal"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "date": "14 de septiembre de 2026",
+        "title": "Escenarios y carriles",
+        "summary": "El tablero se viste. Seis escenarios ilustrados, marcos de zona que se equipan aparte y un duelo 2D más rápido y nítido en todas partes.",
+        "chapters": [
+          {
+            "eyebrow": "Escenarios",
+            "title": "Seis mesas para duelar",
+            "description": "Cada escenario trae su entorno, su terreno y su paleta.",
+            "tone": "gold",
+            "items": [
+              "Salón arcano, castillo de Kagura, bosque místico, estanque de la rana, ruinas de musgo y cementerio de Halloween",
+              "Carriles: el marco de tus zonas es un cosmético propio, o juega sobre el terreno limpio",
+              "Playmat y carril viajan con tu cuenta, y tu rival luce los suyos"
+            ]
+          },
+          {
+            "eyebrow": "Tablero",
+            "title": "Un solo tablero 2D",
+            "description": "El 2D es el tablero del juego, con todo el ceremonial.",
+            "tone": "arcane",
+            "items": [
+              "Anillos, destellos de cadena y pétalos en cada invocación en el perfil gráfico alto",
+              "Anillo de fase alrededor del medallón de turno y HUD de tag team rediseñado",
+              "Mesa mejor encuadrada y previsualizaciones al compartir enlaces"
+            ]
+          },
+          {
+            "eyebrow": "Rendimiento",
+            "title": "Más rápido en todas partes",
+            "description": "Menos tirones y un inicio que pinta antes.",
+            "tone": "blue",
+            "items": [
+              "El inicio pinta antes de que arranque JavaScript, sin saltos de maquetación",
+              "Animaciones y decodificado del arte fuera del hilo principal",
+              "Partículas y capas recortadas, con presupuesto por perfil gráfico"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "1 de septiembre de 2026",
+        "title": "Rango y Rush",
+        "summary": "Evolution sale de beta: ranking Elo visible en cada duelo, el formato Rush Duel completo, modo espectador para ver partidas en vivo y todo el catálogo ilustrado con arte del anime.",
+        "chapters": [
+          {
+            "eyebrow": "Rango",
+            "title": "Tu Elo, a la vista",
+            "description": "El rating deja de ser un número escondido en el servidor.",
+            "tone": "gold",
+            "items": [
+              "Tu perfil muestra el Elo desglosado por formato y por ban list",
+              "La pantalla de VS y la de victoria anuncian el rating en vivo",
+              "Cada ban list cuelga de su formato, sin listas sueltas"
+            ]
+          },
+          {
+            "eyebrow": "Formato",
+            "title": "Rush Duel entra al tablero",
+            "description": "Rush llega con su propio pool, su ban list y sus reglas de zona.",
+            "tone": "arcane",
+            "items": [
+              "Pool de cartas y ban list de Rush Duel, con tipos y razas propios",
+              "El tablero sella las zonas que Rush no usa en vez de deformarse",
+              "La búsqueda de cartas pone primero las coincidencias exactas de nombre"
+            ]
+          },
+          {
+            "eyebrow": "Público",
+            "title": "Duelos para ver, no solo para jugar",
+            "description": "Cualquier partida en curso se puede seguir desde fuera.",
+            "tone": "blue",
+            "items": [
+              "Modo espectador desde el listado de salas o por enlace directo",
+              "Botón para saltar al presente si entras con la partida avanzada",
+              "Panel de salas en vivo en el inicio, con entrada de invitado de un clic"
+            ]
+          },
+          {
+            "eyebrow": "Presentación",
+            "title": "Arte del anime y enlaces a medida",
+            "description": "Nuevas ilustraciones y control sobre cómo se abre el juego.",
+            "tone": "arcane",
+            "items": [
+              "Un set curado de arte del anime es la fuente global de imágenes",
+              "Enlaces con ?embed=1, ?board=2d|3d y ?mute=1 para incrustar y configurar",
+              "Panel de novedades en el inicio e historial completo de versiones"
+            ]
+          },
+          {
+            "eyebrow": "Correcciones",
+            "title": "Móvil, por fin firme",
+            "description": "El constructor de mazos y la app instalada dejan de pelearse con el dedo.",
+            "tone": "blue",
+            "items": [
+              "Mantener pulsado ya no borra cartas del mazo, y el arrastre táctil es fluido",
+              "Sin scroll fantasma en la app instalada ni scroll interno en vertical",
+              "El duelo sobrevive a que la sala muera mientras el espectador se pone al día"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.4",
+        "date": "23 de agosto de 2026",
+        "title": "El Tablero 2D",
+        "summary": "El duelo estrena un tablero 2D completo: más ligero, más rápido y con cada ceremonia del tablero clásico, ahora con los sellos de fase grabados en la mesa.",
+        "chapters": [
+          {
+            "eyebrow": "Tablero",
+            "title": "Un duelo en dos dimensiones",
+            "description": "Un tablero 2D completo, seleccionable en ajustes, con el catálogo entero de ceremonias del tablero clásico.",
+            "tone": "arcane",
+            "items": [
+              "Monedas, dados, rayos de ataque del color del atributo y ritos de destrucción",
+              "Sellos de fase en la mesa: BP, M2 y EP se pulsan directo sobre el tablero",
+              "El motor 3D solo se carga si lo pides: el juego abre notablemente más rápido en 2D"
+            ]
+          },
+          {
+            "eyebrow": "Experiencia",
+            "title": "Primeros pasos y crónica",
+            "description": "El tutorial se adapta a ti y tu historial de duelos gana memoria.",
+            "tone": "gold",
+            "items": [
+              "Elige idioma, tablero (2D o 3D) y formato antes de construir tu primer mazo",
+              "Crónica del duelista: historial con línea de tiempo navegable por turnos",
+              "La mano se abre en abanico y el menú de acción móvil confirma al primer toque"
+            ]
+          },
+          {
+            "eyebrow": "Correcciones",
+            "title": "Pulido por todas partes",
+            "description": "Animaciones, conexión y rendimiento afinados en ambos tableros.",
+            "tone": "blue",
+            "items": [
+              "Voltear una carta en defensa gira limpia en su sitio",
+              "Arreglado el cuelgue en «Conectando…» al iniciar un segundo duelo",
+              "Más FPS en partidas cargadas: animaciones al compositor y actualizaciones por sección"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.3",
+        "date": "20 de agosto de 2026",
+        "title": "Edison Ranked",
+        "summary": "Edison deja de ser el orbe apagado de la corona: ya puedes buscar partida ranked en el formato sobre el que se construyó esta plataforma.",
+        "chapters": [
+          {
+            "eyebrow": "Formato",
+            "title": "Edison en la cola ranked",
+            "description": "El tercer orbe era un placeholder bloqueado; ahora es una cola real.",
+            "tone": "gold",
+            "items": [
+              "Cola ranked de Edison junto a TCG y JTP",
+              "Los nombres pre-errata se resuelven para todos los participantes del duelo",
+              "Las banlists de whitelist se calculan igual que en el servidor"
+            ]
+          },
+          {
+            "eyebrow": "Interfaz",
+            "title": "Más claro en cualquier pantalla",
+            "description": "Detalles de legibilidad y compañía mientras esperas.",
+            "tone": "arcane",
+            "items": [
+              "Cartas 1.2× más grandes en móviles táctiles",
+              "Consejos rotativos al cargar el tablero y al buscar rival",
+              "Acceso directo a la comunidad de Discord desde el home"
+            ]
+          },
+          {
+            "eyebrow": "Estabilidad",
+            "title": "Conexiones que se cuidan solas",
+            "description": "Menos esperas muertas y menos espacio en tu dispositivo.",
+            "tone": "blue",
+            "items": [
+              "La conexión se restablece sola cuando queda colgada",
+              "El tablero ya no carga para siempre: hay un límite de espera",
+              "El juego ocupa menos espacio y las ilustraciones cargan más rápido"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.2",
+        "date": "17 de agosto de 2026",
+        "title": "Rivales de IA y Ranked",
+        "summary": "Más de 400 cambios desde julio: reta a los nuevos rivales de IA, juega ranked por formato y vive duelos con compañeros que reaccionan y caen en batalla contigo.",
+        "chapters": [
+          {
+            "eyebrow": "Duelos",
+            "title": "Rivales y ranked por formato",
+            "description": "La IA entra a la arena y el ranked gana identidad.",
+            "tone": "arcane",
+            "items": [
+              "Oponentes de IA de Edison, bots de TCG y un rival aleatorio del servidor",
+              "Nuevo menú de ranked: la gema se expande en orbes — TCG, JTP o Genesys",
+              "Chat y emotes en duelo, con mensajes emergentes aunque el panel esté cerrado"
+            ]
+          },
+          {
+            "eyebrow": "Colección",
+            "title": "Cartas con historia",
+            "description": "El pool de Edison llega con su arte y textos de la época.",
+            "tone": "gold",
+            "items": [
+              "Pool de Edison pre-errata con arte de época y textos bilingües",
+              "Deck builder renovado: búsqueda por arquetipo, filtros de stats y orden YGOPro",
+              "Idioma de cartas e interfaz por separado"
+            ]
+          },
+          {
+            "eyebrow": "Plataforma",
+            "title": "Llévalo contigo",
+            "description": "La experiencia instalable y el rendimiento dan un salto.",
+            "tone": "blue",
+            "items": [
+              "Instálalo como app: funciona offline y tiene modo de datos bajos",
+              "Tablero optimizado a 60 fps con animaciones más ágiles",
+              "Compañeros con vida propia y efectos de ataque personalizables"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.1",
+        "date": "31 de julio de 2026",
+        "title": "Una experiencia más rápida y estable",
+        "summary": "Esta actualización reúne el trabajo más reciente sobre el duelo 3D, la experiencia instalable y las herramientas para construir y revisar partidas.",
+        "chapters": [
+          {
+            "eyebrow": "Rendimiento",
+            "title": "Duelos más fluidos",
+            "description": "El tablero ahora adapta su carga gráfica al dispositivo y responde mejor durante las jugadas.",
+            "tone": "arcane",
+            "items": [
+              "Perfiles gráficos adaptables y efectos escalables",
+              "Mejor ritmo de cuadros, selección de cartas y sombras",
+              "HUD y paneles de duelo refinados para Android y móvil"
+            ]
+          },
+          {
+            "eyebrow": "Continuidad",
+            "title": "Partidas que resisten",
+            "description": "Más protección frente a recargas, actualizaciones y conexiones inestables.",
+            "tone": "gold",
+            "items": [
+              "Reproducción de repeticiones con ciclo de vida optimizado",
+              "Recuperación de fases previas al duelo después de recargar",
+              "Actualización PWA segura antes de entrar a una partida"
+            ]
+          },
+          {
+            "eyebrow": "Construcción",
+            "title": "Más control del deck",
+            "description": "El constructor y los formatos reciben herramientas para explorar cartas con precisión.",
+            "tone": "blue",
+            "items": [
+              "Compatibilidad con TCG, Genesys y JTP marzo de 2007",
+              "Búsqueda por arquetipo, filtros de estadísticas y orden YGOPro",
+              "Idiomas independientes para la interfaz y las cartas"
+            ]
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "version": "1.8.1",
+        "date": "December 1, 2026",
+        "title": "Season 8",
+        "summary": "Season 8 begins: points and ranks start from zero and your ELO stays where you left it.",
+        "chapters": [
+          {
+            "eyebrow": "Season",
+            "title": "Season 8",
+            "description": "A fresh ranking, with the same ELO.",
+            "tone": "gold",
+            "items": [
+              "Points and ranks start from zero",
+              "Your ELO stays: you keep the one you had when Season 7 closed",
+              "Your profile no longer shows a ranking position before your first match of the season"
+            ]
+          },
+          {
+            "eyebrow": "Podium",
+            "title": "Season 7 champions",
+            "description": "Congratulations to those who finished on top.",
+            "tone": "arcane",
+            "items": [
+              "TCG: 1st Fuku, 2nd Kiiro, 3rd K R O N N O",
+              "Edison: 1st IA, 2nd AVIATOR2001, 3rd Chazz_666",
+              "Global: 1st Fuku, 2nd Kiiro, 3rd YamiHenri",
+              "The champions get their champion playmat, and the whole podium receives the Laureate avatar and essence",
+              "Highest ELO at the close: DON in TCG (1252) and AVIATOR2001 in Edison (1226)"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.8.0",
+        "date": "November 30, 2026",
+        "title": "Advent & Winter",
+        "summary": "December arrives in Evolution: the Advent Calendar opens one door a day with a Goat Format duel against the Frost Sentinels, and the whole site dresses for winter.",
+        "chapters": [
+          {
+            "eyebrow": "Event",
+            "title": "Advent Calendar",
+            "description": "December 1 to 24, one door a day.",
+            "tone": "gold",
+            "items": [
+              "A different Frost Sentinel each day, in Goat Format duels",
+              "Play with one of the three event decks",
+              "Essence and cosmetic rewards, and a rune die after every win",
+              "Win a door and a ceremony opens it and shows your loot, with a button to equip the prize right away",
+              "Pick the event deck with one tap, all three in view"
+            ]
+          },
+          {
+            "eyebrow": "Season",
+            "title": "Winter across the site",
+            "description": "Change the backdrop, change the season.",
+            "tone": "blue",
+            "items": [
+              "The Frost Village and falling snow on every screen",
+              "Outside a season, Evolution now has its own backdrop: the arcane sanctum under the Nexus",
+              "A reworked home for every screen, with Duel Online always in view and the current event on top",
+              "Translucent panels across the site",
+              "The Frozen Sanctuary and the Frog Pond, redrawn; at Christmas the Frozen Sanctuary is the default playmat"
+            ]
+          },
+          {
+            "eyebrow": "Community",
+            "title": "Play anywhere",
+            "description": "Your decks and duels follow you.",
+            "tone": "arcane",
+            "items": [
+              "Online screen: see who is connected, challenge anyone in their format (best of three too) and follow the ranking top",
+              "Your decks live in the cloud and follow you to any device",
+              "Started a duel on another device? You can now pick it up from here",
+              "Sound alerts when you are challenged, a match is found or a duel waits for you in another tab",
+              "In a room you can change seat or move to spectators, and lightning tournaments let you import a deck when you sign up",
+              "Clearer online rooms: full names and only the settings that differ from the usual"
+            ]
+          },
+          {
+            "eyebrow": "Duels",
+            "title": "A livelier board",
+            "description": "Every play lands.",
+            "tone": "arcane",
+            "items": [
+              "When an effect activates, the card lifts, its border glows in its type colour and throws sparks, from the graveyard too",
+              "Destroyed cards shatter into pieces and direct attacks shake the screen",
+              "Tune the particles in Settings",
+              "A new practice screen against the AI: pick your deck and your rival face to face",
+              "The board is centred on the phase line and you see more of the rival hand"
+            ]
+          },
+          {
+            "eyebrow": "Fixes",
+            "title": "Fixes",
+            "description": "Small things that got in the way.",
+            "tone": "blue",
+            "items": [
+              "A double-tribute monster like Double Coston can now be the single Tribute",
+              "The opponent's playmat reaches the phase line and melts into yours",
+              "Many portrait phone fixes: texts, hand, buttons and the win screen",
+              "Tag duels follow the duelist swap correctly"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.7.0",
+        "date": "November 19, 2026",
+        "title": "EDOPro, Discord & Calendar",
+        "summary": "Play with your EDOPro friends without leaving Evolution: their rooms show up in your list and you join with the same deck. Discord sign-in, an events calendar and a portrait view for phones arrive too.",
+        "chapters": [
+          {
+            "eyebrow": "EDOPro",
+            "title": "Play with your EDOPro friends",
+            "description": "Their rooms, your usual deck.",
+            "tone": "arcane",
+            "items": [
+              "Rooms hosted from EDOPro appear in the list with their own badge",
+              "You join with your usual deck, ranked included",
+              "When you import an EDOPro deck, its cards adjust by themselves to each format’s printings and to Evolution’s codes",
+              "Pick your deck in the room by looking at its cards instead of a dropdown"
+            ]
+          },
+          {
+            "eyebrow": "Account",
+            "title": "Sign in with Discord",
+            "description": "Fewer steps to get in.",
+            "tone": "blue",
+            "items": [
+              "Register or sign in with your Discord account",
+              "Link or unlink it from the account tools"
+            ]
+          },
+          {
+            "eyebrow": "Order",
+            "title": "Events calendar",
+            "description": "What is coming, in one place.",
+            "tone": "gold",
+            "items": [
+              "An agenda on the home screen with tournaments, seasons and shop news",
+              "The Advent Calendar is already there, from December 1 to 24",
+              "Contributed by Beretta, thank you!",
+              "Rival alert: pick the formats you follow and we tell you when someone is waiting for a duel in one of them"
+            ]
+          },
+          {
+            "eyebrow": "Duels",
+            "title": "Portrait phone",
+            "description": "Optional, from Settings.",
+            "tone": "arcane",
+            "items": [
+              "Play holding the phone upright, with the board, your hand and the buttons within one hand’s reach",
+              "Card menus are no longer cut off near the right edge and the opponent’s hand is no longer covered by their plate",
+              "Your own LP bar shows again in tag duels"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.6.0",
+        "date": "November 13, 2026",
+        "title": "Genesys & Lightning Tournaments",
+        "summary": "Genesys comes to ranked: climb in the point-cap format and train against three bots piloting meta decks. And the Order opens lightning tournaments, with their own chat.",
+        "chapters": [
+          {
+            "eyebrow": "Genesys",
+            "title": "The point-cap format, in ranked",
+            "description": "A new queue and opponents to train against.",
+            "tone": "arcane",
+            "items": [
+              "A new Genesys ranked queue, with its own leaderboard",
+              "Play Ranked opens a format list, with the one you played last on top",
+              "Practice against Blitzclique, Labrynth and Dark Time Wizard, three meta decks built under the 100-point cap",
+              "Practice free format no longer applies a ban list: bring any deck, pre-releases and Edison or Goat pre-errata cards included"
+            ]
+          },
+          {
+            "eyebrow": "Tournaments",
+            "title": "The Lightning Trial",
+            "description": "Short duels, one after another.",
+            "tone": "gold",
+            "items": [
+              "Lightning tournaments in arena or Swiss mode: enter a deck and the Order summons you against an opponent as soon as you are free",
+              "Every tournament has its own chat",
+              "Turn on notifications and we tell you when it is your turn to duel, even with the app closed"
+            ]
+          },
+          {
+            "eyebrow": "Duels",
+            "title": "A clearer chain and Goat Format",
+            "description": "What you notice match after match.",
+            "tone": "blue",
+            "items": [
+              "The chain lives in the side panel with whole cards, their owner, the resolution order and what each one targets",
+              "Pick your default chain mode in Settings",
+              "Goat Format: build decks and open rooms with cards in their text from that era",
+              "Into the duel sooner: the VS intro plays before rock-paper-scissors while the board gets ready"
+            ]
+          },
+          {
+            "eyebrow": "Sanctum",
+            "title": "Better on mobile",
+            "description": "Small screens and a new look.",
+            "tone": "arcane",
+            "items": [
+              "Bot picker, deck editor, Collection, home and standings reworked for small screens",
+              "Smoother card dragging in the deck editor",
+              "Evolution debuts a new logo, isotype and banner",
+              "The missions countdown shows the real reset time and pre-release card art refreshes daily"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.5.0",
+        "date": "October 30, 2026",
+        "title": "Card Frames",
+        "summary": "Now you choose your cards' frame. The anime frame you know stays the standard, and the first one you can collect arrives: Arcane. Best part: your opponent sees it mid-duel.",
+        "chapters": [
+          {
+            "eyebrow": "Collection",
+            "title": "Card frames",
+            "description": "Your cards' frame is no longer fixed.",
+            "tone": "arcane",
+            "items": [
+              "Change the frame and your whole deck, Rush included, wears it",
+              "Arcane frame: get it in the shop with your essence and equip it from Frames in your Collection",
+              "Every player duels in their own frame, so your opponent sees yours and you see theirs",
+              "Prefer the official images? Turn on Classic card images in Settings"
+            ]
+          },
+          {
+            "eyebrow": "Decks",
+            "title": "Find your next deck",
+            "description": "Ready to play in seconds.",
+            "tone": "gold",
+            "items": [
+              "Browse ready-to-play decks and templates, popular community decks included",
+              "When you look at a card you see its archetype, whether it is limited in the format and its level, rank or link",
+              "Your cosmetics show up instantly every time you come back"
+            ]
+          },
+          {
+            "eyebrow": "Duels",
+            "title": "Fixes",
+            "description": "Details you notice.",
+            "tone": "blue",
+            "items": [
+              "When a card has several effects, you see which one you are activating",
+              "Face-down cards that get revealed flip in place, with no jumps",
+              "Easier-to-read text and smoother loading across screens"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "date": "October 26, 2026",
+        "title": "The Altar & Night of the Hollow",
+        "summary": "Essence arrives, the currency you earn by dueling: earn it from missions and achievements, then spend it in the new shop, which debuts the Halloween set Night of the Hollow. And all of Evolution dresses in arcane magic.",
+        "chapters": [
+          {
+            "eyebrow": "Essence",
+            "title": "Missions that pay",
+            "description": "Daily and weekly feats with a reward.",
+            "tone": "arcane",
+            "items": [
+              "New The Altar screen with daily and weekly missions and a countdown for each period",
+              "Claiming sends a shower of essence into your counter; claiming all three daily missions pays a bonus",
+              "Atlas achievements pay too, and the win screen shows which missions you advanced",
+              "Only duels against registered players count"
+            ]
+          },
+          {
+            "eyebrow": "Shop",
+            "title": "Night of the Hollow",
+            "description": "Spend your essence on pieces for your collection.",
+            "tone": "gold",
+            "items": [
+              "The shop leads the Collection as a gallery, and Missions takes you straight to it",
+              "Debut: the Night of the Hollow set, with the Lantern sleeve, the Revenant avatar and the Crypt stage",
+              "Every piece shows its price and how much you are missing; buying unlocks it and you can equip it at once"
+            ]
+          },
+          {
+            "eyebrow": "Sanctuary",
+            "title": "Arcane Evolution",
+            "description": "A world with a story of its own.",
+            "tone": "blue",
+            "items": [
+              "New logo, seal and app icons",
+              "New artwork on the home page, ranks, win screen, achievements, missions, profile, Collection and the pre-duel ceremony",
+              "While you wait for an opponent, tips alternate with fragments of the Grimoire about the Nexus, its currents and its characters",
+              "Ranked search shows how many players are searching in each format and offers a bot if nobody shows up"
+            ]
+          },
+          {
+            "eyebrow": "Duels",
+            "title": "Clearer and more comfortable",
+            "description": "What you feel match after match.",
+            "tone": "arcane",
+            "items": [
+              "Duel log redesigned: card rows grouped by chain link, and what each card attacks or selects",
+              "The board draws chains as links, tribute souls and Xyz materials",
+              "On mobile, chat becomes a bar above the keyboard, the screen stays awake and a hidden tab alerts you",
+              "Spectators can leave at any time, and reconnection shows its step and lets you retry"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "date": "October 18, 2026",
+        "title": "New Board",
+        "summary": "The board has been rebuilt from the ground up: a fluid canvas with low-poly stages, zone plates you pick yourself and your opponent's field painted on their half. On top of that: your own emote bar, the achievements atlas, the season leaderboard and a new profile.",
+        "chapters": [
+          {
+            "eyebrow": "Board",
+            "title": "A 60 fps canvas",
+            "description": "Field, hands, piles, phases and effects drawn on one canvas.",
+            "tone": "arcane",
+            "items": [
+              "Attacks lunge and mark their target; dice and coins land on the table",
+              "ATK and DEF stay visible under every monster, and card relations show as subtle glyphs",
+              "Six low-poly stages: your half shows your stage and your opponent's half shows theirs",
+              "Zone plates instead of lanes: standard, bronze, moss and ice"
+            ]
+          },
+          {
+            "eyebrow": "Interface",
+            "title": "Refreshed panels and screens",
+            "description": "One faceted-plate language across the whole duel.",
+            "tone": "gold",
+            "items": [
+              "Menus, selectors, chat, log, lobby, rock-paper-scissors, VS and win screens in the board's style",
+              "Tablets play in portrait with the hands as rows; in phone landscape the hand is bigger and the buttons keep the card strip clear",
+              "Home with news in a carousel, live rooms at a glance and your equipped stage as the backdrop"
+            ]
+          },
+          {
+            "eyebrow": "Profile",
+            "title": "Emotes, achievements and leaderboard",
+            "description": "Your identity in the Sanctum, with more to say.",
+            "tone": "blue",
+            "items": [
+              "Build your emote bar in the inventory from the packs you own and fire them during duels",
+              "Achievements atlas, unlocks on the win screen and a profile that lists them without depending on ranking points",
+              "Redesigned profile with a trophy showcase and a season leaderboard per format",
+              "Pre-errata copies wear a 2010 badge and an aged frame; edit your deck from the room lobby"
+            ]
+          },
+          {
+            "eyebrow": "Fixes",
+            "title": "Duels that read well",
+            "description": "What got in the way mid-game.",
+            "tone": "arcane",
+            "items": [
+              "Direct attacks aim at the right side, and a monster taken by mind control faces its new controller",
+              "The card revealed at the centre is no longer covered by the phase change, and reviving a card leaves no ghost target",
+              "Panels no longer cover the player plates at any resolution, and the lobby, VS and rock-paper-scissors animations are smooth again",
+              "Chat hides MDPro3's internal messages, Rush cards resolve in any duel and accepting the update always reloads"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "date": "October 6, 2026",
+        "title": "Halloween Night",
+        "summary": "Halloween is here: the whole site turns into a graveyard, with a new playmat, sleeve and avatar. And duels feel more alive: card fans, zones that light up with summoning circles and a snappier pace.",
+        "chapters": [
+          {
+            "eyebrow": "Season",
+            "title": "Halloween across the Sanctum",
+            "description": "The whole site dresses as a graveyard through October.",
+            "tone": "gold",
+            "items": [
+              "Site-wide Halloween ambience",
+              "Seasonal playmat, sleeve and avatar in the set's handcrafted style"
+            ]
+          },
+          {
+            "eyebrow": "Board",
+            "title": "Cards that fan out",
+            "description": "Draws, piles and zones read at a glance.",
+            "tone": "arcane",
+            "items": [
+              "A draw or a batch of cards entering a pile fans out before settling",
+              "Revamped pile viewer, with a compact tray on phones",
+              "Available zones get a summoning circle, and phase seals only glow when you can press them"
+            ]
+          },
+          {
+            "eyebrow": "Matches",
+            "title": "Nobody gets stranded",
+            "description": "An opponent who leaves no longer keeps you waiting forever.",
+            "tone": "blue",
+            "items": [
+              "If your opponent leaves between duels, they get 60 seconds to return; otherwise the match is cancelled or you win",
+              "You can surrender in rock-paper-scissors and side decking, and reloading no longer drops you into a dead room",
+              "If the server cancels a ranked room before it starts, you go straight back into the queue"
+            ]
+          },
+          {
+            "eyebrow": "Fixes",
+            "title": "Animations that land where they belong",
+            "description": "Every card flies from and to its real seat.",
+            "tone": "arcane",
+            "items": [
+              "Draws, discards, bounces and reveals land in place and no longer stall midway",
+              "The save-replay prompt shows from the moment you win and no longer asks twice",
+              "Inspectable duel log, and a deck builder that reads better on iPad and in landscape"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "date": "September 14, 2026",
+        "title": "Stages & Lanes",
+        "summary": "The board gets dressed. Six illustrated stages, zone frames you equip separately, and a 2D duel that is faster and sharper everywhere.",
+        "chapters": [
+          {
+            "eyebrow": "Stages",
+            "title": "Six tables to duel on",
+            "description": "Each stage brings its own environment, terrain and palette.",
+            "tone": "gold",
+            "items": [
+              "Arcane hall, Kagura castle, mystic forest, frog pond, mossy ruins and Halloween graveyard",
+              "Lanes: the frame around your zones is its own cosmetic, or play on clean ground",
+              "Playmat and lane travel with your account, and your rival wears theirs"
+            ]
+          },
+          {
+            "eyebrow": "Board",
+            "title": "One 2D board",
+            "description": "2D is the game's board, with the full ceremony.",
+            "tone": "arcane",
+            "items": [
+              "Rings, chain bursts and petals on every summon on the high graphics profile",
+              "Phase ring around the turn medallion, and a redesigned tag team HUD",
+              "Better table framing, and link previews when sharing"
+            ]
+          },
+          {
+            "eyebrow": "Performance",
+            "title": "Faster everywhere",
+            "description": "Fewer hitches and a home screen that paints sooner.",
+            "tone": "blue",
+            "items": [
+              "The home screen paints before JavaScript runs, with no layout shift",
+              "Animations and card-art decoding moved off the main thread",
+              "Particles and layers trimmed, with a budget per graphics profile"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "September 1, 2026",
+        "title": "Rank & Rush",
+        "summary": "Evolution leaves beta: Elo ratings visible in every duel, full Rush Duel support, a spectator mode for watching live matches, and the whole catalogue illustrated with anime art.",
+        "chapters": [
+          {
+            "eyebrow": "Rank",
+            "title": "Your Elo, in plain sight",
+            "description": "The rating stops being a number hidden on the server.",
+            "tone": "gold",
+            "items": [
+              "Your profile shows Elo broken down by format and by ban list",
+              "The VS and win screens announce the rating live",
+              "Every ban list hangs under its format, with no loose ladders"
+            ]
+          },
+          {
+            "eyebrow": "Format",
+            "title": "Rush Duel takes the board",
+            "description": "Rush arrives with its own pool, ban list, and zone rules.",
+            "tone": "arcane",
+            "items": [
+              "Rush Duel card pool and ban list, with its own types and races",
+              "The board seals the zones Rush does not use instead of reshaping itself",
+              "Card search ranks exact name matches first"
+            ]
+          },
+          {
+            "eyebrow": "Spectators",
+            "title": "Duels to watch, not just to play",
+            "description": "Any match in progress can be followed from outside.",
+            "tone": "blue",
+            "items": [
+              "Spectator mode from the room list or a direct link",
+              "A button to skip to the present when you join a duel already underway",
+              "A live-rooms rail on the home screen, with one-click guest join"
+            ]
+          },
+          {
+            "eyebrow": "Presentation",
+            "title": "Anime art and tailored links",
+            "description": "New illustrations and control over how the game opens.",
+            "tone": "arcane",
+            "items": [
+              "A curated anime art set is now the global card image source",
+              "Links with ?embed=1, ?board=2d|3d, and ?mute=1 to embed and configure",
+              "A news panel on the home screen and a full version history"
+            ]
+          },
+          {
+            "eyebrow": "Fixes",
+            "title": "Mobile, finally steady",
+            "description": "The deck builder and the installed app stop fighting your finger.",
+            "tone": "blue",
+            "items": [
+              "A long-press no longer deletes deck cards, and touch dragging is smooth",
+              "No ghost scrolling in the installed app and no internal scroll in portrait",
+              "A duel survives the room dying while a spectator is catching up"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.4",
+        "date": "August 23, 2026",
+        "title": "The 2D Board",
+        "summary": "The duel gets a complete 2D board: lighter, faster, and carrying every ceremony of the classic board — now with the phase seals engraved on the table.",
+        "chapters": [
+          {
+            "eyebrow": "Board",
+            "title": "A duel in two dimensions",
+            "description": "A complete 2D board, selectable in settings, with the full ceremony catalogue of the classic board.",
+            "tone": "arcane",
+            "items": [
+              "Coins, dice, attack beams in the attribute’s colour, and destruction rites",
+              "Phase seals on the table: BP, M2, and EP are pressed right on the board",
+              "The 3D engine only loads when you ask for it — the game opens noticeably faster in 2D"
+            ]
+          },
+          {
+            "eyebrow": "Experience",
+            "title": "First steps and chronicle",
+            "description": "The tutorial adapts to you and your duel history gains memory.",
+            "tone": "gold",
+            "items": [
+              "Pick language, board (2D or 3D), and format before building your first deck",
+              "Duelist chronicle: your history with a turn-by-turn navigable timeline",
+              "The hand fans out and the mobile action menu confirms on the first tap"
+            ]
+          },
+          {
+            "eyebrow": "Fixes",
+            "title": "Polish everywhere",
+            "description": "Animations, connection, and performance tuned on both boards.",
+            "tone": "blue",
+            "items": [
+              "Flipping a card in defense turns cleanly in place",
+              "Fixed the hang on “Connecting…” when starting a second duel",
+              "More FPS in busy games: animations on the compositor and per-section updates"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.3",
+        "date": "August 20, 2026",
+        "title": "Edison Ranked",
+        "summary": "Edison is no longer the dim orb on the crown: you can now queue for ranked in the format this platform was built around.",
+        "chapters": [
+          {
+            "eyebrow": "Format",
+            "title": "Edison in the ranked queue",
+            "description": "The third orb was a locked placeholder; it is now a real queue.",
+            "tone": "gold",
+            "items": [
+              "Edison ranked queue alongside TCG and JTP",
+              "Pre-errata card names resolve for every duel participant",
+              "Whitelist ban lists are hashed the way the server does it"
+            ]
+          },
+          {
+            "eyebrow": "Interface",
+            "title": "Clearer on every screen",
+            "description": "Legibility details and company while you wait.",
+            "tone": "arcane",
+            "items": [
+              "Cards render 1.2× larger on touch-mobile screens",
+              "Rotating tips while the board loads and while you search for a rival",
+              "A direct link to the Discord community from the home header"
+            ]
+          },
+          {
+            "eyebrow": "Stability",
+            "title": "Connections that heal themselves",
+            "description": "Fewer dead waits and less space on your device.",
+            "tone": "blue",
+            "items": [
+              "The connection recovers on its own when it goes stale",
+              "The board no longer loads forever — there is a wait limit now",
+              "The game takes up less space and art loads faster"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.2",
+        "date": "August 17, 2026",
+        "title": "AI Rivals & Ranked",
+        "summary": "400+ changes since July: challenge the new AI rivals, queue ranked by format, and duel alongside companions that react and go down fighting with you.",
+        "chapters": [
+          {
+            "eyebrow": "Duels",
+            "title": "Rivals and ranked by format",
+            "description": "The AI enters the arena and ranked gains identity.",
+            "tone": "arcane",
+            "items": [
+              "Playable Edison AI opponents, TCG bots, and a server-picked random rival",
+              "New Ranked menu: the gem expands into format orbs — TCG, JTP, or Genesys",
+              "In-duel chat and emotes, with toast messages even when the panel is closed"
+            ]
+          },
+          {
+            "eyebrow": "Collection",
+            "title": "Cards with history",
+            "description": "The Edison pool arrives with its era art and texts.",
+            "tone": "gold",
+            "items": [
+              "Pre-errata Edison card pool with era-accurate art and bilingual texts",
+              "Deck builder overhaul: archetype search, stat filters, and YGOPro sorting",
+              "Separate card and interface languages"
+            ]
+          },
+          {
+            "eyebrow": "Platform",
+            "title": "Take it with you",
+            "description": "The installable experience and performance take a leap.",
+            "tone": "blue",
+            "items": [
+              "Install it as an app: offline play and a low-data mode",
+              "Board optimized for 60 fps with snappier animations",
+              "Companions come alive, with customizable attack effects"
+            ]
+          }
+        ]
+      },
+      {
+        "version": "1.0.0-beta.1",
+        "date": "July 31, 2026",
+        "title": "A faster, more stable experience",
+        "summary": "This update brings together the latest work on 3D duels, the installable experience, and the tools used to build decks and review matches.",
+        "chapters": [
+          {
+            "eyebrow": "Performance",
+            "title": "Smoother duels",
+            "description": "The board now adapts its graphical workload to each device and responds better during plays.",
+            "tone": "arcane",
+            "items": [
+              "Adaptive graphics profiles and scalable effects",
+              "Improved frame pacing, card picking, and shadows",
+              "Refined duel HUD and panels for Android and mobile"
+            ]
+          },
+          {
+            "eyebrow": "Continuity",
+            "title": "Matches that endure",
+            "description": "More protection against reloads, updates, and unstable connections.",
+            "tone": "gold",
+            "items": [
+              "Optimized replay playback lifecycle",
+              "Pre-duel phase recovery after a reload",
+              "Safe PWA updates before entering a match"
+            ]
+          },
+          {
+            "eyebrow": "Deck building",
+            "title": "More deck control",
+            "description": "The builder and formats gain tools for exploring cards with precision.",
+            "tone": "blue",
+            "items": [
+              "Support for TCG, Genesys, and March 2007 JTP",
+              "Archetype search, stat filters, and YGOPro sorting",
+              "Independent interface and card languages"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
