@@ -3,6 +3,85 @@
   "releases": {
     "es-419": [
       {
+        "version": "1.9.0",
+        "date": "21 de diciembre de 2026",
+        "title": "Crónicas",
+        "summary": "Llega Crónicas, el nuevo modo de colección de Evolution, junto a un duelo renovado de punta a punta en EvoDuel.",
+        "hero": {
+          "kind": "image",
+          "src": "releases/1.9.0/chronicles-city.webp",
+          "alt": "El mapa de la ciudad de Crónicas, con la arena, el templo, el palacio, el bazar y el tesoro"
+        },
+        "chapters": [
+          {
+            "eyebrow": "Nuevo modo",
+            "title": "Crónicas",
+            "description": "Un modo de colección con temática egipcia.",
+            "tone": "gold",
+            "items": [
+              "Elige tu mazo inicial en su lata de coleccionista, abre sobres, completa tu códice y arma tu mazo con las cartas que consigas",
+              "Campaña contra 12 dioses en dos capítulos, cada uno con su sello, su bendición y sus cartas exclusivas",
+              "Arena contra otros jugadores, o contra un bot si nadie llega; la primera victoria del día paga el doble",
+              "Una ciudad viva: muro con las mejores jugadas, plaza para chatear, tablón de noticias y la lista de quién está conectado para retarlo",
+              {
+                "title": "Ofrenda del templo",
+                "text": "Premios por cada día que juegues en el mes, sin necesidad de racha.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/chronicles-temple.webp",
+                  "alt": "El templo con Anubis y la ofrenda abierta, que muestra los días jugados y los premios de cada día"
+                }
+              },
+              {
+                "title": "Cada día trae algo",
+                "text": "Un bonus distinto cada día, y los viernes de 15:00 a 16:00 (hora de Venezuela) torneo en la arena con sobres y runas para el podio.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/chronicles-week.webp",
+                  "alt": "La semana en la ciudad: el bonus de cada día y el torneo del viernes"
+                }
+              }
+            ]
+          },
+          {
+            "eyebrow": "Duelo",
+            "title": "EvoDuel",
+            "description": "El duelo, renovado de punta a punta.",
+            "tone": "arcane",
+            "items": [
+              "Nuevo look del duelo: tablero con más peso y animaciones, escenas de invocación Sincronía, Fusión, Xyz, Enlace y Ritual, y una ceremonia de resultado",
+              {
+                "title": "Avatares animados",
+                "text": "Avatares que se mueven y reaccionan en las placas del duelo, y donaciones por Ko-fi con recompensas para donantes.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/animated-avatars.webp",
+                  "alt": "Kagura, Horus, Anubis, Thor y Loki animados celebrando"
+                }
+              },
+              "Música de menú y de duelo con estilos que puedes cambiar en pleno duelo, y vibración en el teléfono",
+              "Biblioteca de mazos: duplica, renombra, importa, exporta y equipa desde un solo lugar",
+              "Mejor juego en el teléfono: tablero más grande en horizontal, mano más legible y zoom de carta a pantalla completa",
+              "Las misiones de esencia se acreditan solas al completarlas",
+              "Repeticiones con los avatares de ambos jugadores y un modo grabación sin controles"
+            ]
+          },
+          {
+            "eyebrow": "Servidor",
+            "title": "Servidor",
+            "description": "Más estable y más rápido.",
+            "tone": "blue",
+            "items": [
+              "Reconexión más fiable: vuelves con tu mazo, tus LP y la confirmación de cartas pendiente",
+              "La lista de prohibidas de Master Duel se actualiza desde nuestros datos",
+              "Torneos relámpago en formato Goat, con bots para completar la llave",
+              "Nuevos jefes del Calendario de Adviento",
+              "El duelo carga las cartas antes de empezar y arranca más rápido"
+            ]
+          }
+        ]
+      },
+      {
         "version": "1.8.1",
         "date": "1 de diciembre de 2026",
         "title": "Temporada 8",
@@ -688,6 +767,85 @@
       }
     ],
     "en": [
+      {
+        "version": "1.9.0",
+        "date": "December 21, 2026",
+        "title": "Chronicles",
+        "summary": "Chronicles arrives, Evolution's new collection mode, along with a duel rebuilt from end to end in EvoDuel.",
+        "hero": {
+          "kind": "image",
+          "src": "releases/1.9.0/chronicles-city.webp",
+          "alt": "The Chronicles city map, with the arena, the temple, the palace, the bazaar and the treasury"
+        },
+        "chapters": [
+          {
+            "eyebrow": "New mode",
+            "title": "Chronicles",
+            "description": "An Egyptian-themed collection mode.",
+            "tone": "gold",
+            "items": [
+              "Pick your starter deck in its collector tin, open packs, fill your codex and build your deck from the cards you earn",
+              "A campaign against 12 gods in two chapters, each with its seal, its blessing and its exclusive cards",
+              "Arena against other players, or a bot if nobody shows up; the first win of the day pays double",
+              "A living city: a wall with the best plays, a square to chat, a notice board and the list of who is online to challenge",
+              {
+                "title": "Temple offering",
+                "text": "Prizes for every day you play in the month, no streak needed.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/chronicles-temple.webp",
+                  "alt": "The temple with Anubis and the open offering, showing the days played and the prize of each day"
+                }
+              },
+              {
+                "title": "Every day brings something",
+                "text": "A different bonus each day, and on Fridays 19:00–20:00 UTC an arena tournament with packs and runes for the podium.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/chronicles-week.webp",
+                  "alt": "The week in the city: each day's bonus and the Friday tournament"
+                }
+              }
+            ]
+          },
+          {
+            "eyebrow": "Duel",
+            "title": "EvoDuel",
+            "description": "The duel, rebuilt from end to end.",
+            "tone": "arcane",
+            "items": [
+              "A new duel look: a board with more weight and motion, Synchro, Fusion, Xyz, Link and Ritual summon scenes, and a result ceremony",
+              {
+                "title": "Animated avatars",
+                "text": "Avatars that move and react on the duel plates, and Ko-fi donations with donor rewards.",
+                "media": {
+                  "kind": "image",
+                  "src": "releases/1.9.0/animated-avatars.webp",
+                  "alt": "Kagura, Horus, Anubis, Thor and Loki animated, celebrating"
+                }
+              },
+              "Menu and duel music with styles you can switch mid-duel, and phone vibration",
+              "Deck library: duplicate, rename, import, export and equip from one place",
+              "Better on phones: a bigger board held sideways, a more readable hand and full-screen card zoom",
+              "Essence missions are credited on their own when completed",
+              "Replays show both players' avatars and offer a recording mode without controls"
+            ]
+          },
+          {
+            "eyebrow": "Server",
+            "title": "Server",
+            "description": "More stable and faster.",
+            "tone": "blue",
+            "items": [
+              "More reliable reconnection: you come back with your deck, your LP and the pending card confirmation",
+              "The Master Duel ban list now updates from our own data",
+              "Lightning tournaments in Goat format, with bots to fill the bracket",
+              "New Advent Calendar bosses",
+              "Duels load the cards before they start and begin faster"
+            ]
+          }
+        ]
+      },
       {
         "version": "1.8.1",
         "date": "December 1, 2026",
