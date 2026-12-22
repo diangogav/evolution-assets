@@ -27759,10 +27759,34 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313044": {
+    "en": "Mokey Mokey King",
+    "en_lore": "Special Summon up to 3 \"Mokey Mokey\" from your Graveyard face-up to your field. This turn, you cannot activate the effect of \"Mokey Mokey King\".",
+    "en_req": "Send this face-up card from your field to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313047": {
+    "en": "Familiar-Possessed - Hiita",
+    "en_lore": "This card cannot be used as material for the Fusion Summon of \"Familiar-Possessed - Hiita\". Your FIRE Attribute monsters inflict piercing battle damage.",
+    "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313051": {
     "en": "Doubletime Bliss Thief",
     "en_lore": "Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower WIND Attribute Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent.",
     "en_req": "During a turn you have not activated \"Doubletime Bliss Thief\".",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313061": {
+    "en": "Ever Partner",
+    "en_lore": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your opponent's Graveyard into the Deck as material (cannot use additional monsters as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
+    "en_req": "You have a card in your Field Zone or a Field Spell Card in your Graveyard.",
     "es": "",
     "es_lore": "",
     "es_req": ""

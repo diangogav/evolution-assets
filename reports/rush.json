@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "rush",
-  "generatedAt": "2026-12-21T14:30:56.749Z",
-  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/50822776390",
+  "generatedAt": "2026-12-22T13:39:13.416Z",
+  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/51071674623",
   "steps": [
     {
       "step": "check-mdpro4",
@@ -44,64 +44,20 @@
       "status": "changed",
       "mapped": [
         {
-          "id": "120313003",
-          "title": "Mug Rebab"
+          "id": "120313044",
+          "title": "Mokey Mokey King (Rush Duel)"
         },
         {
-          "id": "120313004",
-          "title": "Open Serena - Banjyoti"
+          "id": "120313047",
+          "title": "Familiar-Possessed - Hiita (Rush Duel)"
         },
         {
-          "id": "120313005",
-          "title": "Open Serena - Plectral"
-        },
-        {
-          "id": "120313006",
-          "title": "Igil Flageoraider"
-        },
-        {
-          "id": "120313007",
-          "title": "Open Serena - Harpa Anima"
-        },
-        {
-          "id": "120313036",
-          "title": "Prodigy Phrase the Ode to the Colors of the Moon"
-        },
-        {
-          "id": "120313037",
-          "title": "Mahavaioray the Melody Maker Whirlwind"
-        },
-        {
-          "id": "120313038",
-          "title": "Pirate of the Aportless Supreme Sea Winds"
-        },
-        {
-          "id": "120313051",
-          "title": "Doubletime Bliss Thief"
-        },
-        {
-          "id": "120315001",
-          "title": "Mad Rare Amy"
-        },
-        {
-          "id": "120315002",
-          "title": "Mad Rare Beeko"
-        },
-        {
-          "id": "120315003",
-          "title": "Chaos Winged Dragon"
-        },
-        {
-          "id": "120315004",
-          "title": "Dynamajesty Dino Dynakaiser"
-        },
-        {
-          "id": "120315005",
-          "title": "Sacrificial Summon"
+          "id": "120313061",
+          "title": "Ever Partner"
         }
       ],
       "unresolved": {
-        "count": 138,
+        "count": 135,
         "sample": [
           "120181011",
           "120195004",
@@ -156,26 +112,19 @@
       "step": "fetch-translations",
       "status": "changed",
       "gained": [
-        "120313003",
-        "120313004",
-        "120313005",
-        "120313006",
-        "120313007",
-        "120313036",
-        "120313037",
-        "120313038",
-        "120313051",
-        "120315003"
+        "120313044",
+        "120313047",
+        "120313061"
       ],
       "missing": [
         "Dynamight Dino Dynamix",
         "Dynamail Dino Dynamix"
       ],
-      "entries": 3477,
+      "entries": 3480,
       "coverage": {
-        "en": 3477,
-        "en_lore": 3470,
-        "en_req": 3041,
+        "en": 3480,
+        "en_lore": 3473,
+        "en_req": 3044,
         "es": 529,
         "es_lore": 419,
         "es_req": 302
@@ -205,16 +154,16 @@
       "variants": {
         "en": {
           "name": {
-            "translations": 4207,
+            "translations": 4210,
             "mdpro4": 93,
             "alias.mdpro4": 112,
-            "zh": 3
+            "zh": 0
           },
           "desc": {
-            "translations": 4198,
+            "translations": 4201,
             "mdpro4": 91,
             "alias.mdpro4": 112,
-            "zh": 14
+            "zh": 11
           }
         },
         "es": {
@@ -223,20 +172,20 @@
             "base": 421,
             "mdpro4": 2185,
             "alias.mdpro4": 88,
-            "en.translations": 1049,
+            "en.translations": 1052,
             "en.mdpro4": 29,
             "en.alias.mdpro4": 37,
-            "zh": 3
+            "zh": 0
           },
           "desc": {
             "translations": 483,
             "base": 120,
             "mdpro4": 3648,
             "alias.mdpro4": 133,
-            "en.translations": 17,
+            "en.translations": 20,
             "en.mdpro4": 0,
             "en.alias.mdpro4": 0,
-            "zh": 14
+            "zh": 11
           },
           "telltales": {
             "count": 761,
@@ -325,216 +274,30 @@
     }
   ],
   "events": {
-    "cardsAdded": [
-      {
-        "id": "120306111",
-        "zh": "救惺之轰拳 非斯特",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120306133",
-        "zh": "圣寂之护卫者 雅耳典娜",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120306135",
-        "zh": "无限之智能骑士",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120306138",
-        "zh": "魔导兵骑 异一体",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120306143",
-        "zh": "秘密特搜人鱼 八重",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120306200",
-        "zh": "赫奕之魔剑 苏尔特尔",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120309101",
-        "zh": "龙骑士 黑魔术少女",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120309137",
-        "zh": "云海龙 海葵龙",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120309138",
-        "zh": "云海龙 海葵鱼龙",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120309158",
-        "zh": "天使之印 米迦",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120309159",
-        "zh": "恶魔之印 路法",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310113",
-        "zh": "疯狂犯罪者·敏兔女",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310125",
-        "zh": "黑刹之骑士",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310134",
-        "zh": "色粉笔开拓者·薇薇",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310135",
-        "zh": "开朗的天使 米迦",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310165",
-        "zh": "横渡境界的阵风之门",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120310200",
-        "zh": "坟墓之影",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120313003",
-        "zh": "玛格·拉巴布",
-        "en": "Mug Rebab",
-        "es": null
-      },
-      {
-        "id": "120313004",
-        "zh": "解放吟歌－班卓琴灵",
-        "en": "Open Serena - Banjyoti",
-        "es": null
-      },
-      {
-        "id": "120313005",
-        "zh": "解放吟歌－星光琴拨",
-        "en": "Open Serena - Plectral",
-        "es": null
-      },
-      {
-        "id": "120313006",
-        "zh": "伊吉尔·弗拉吉掠夺者",
-        "en": "Igil Flageoraider",
-        "es": null
-      },
-      {
-        "id": "120313007",
-        "zh": "解放吟歌－竖琴之魂",
-        "en": "Open Serena - Harpa Anima",
-        "es": null
-      },
-      {
-        "id": "120313036",
-        "zh": "吟风彩月之深程预言乐句盗贼",
-        "en": "Prodigy Phrase the Ode to the Colors of the Moon",
-        "es": null
-      },
-      {
-        "id": "120313037",
-        "zh": "疾风极装之小提琴马赫毗奥雷",
-        "en": "Mahavaioray the Melody Maker Whirlwind",
-        "es": null
-      },
-      {
-        "id": "120313038",
-        "zh": "霸海风碎之消物衣装哨管海盗",
-        "en": "Pirate of the Aportless Supreme Sea Winds",
-        "es": null
-      },
+    "cardsAdded": [],
+    "cardsRemoved": [],
+    "translationsAdded": [
       {
         "id": "120313044",
         "zh": "悠悠王",
-        "en": null,
+        "en": "Mokey Mokey King",
         "es": null
       },
       {
         "id": "120313047",
         "zh": "凭依装着-希塔",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120313051",
-        "zh": "双时的幸福盜賊",
-        "en": "Doubletime Bliss Thief",
+        "en": "Familiar-Possessed - Hiita",
         "es": null
       },
       {
         "id": "120313061",
         "zh": "心之灯",
-        "en": null,
-        "es": null
-      },
-      {
-        "id": "120315001",
-        "zh": "疯狂犯罪者·A猫女",
-        "en": "Mad Rare Amy",
-        "es": null
-      },
-      {
-        "id": "120315002",
-        "zh": "疯狂犯罪者·B狗女",
-        "en": "Mad Rare Beeko",
-        "es": null
-      },
-      {
-        "id": "120315003",
-        "zh": "混沌之翼龙",
-        "en": "Chaos Winged Dragon",
-        "es": null
-      },
-      {
-        "id": "120315004",
-        "zh": "恐龙驾帝 恐龙帝王",
-        "en": "Dynamajesty Dino Dynakaiser",
-        "es": null
-      },
-      {
-        "id": "120315005",
-        "zh": "牺牲召唤",
-        "en": "Sacrificial Summon",
+        "en": "Ever Partner",
         "es": null
       }
     ],
-    "cardsRemoved": [],
-    "translationsAdded": [],
     "unresolved": {
-      "count": 138,
+      "count": 135,
       "sample": [
         "120181011",
         "120195004",
