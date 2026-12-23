@@ -2,6 +2,20 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-visit-horus",
+      "date": "2026-12-23",
+      "tone": "gold",
+      "expiresAt": "2026-12-28T00:00:00Z",
+      "title": {
+        "es-419": "Horus visita la ciudad este fin de semana",
+        "en": "Horus visits the city this weekend"
+      },
+      "summary": {
+        "es-419": "Del viernes 25 a las 20:00 al domingo 27 a las 20:00 (hora de Venezuela) Horus, el halcón que regresa, estará en el Templo. Cualquiera que haya empezado su camino puede retarlo, sin importar cuántos dioses haya vencido. Si le ganas por primera vez, eliges una de tres cartas que ningún sobre trae: Graceful Charity, Sinister Serpent o Scapegoat.",
+        "en": "From Saturday 26 at 00:00 to Monday 28 at 00:00 UTC, Horus, the falcon who returns, waits in the Temple. Anyone who has started their journey can challenge him, however many gods they have beaten. Beat him for the first time and choose one of three cards no pack has: Graceful Charity, Sinister Serpent or Scapegoat."
+      }
+    },
+    {
       "id": "chronicles-arena-tournament",
       "date": "2026-12-21",
       "tone": "gold",
