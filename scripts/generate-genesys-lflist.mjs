@@ -158,13 +158,23 @@ async function healPendingPosts(state) {
 	}
 }
 
+// A warning a person will see: an annotation on the run in GitHub Actions,
+// a plain warning elsewhere.
+function warn(title, message) {
+	if (process.env.GITHUB_ACTIONS === "true") {
+		console.log(`::warning title=${title}::${message}`);
+		return;
+	}
+	console.warn(`${title}: ${message}`);
+}
+
 // Overlays pending blog deltas on the table-scraped list. The table stays the
 // source of truth; any failure here falls back to the table-only list so the
 // blog can never break generation.
 async function applyBlogOverlay(cards) {
 	try {
 		const state = await syncBlogState(await readBlogState());
-		const { cards: merged, state: posts, conflicts, applied } = applyBlogDeltas(cards, state.posts, {
+		const { cards: merged, state: posts, conflicts, applied, overruled } = applyBlogDeltas(cards, state.posts, {
 			now: Date.now(),
 		});
 
@@ -172,8 +182,15 @@ async function applyBlogOverlay(cards) {
 			console.log(`Blog delta applied: ${delta.name} -> ${delta.newPoints} (${delta.url})`);
 		}
 		for (const conflict of conflicts) {
-			console.warn(
-				`Blog delta conflict (table wins): ${conflict.name} table=${conflict.basePoints} post=${conflict.oldPoints}->${conflict.newPoints} (${conflict.url})`,
+			warn(
+				"Genesys blog conflict",
+				`${conflict.name}: table ${conflict.basePoints}, post ${conflict.oldPoints}->${conflict.newPoints}; the table wins (${conflict.url})`,
+			);
+		}
+		for (const conflict of overruled) {
+			warn(
+				"Genesys blog over a lagging table",
+				`${conflict.name}: table ${conflict.basePoints}, post ${conflict.oldPoints}->${conflict.newPoints}; the post wins while the table is behind it (${conflict.url})`,
 			);
 		}
 		for (const [index, post] of posts.entries()) {
