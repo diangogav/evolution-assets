@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:48:35.261Z",
+  "generatedAt": "2026-12-27T14:42:23.483Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -54,33 +54,33 @@
     },
     "cdb:prerelease": {
       "path": "cdb/prerelease.cdb.gz",
-      "sha256": "eb29ef4b7d2546c793b332bbc271d9a87d6007a6b24ebb62db71bc6fc9624b10",
+      "sha256": "bc9176bafed15ea8c7cba2bd37d6ee35822a1e2298c0bca2ef7c7856fa34114a",
       "bytes": 122880,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-26T14:19:47.354Z",
+      "mirroredAt": "2026-12-27T14:42:23.483Z",
       "commitSha": "6b29524c9a724d640f2f72ed2927a71d6ff8574a",
       "commitDate": "2026-12-25T14:57:23Z"
     },
     "cdb:prerelease:en": {
       "path": "cdb/prerelease.en.cdb.gz",
-      "sha256": "deedcc5a32bfa3f021f27425de385580a1fd5cb6780bed40e2258b18bc848882",
+      "sha256": "bd7080de2826a7b4566cdf6b5e9728d41ce7527428f84e0e9087c4b6437ebdf9",
       "bytes": 122880,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-26T14:19:47.354Z",
-      "commitSha": "6b29524c9a724d640f2f72ed2927a71d6ff8574a",
-      "commitDate": "2026-12-25T14:57:23Z"
+      "mirroredAt": "2026-12-27T14:42:23.483Z",
+      "commitSha": "1427c0d30147c97d2e7f795127fb3d146d9cd74e",
+      "commitDate": "2026-12-26T14:19:47Z"
     },
     "cdb:prerelease:es": {
       "path": "cdb/prerelease.es.cdb.gz",
-      "sha256": "4b1cd27d7f343468b634b323b69bdfa061cece5ecac5666ab82a9b5eb7b78b9e",
+      "sha256": "2a0f82707cba9351638eacaca6a580dc9cc3ba020a342f32f7684d23e5dbaae5",
       "bytes": 122880,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-26T14:19:47.354Z",
-      "commitSha": "6b29524c9a724d640f2f72ed2927a71d6ff8574a",
-      "commitDate": "2026-12-25T14:57:23Z"
+      "mirroredAt": "2026-12-27T14:42:23.483Z",
+      "commitSha": "1427c0d30147c97d2e7f795127fb3d146d9cd74e",
+      "commitDate": "2026-12-26T14:19:47Z"
     },
     "lflist:evolution:genesys": {
       "path": "lflist/genesys.lflist.conf",
