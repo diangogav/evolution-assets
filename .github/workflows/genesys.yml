@@ -36,9 +36,20 @@ jobs:
       - name: Run tests
         run: npm test
 
+      - name: Clone EDOPro's card databases
+        # The list also carries the id EDOPro uses for a card it knows by
+        # another id (a prerelease id, or the official one), so EDOPro players
+        # see its points. BabelCDB holds the full databases, DeltaBagooska the
+        # updates.
+        run: |
+          set -euo pipefail
+          git clone --depth 1 https://github.com/ProjectIgnis/BabelCDB.git "${{ runner.temp }}/BabelCDB"
+          git clone --depth 1 https://github.com/ProjectIgnis/DeltaBagooska.git "${{ runner.temp }}/DeltaBagooska"
+
       - name: Generate Genesys ban list
         run: npm run genesys
         env:
+          EDOPRO_CDB_DIRS: ${{ runner.temp }}/BabelCDB:${{ runner.temp }}/DeltaBagooska
           # yugiohblog.konami.com serves its leaf cert without the intermediate;
           # extend Node's trust store with the public GeoTrust intermediate so
           # the blog overlay can verify TLS. See scripts/certs/ for provenance.

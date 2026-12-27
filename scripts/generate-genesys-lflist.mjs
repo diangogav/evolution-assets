@@ -1,6 +1,6 @@
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
-import { dirname, join } from "node:path";
+import { delimiter, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import * as cheerio from "cheerio";
@@ -13,6 +13,7 @@ import {
 	parseGenesysBlogPost,
 } from "./parse-genesys-blog.mjs";
 import { correctCardIdentities, readCardIdentity } from "./resolve-card-identity.mjs";
+import { addEdoproCodes, readEdoproNames } from "./resolve-edopro-codes.mjs";
 import { CardLookupUnavailableError, fetchCardId, parsePreviousCodes } from "./resolve-card-code.mjs";
 import { normalizeCardName, overrideCardCode } from "./resolve-card-name.mjs";
 
@@ -245,6 +246,34 @@ function applyIdentityCorrections(cards) {
 	return corrected;
 }
 
+// Adds the ids EDOPro uses for listed cards it knows by another id. The
+// databases come from EDOPRO_CDB_DIRS (BabelCDB then DeltaBagooska, as the
+// workflow clones them). Without them the list goes out without those ids, as
+// before: EDOPro players miss the points of a few cards, nothing else breaks.
+function applyEdoproCodes(cards) {
+	const dirs = (process.env.EDOPRO_CDB_DIRS ?? "").split(delimiter).filter(Boolean);
+
+	if (dirs.length === 0) {
+		console.warn("EDOPRO_CDB_DIRS is not set; the list carries no EDOPro ids.");
+
+		return cards;
+	}
+
+	try {
+		const { cards: withEdopro, added } = addEdoproCodes(cards, readEdoproNames(dirs));
+
+		for (const card of added) {
+			console.log(`EDOPro id added: ${card.name} ${card.code} (listed as ${card.edoproOf}) -> ${card.points}`);
+		}
+
+		return withEdopro;
+	} catch (error) {
+		console.warn("EDOPro database lookup failed; the list carries no EDOPro ids:", error);
+
+		return cards;
+	}
+}
+
 async function generate() {
 	console.log("Starting Genesys lflist generation...");
 
@@ -300,7 +329,7 @@ async function generate() {
 	}
 
 	const merged = await applyBlogOverlay(cards);
-	const identified = applyIdentityCorrections(merged);
+	const identified = applyEdoproCodes(applyIdentityCorrections(merged));
 
 	await writeFile(OUTPUT_PATH, formatGenesysLflist(identified), "utf-8");
 
