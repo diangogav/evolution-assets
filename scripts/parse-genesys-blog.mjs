@@ -50,6 +50,8 @@ const NEW_CARD_LINE = /^(.+?)\s*->\s*(\d+)$/;
 // standalone-number rule as above, so a name ending in digits (`... LV10 7`)
 // keeps its own.
 const BARE_POINT_LINE = /^(.+?)\s+(\d+)$/;
+// Section headings of an update ("Category 1") read like a bare point line.
+const SECTION_HEADING = /^category\s+\d+$/i;
 
 // `Name N` is loose enough to swallow a prose sentence that happens to end in a
 // number, so it is only honored inside a paragraph whose every non-empty line
@@ -85,6 +87,10 @@ export function parseGenesysBlogPost(html) {
 		const bareAllowed = acceptsBareLines(lines);
 
 		for (const line of lines) {
+			if (SECTION_HEADING.test(line)) {
+				continue;
+			}
+
 			const adjustment = line.match(ADJUSTMENT_LINE);
 
 			if (adjustment) {
@@ -121,9 +127,13 @@ const FRESH_WINDOW_MS = 30 * 24 * 60 * 60 * 1000;
 /**
  * Applies pending blog deltas on top of the table-scraped base list. The table
  * stays the source of truth: a delta only applies while the table has not
- * caught up, and conflicts (the table holds a value the delta does not
- * expect) always resolve in the table's favor. A post whose deltas have all
- * converged is marked `spent` in the returned state.
+ * caught up. A conflict (the table holds a value the delta does not expect)
+ * resolves in the table's favor, unless the table is plainly behind the post:
+ * while the post is fresh and more of its cards still hold their old value
+ * than their new one, the conflicting card takes the post's value too (Konami
+ * sometimes misprints a card's old value). Such cards are returned in
+ * `overruled` as well as `applied`. A post whose deltas have all converged is
+ * marked `spent` in the returned state.
  *
  * Cards absent from the table are only added while the post is fresh
  * (`publishedAt` within 30 days of `now`); for older or undated posts,
@@ -143,13 +153,14 @@ const FRESH_WINDOW_MS = 30 * 24 * 60 * 60 * 1000;
  * @param {Array<{ name: string, points: number, code: number }>} baseCards
  * @param {Array<{ url: string, status: string, publishedAt?: string | null, deltas: Array<{ name: string, code: number | null, oldPoints: number | null, newPoints: number }> }>} stateEntries
  * @param {{ now?: number }} [options] epoch ms used for the freshness rule
- * @returns {{ cards: typeof baseCards, state: typeof stateEntries, conflicts: object[], applied: object[] }}
+ * @returns {{ cards: typeof baseCards, state: typeof stateEntries, conflicts: object[], applied: object[], overruled: object[] }}
  */
 export function applyBlogDeltas(baseCards, stateEntries, { now } = {}) {
 	const cards = baseCards.map((card) => ({ ...card }));
 	const byCode = new Map(cards.map((card) => [card.code, card]));
 	const conflicts = [];
 	const applied = [];
+	const overruled = [];
 
 	const state = stateEntries.map((entry) => ({
 		...entry,
@@ -192,6 +203,26 @@ export function applyBlogDeltas(baseCards, stateEntries, { now } = {}) {
 			Number.isFinite(now) && !Number.isNaN(publishedMs) && now - publishedMs <= FRESH_WINDOW_MS;
 
 		let allConverged = true;
+
+		// The table is behind this post when more of its listed cards still hold
+		// the value the post replaces than the value it sets.
+		let lagging = 0;
+		let caughtUp = 0;
+		for (const delta of entry.deltas) {
+			if (delta.code == null || winners.get(delta.code).delta !== delta) {
+				continue;
+			}
+			const base = byCode.get(delta.code);
+			if (base === undefined) {
+				continue;
+			}
+			if (base.points === delta.newPoints) {
+				caughtUp++;
+			} else if (delta.oldPoints != null && base.points === delta.oldPoints) {
+				lagging++;
+			}
+		}
+		const tableBehind = fresh && lagging > caughtUp;
 
 		for (const delta of entry.deltas) {
 			// An unresolved name cannot be applied, but the card database may add
@@ -252,18 +283,29 @@ export function applyBlogDeltas(baseCards, stateEntries, { now } = {}) {
 				continue;
 			}
 
-			conflicts.push({
+			const conflict = {
 				url: entry.url,
 				name: delta.name,
 				code: delta.code,
 				basePoints: base.points,
 				oldPoints: delta.oldPoints,
 				newPoints: delta.newPoints,
-			});
+			};
+
+			if (tableBehind) {
+				base.points = delta.newPoints;
+				base.sourceUrl = entry.url;
+				applied.push({ url: entry.url, ...delta });
+				overruled.push(conflict);
+				allConverged = false;
+				continue;
+			}
+
+			conflicts.push(conflict);
 		}
 
 		entry.status = allConverged ? "spent" : "pending";
 	}
 
-	return { cards, state, conflicts, applied };
+	return { cards, state, conflicts, applied, overruled };
 }

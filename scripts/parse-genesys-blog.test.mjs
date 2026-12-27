@@ -515,3 +515,81 @@ test("extracts post URLs from the real category page", { skip: !existsSync(REAL_
 	assert.ok(urls.length >= 10, `expected >= 10 urls, got ${urls.length}`);
 	assert.ok(urls.every((u) => /^https:\/\/yugiohblog\.konami\.com\/\d{4}\/genesys\/[^/]+\/$/.test(u)));
 });
+
+test("lets a fresh post win a conflict while the table is behind it", () => {
+	const base = freeze([
+		{ name: "A", points: 5, code: 1 },
+		{ name: "B", points: 3, code: 2 },
+		{ name: "C", points: 6, code: 3 },
+	]);
+	const entries = freeze([
+		{
+			url: "u",
+			status: "pending",
+			publishedAt: "2026-08-20",
+			deltas: [
+				{ name: "A", code: 1, oldPoints: 5, newPoints: 9 },
+				{ name: "B", code: 2, oldPoints: 3, newPoints: 7 },
+				{ name: "C", code: 3, oldPoints: 5, newPoints: 7 },
+			],
+		},
+	]);
+	const { cards, state, conflicts, overruled } = applyBlogDeltas(base, entries, { now: NOW });
+	assert.equal(cards.find((c) => c.code === 3).points, 7);
+	assert.equal(conflicts.length, 0);
+	assert.deepEqual(overruled.map((c) => [c.code, c.basePoints]), [[3, 6]]);
+	assert.equal(state[0].status, "pending");
+});
+
+test("lets the table win a conflict once it has caught up with the post", () => {
+	const base = freeze([
+		{ name: "A", points: 9, code: 1 },
+		{ name: "B", points: 7, code: 2 },
+		{ name: "C", points: 6, code: 3 },
+	]);
+	const entries = freeze([
+		{
+			url: "u",
+			status: "pending",
+			publishedAt: "2026-08-20",
+			deltas: [
+				{ name: "A", code: 1, oldPoints: 5, newPoints: 9 },
+				{ name: "B", code: 2, oldPoints: 3, newPoints: 7 },
+				{ name: "C", code: 3, oldPoints: 5, newPoints: 7 },
+			],
+		},
+	]);
+	const { cards, conflicts, overruled } = applyBlogDeltas(base, entries, { now: NOW });
+	assert.equal(cards.find((c) => c.code === 3).points, 6);
+	assert.equal(conflicts.length, 1);
+	assert.equal(overruled.length, 0);
+});
+
+test("keeps the table on a conflict of a stale post, however far behind the table is", () => {
+	const base = freeze([
+		{ name: "A", points: 5, code: 1 },
+		{ name: "C", points: 6, code: 3 },
+	]);
+	const entries = freeze([
+		{
+			url: "u",
+			status: "pending",
+			publishedAt: "2026-06-01",
+			deltas: [
+				{ name: "A", code: 1, oldPoints: 5, newPoints: 9 },
+				{ name: "C", code: 3, oldPoints: 5, newPoints: 7 },
+			],
+		},
+	]);
+	const { cards, conflicts } = applyBlogDeltas(base, entries, { now: NOW });
+	assert.equal(cards.find((c) => c.code === 3).points, 6);
+	assert.equal(conflicts.length, 1);
+});
+
+test("skips the category headings of an update", () => {
+	const html = "<p>Category 1<br>Crackle Blitzclique 5-&gt;7<br>Category 2<br>Blizzard 0-&gt;3</p>";
+	assert.deepEqual(parseGenesysBlogPost(html), [
+		{ name: "Crackle Blitzclique", oldPoints: 5, newPoints: 7 },
+		{ name: "Blizzard", oldPoints: 0, newPoints: 3 },
+	]);
+});
