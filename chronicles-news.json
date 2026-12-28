@@ -2,6 +2,19 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-deck-slots",
+      "date": "2026-12-28",
+      "tone": "gold",
+      "title": {
+        "es-419": "Varios mazos en el taller del escriba",
+        "en": "Several decks in the scribe's workshop"
+      },
+      "summary": {
+        "es-419": "Ahora guardas hasta 6 mazos con las cartas de tu colección y eliges con cuál juegas. Tienes 2 desde el inicio; el 3 llega en el nivel 5, el 4 en el 10, el 5 en el 15 y el 6 en el 20. ¿No quieres esperar? Compra el siguiente en el Bazar. Ponles nombre y cambia de mazo cuando quieras en el taller del escriba.",
+        "en": "You can now keep up to 6 decks built from your collection and pick the one you play. You start with 2; slot 3 comes at level 5, slot 4 at 10, slot 5 at 15 and slot 6 at 20. Can't wait? Buy the next one in the Bazaar. Name them and switch decks any time in the scribe's workshop."
+      }
+    },
+    {
       "id": "chronicles-cards-to-win",
       "date": "2026-12-28",
       "tone": "gold",
