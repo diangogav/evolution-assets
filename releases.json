@@ -3,6 +3,60 @@
   "releases": {
     "es-419": [
       {
+        "version": "1.10.0",
+        "date": "28 de diciembre de 2026",
+        "title": "El Observatorio",
+        "summary": "Un campo animado gratis para todos, los Papiros del Escriba en Crónicas y salas con las reglas TCG de efectos simultáneos.",
+        "hero": {
+          "kind": "image",
+          "src": "releases/1.10.0/celestial-observatory.webp",
+          "alt": "El Observatorio celeste visto desde arriba: un suelo de constelaciones rodeado de astrolabios, telescopios y estrellas de cristal"
+        },
+        "chapters": [
+          {
+            "eyebrow": "Modo colección",
+            "title": "Crónicas",
+            "description": "Más fácil de entender y más viva.",
+            "tone": "gold",
+            "items": [
+              "Los Papiros del Escriba: un manual con lo que paga cada duelo, las probabilidades, las reglas de Goat, la arena, la semana y la ofrenda",
+              "El mapa sigue tu hora: reloj local y un cielo que va del día a la noche",
+              "La arena en un toque, y el torneo del viernes se vive como un evento y te dice qué premio ganaste",
+              "Tu historial contra cada dios como marcador en el templo, y los dioses visitantes en el mapa",
+              "El mapa llena la pantalla en tablet, escritorio y móvil horizontal, con medallones en el móvil vertical",
+              "El códice tiene flechas de página más visibles y abre el detalle de la carta desde las listas"
+            ]
+          },
+          {
+            "eyebrow": "Duelo",
+            "title": "EvoDuel",
+            "description": "Un campo nuevo y menos vueltas para jugar.",
+            "tone": "arcane",
+            "items": [
+              "Nuevo campo animado, el Observatorio celeste: gratis y por defecto para todos",
+              "Ajustes ordenados en categorías, con navegación rápida",
+              "En el inicio, Ranked y Salas son dos puertas separadas",
+              "La carta declarada se ve en la vista previa y al pasar el ratón",
+              "Vaciar el mazo desde el editor, con deshacer",
+              "La espada de ataque es más visible en los monstruos que aún pueden atacar",
+              "Salas con TCG SEGOC y prelanzamientos, también en ranked"
+            ]
+          },
+          {
+            "eyebrow": "Servidor",
+            "title": "Servidor",
+            "description": "Correcciones de reglas y salas.",
+            "tone": "blue",
+            "items": [
+              "Graverobber corregido: la Mágica que tomas y activas se queda en tu campo",
+              "Las salas con muchas opciones ya no se cortan",
+              "Los duelos reservados aparecen y se limpian bien en la lista de salas",
+              "Corregido un error al terminar algunos duelos ganados"
+            ]
+          }
+        ]
+      },
+      {
         "version": "1.9.0",
         "date": "21 de diciembre de 2026",
         "title": "Crónicas",
@@ -767,6 +821,60 @@
       }
     ],
     "en": [
+      {
+        "version": "1.10.0",
+        "date": "December 28, 2026",
+        "title": "The Observatory",
+        "summary": "A free animated field for everyone, the Scribe's Scrolls in Chronicles and rooms with the TCG rules for simultaneous effects.",
+        "hero": {
+          "kind": "image",
+          "src": "releases/1.10.0/celestial-observatory.webp",
+          "alt": "The celestial observatory seen from above: a floor of constellations ringed by astrolabes, telescopes and crystal stars"
+        },
+        "chapters": [
+          {
+            "eyebrow": "Collection mode",
+            "title": "Chronicles",
+            "description": "Easier to understand and more alive.",
+            "tone": "gold",
+            "items": [
+              "The Scribe's Scrolls: a manual with what each duel pays, the odds, the Goat rules, the arena, the week and the offering",
+              "The map follows your clock: local time and a sky that turns from day to night",
+              "The arena in one tap, and the Friday tournament feels like an event and tells you which prize you won",
+              "Your record against each god as a score in the temple, and visiting gods on the map",
+              "The map fills the screen on tablets, desktops and phones on their side, with medallions on an upright phone",
+              "The codex has page arrows that stand out and opens a card's details from the lists"
+            ]
+          },
+          {
+            "eyebrow": "Duel",
+            "title": "EvoDuel",
+            "description": "A new field and fewer steps to play.",
+            "tone": "arcane",
+            "items": [
+              "A new animated field, the Celestial Observatory: free and the default for everyone",
+              "Settings grouped into categories, with quick navigation",
+              "On the home screen, Ranked and Rooms are two separate doors",
+              "The declared card shows in the preview and on hover",
+              "Clear the deck from the editor, with undo",
+              "The attack sword stands out on monsters that can still attack",
+              "Rooms with TCG SEGOC and pre-releases, ranked included"
+            ]
+          },
+          {
+            "eyebrow": "Server",
+            "title": "Server",
+            "description": "Rules and room fixes.",
+            "tone": "blue",
+            "items": [
+              "Graverobber fixed: the Spell you take and activate stays on your field",
+              "Rooms with many options are no longer cut short",
+              "Reserved duels show up and clear properly in the room list",
+              "Fixed an error at the end of some won duels"
+            ]
+          }
+        ]
+      },
       {
         "version": "1.9.0",
         "date": "December 21, 2026",
