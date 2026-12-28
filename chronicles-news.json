@@ -2,6 +2,45 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-manual-scrolls",
+      "date": "2026-12-27",
+      "tone": "gold",
+      "title": {
+        "es-419": "Los Papiros del Escriba",
+        "en": "The Scribe's Scrolls"
+      },
+      "summary": {
+        "es-419": "Todo Chronicles explicado en un solo lugar: cuánto paga cada duelo, las reglas de Goat, la probabilidad de cada carta de dios, los sobres, la arena, la semana, la ofrenda y las bendiciones. Ábrelos con el pergamino de la barra de arriba.",
+        "en": "All of Chronicles explained in one place: what each duel pays, the Goat rules, the odds of each god card, the packs, the arena, the week, the offering and the blessings. Open them with the scroll in the top bar."
+      }
+    },
+    {
+      "id": "chronicles-city-clock",
+      "date": "2026-12-26",
+      "tone": "arcane",
+      "title": {
+        "es-419": "La ciudad sigue tu hora",
+        "en": "The city follows your clock"
+      },
+      "summary": {
+        "es-419": "El mapa muestra tu hora local, y el cielo de la ciudad cambia con ella: amanece, anochece y se llena de estrellas al mismo tiempo que tu día.",
+        "en": "The map shows your local time, and the city's sky changes with it: dawn, dusk and a starry night arrive with your own day."
+      }
+    },
+    {
+      "id": "chronicles-graverobber-fix",
+      "date": "2026-12-25",
+      "tone": "blue",
+      "title": {
+        "es-419": "Graverobber, arreglado",
+        "en": "Graverobber, fixed"
+      },
+      "summary": {
+        "es-419": "Una Mágica que tomas del Cementerio rival con Graverobber y activas ahora se queda en tu campo, como manda la carta. Antes volvía al Cementerio del rival al final del turno.",
+        "en": "A Spell you take from your opponent's Graveyard with Graverobber and activate now stays on your field, as the card says. Before, it went back to their Graveyard at the end of the turn."
+      }
+    },
+    {
       "id": "chronicles-visit-horus",
       "date": "2026-12-23",
       "tone": "gold",
