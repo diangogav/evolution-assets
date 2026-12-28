@@ -2,6 +2,19 @@
   "$comment": "Chronicles news manifest for the Evolution client: only the notice board of the Chronicles city reads it, so nothing here reaches the home page, the events calendar or the ranking website. Editing this file publishes a notice without redeploying the app. Same item fields as news.json: id (unique, stable — the board's read marks key off it), date (ISO, drives ordering + display), tone (arcane | gold | blue), expiresAt (optional ISO instant, hides the item after it), title/summary (per-locale, a missing locale falls back to the other). The board shows every non-expired item, newest first.",
   "items": [
     {
+      "id": "chronicles-cards-to-win",
+      "date": "2026-12-28",
+      "tone": "gold",
+      "title": {
+        "es-419": "Qué cartas te faltan de cada dios",
+        "en": "Which cards each god still has for you"
+      },
+      "summary": {
+        "es-419": "En el templo, debajo del marcador de cada dios, verás cuántas de sus cartas te faltan. Tócalo para ver la lista: las que ya tienes salen oscurecidas y las exclusivas llevan su marca. Al ganarle puede soltar cualquiera de ellas, incluso una que ya tienes.",
+        "en": "In the temple, under each god's score, you can see how many of its cards you are still missing. Tap it for the list: the ones you already have are dimmed and the exclusives carry their mark. When you beat it, it can drop any of them, even one you already have."
+      }
+    },
+    {
       "id": "chronicles-manual-scrolls",
       "date": "2026-12-27",
       "tone": "gold",
