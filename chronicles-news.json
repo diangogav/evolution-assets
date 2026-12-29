@@ -19,12 +19,12 @@
       "date": "2026-12-28",
       "tone": "gold",
       "title": {
-        "es-419": "Qué cartas te faltan de cada dios",
-        "en": "Which cards each god still has for you"
+        "es-419": "Qué cartas te faltan de cada guardián",
+        "en": "Which cards each guardian still has for you"
       },
       "summary": {
-        "es-419": "En el templo, debajo del marcador de cada dios, verás cuántas de sus cartas te faltan. Tócalo para ver la lista: las que ya tienes salen oscurecidas y las exclusivas llevan su marca. Al ganarle puede soltar cualquiera de ellas, incluso una que ya tienes.",
-        "en": "In the temple, under each god's score, you can see how many of its cards you are still missing. Tap it for the list: the ones you already have are dimmed and the exclusives carry their mark. When you beat it, it can drop any of them, even one you already have."
+        "es-419": "En el templo, debajo del marcador de cada guardián, verás cuántas de sus cartas te faltan. Tócalo para ver la lista: las que ya tienes salen oscurecidas y las exclusivas llevan su marca. Al ganarle puede soltar cualquiera de ellas, incluso una que ya tienes.",
+        "en": "In the temple, under each guardian's score, you can see how many of its cards you are still missing. Tap it for the list: the ones you already have are dimmed and the exclusives carry their mark. When you beat it, it can drop any of them, even one you already have."
       }
     },
     {
@@ -36,8 +36,8 @@
         "en": "The Scribe's Scrolls"
       },
       "summary": {
-        "es-419": "Todo Chronicles explicado en un solo lugar: cuánto paga cada duelo, las reglas de Goat, la probabilidad de cada carta de dios, los sobres, la arena, la semana, la ofrenda y las bendiciones. Ábrelos con el pergamino de la barra de arriba.",
-        "en": "All of Chronicles explained in one place: what each duel pays, the Goat rules, the odds of each god card, the packs, the arena, the week, the offering and the blessings. Open them with the scroll in the top bar."
+        "es-419": "Todo Chronicles explicado en un solo lugar: cuánto paga cada duelo, las reglas de Goat, la probabilidad de cada carta de guardián, los sobres, la arena, la semana, la ofrenda y las bendiciones. Ábrelos con el pergamino de la barra de arriba.",
+        "en": "All of Chronicles explained in one place: what each duel pays, the Goat rules, the odds of each guardian card, the packs, the arena, the week, the offering and the blessings. Open them with the scroll in the top bar."
       }
     },
     {
@@ -76,8 +76,8 @@
         "en": "Horus visits the city this weekend"
       },
       "summary": {
-        "es-419": "Del viernes 25 a las 20:00 al domingo 27 a las 20:00 (hora de Venezuela) Horus, el halcón que regresa, estará en el Templo. Cualquiera que haya empezado su camino puede retarlo, sin importar cuántos dioses haya vencido. Si le ganas por primera vez, eliges una de tres cartas que ningún sobre trae: Graceful Charity, Sinister Serpent o Scapegoat.",
-        "en": "From Saturday 26 at 00:00 to Monday 28 at 00:00 UTC, Horus, the falcon who returns, waits in the Temple. Anyone who has started their journey can challenge him, however many gods they have beaten. Beat him for the first time and choose one of three cards no pack has: Graceful Charity, Sinister Serpent or Scapegoat."
+        "es-419": "Del viernes 25 a las 20:00 al domingo 27 a las 20:00 (hora de Venezuela) Horus, el halcón que regresa, estará en el Templo. Cualquiera que haya empezado su camino puede retarlo, sin importar cuántos guardianes haya vencido. Si le ganas por primera vez, eliges una de tres cartas que ningún sobre trae: Graceful Charity, Sinister Serpent o Scapegoat.",
+        "en": "From Saturday 26 at 00:00 to Monday 28 at 00:00 UTC, Horus, the falcon who returns, waits in the Temple. Anyone who has started their journey can challenge him, however many guardians they have beaten. Beat him for the first time and choose one of three cards no pack has: Graceful Charity, Sinister Serpent or Scapegoat."
       }
     },
     {
