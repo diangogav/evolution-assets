@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T19:00:01.868Z",
+  "generatedAt": "2026-12-29T04:04:28.746Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
-      "sha256": "c6737b3085040571608dc1604b8e44ea299cfe17f659826e4a55bc3255048888",
-      "bytes": 8249344,
+      "sha256": "bf2d21296725c4982d4925445562c55f03934904a1776f637ce950b119069df8",
+      "bytes": 8323072,
       "upstreamUrl": "https://cdntx.moecube.com/ygopro-database/en-US/cards.cdb",
-      "upstreamLastModified": "Sat, 26 Dec 2026 11:59:07 GMT",
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "upstreamLastModified": "Mon, 28 Dec 2026 14:56:52 GMT",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": null,
       "commitDate": null
     },
@@ -18,7 +18,7 @@
       "bytes": 8691712,
       "upstreamUrl": "https://cdntx.moecube.com/ygopro-database/es-ES/cards.cdb",
       "upstreamLastModified": "Sat, 26 Dec 2026 11:59:07 GMT",
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": null,
       "commitDate": null
     },
@@ -28,7 +28,7 @@
       "bytes": 6896640,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": "51636b3f87e8280dbe4f4968d013b307d7d76264",
       "commitDate": "2026-08-05T17:04:17-04:00"
     },
@@ -38,7 +38,7 @@
       "bytes": 204800,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": "79f00b4c37d1c525a598fe44ae732fe2190238e8",
       "commitDate": "2026-12-21T17:10:33-04:00"
     },
@@ -48,7 +48,7 @@
       "bytes": 233472,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": "79f00b4c37d1c525a598fe44ae732fe2190238e8",
       "commitDate": "2026-12-21T17:10:33-04:00"
     },
@@ -207,7 +207,7 @@
       "bytes": 685331,
       "upstreamUrl": "https://cdntx.moecube.com/ygopro-database/zh-CN/lflist.conf",
       "upstreamLastModified": "Sat, 26 Dec 2026 11:59:09 GMT",
-      "mirroredAt": "2026-12-27T15:08:01.674Z",
+      "mirroredAt": "2026-12-29T04:04:28.746Z",
       "commitSha": null,
       "commitDate": null
     },
