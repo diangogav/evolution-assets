@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "pipeline": "rush",
-  "generatedAt": "2026-12-22T13:39:13.416Z",
-  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/51071674623",
+  "generatedAt": "2026-12-29T14:41:55.337Z",
+  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/52543761967",
   "steps": [
     {
       "step": "check-mdpro4",
       "status": "unchanged",
-      "upstreamCommit": "4da40c89c492204b80e61aabe70f1ee23680cb28",
-      "previousCommit": "4da40c89c492204b80e61aabe70f1ee23680cb28",
+      "upstreamCommit": "695b15b04b7002198ec20b1a986c87bad223de4b",
+      "previousCommit": "88042166e28572c02882e0e714921389e4b05a70",
       "counts": {
         "en": {
           "datas": 4264,
@@ -36,28 +36,15 @@
         "forbidden": 3,
         "limited": 15,
         "semiLimited": 18,
-        "legend": 126
+        "legend": 125
       }
     },
     {
       "step": "resolve-pages",
-      "status": "changed",
-      "mapped": [
-        {
-          "id": "120313044",
-          "title": "Mokey Mokey King (Rush Duel)"
-        },
-        {
-          "id": "120313047",
-          "title": "Familiar-Possessed - Hiita (Rush Duel)"
-        },
-        {
-          "id": "120313061",
-          "title": "Ever Partner"
-        }
-      ],
+      "status": "unchanged",
+      "mapped": [],
       "unresolved": {
-        "count": 135,
+        "count": 141,
         "sample": [
           "120181011",
           "120195004",
@@ -110,12 +97,8 @@
     },
     {
       "step": "fetch-translations",
-      "status": "changed",
-      "gained": [
-        "120313044",
-        "120313047",
-        "120313061"
-      ],
+      "status": "unchanged",
+      "gained": [],
       "missing": [
         "Dynamight Dino Dynamix",
         "Dynamail Dino Dynamix"
@@ -141,7 +124,7 @@
           },
           {
             "name": "RD Patch.cdb",
-            "rows": 77
+            "rows": 83
           },
           {
             "name": "RD Alternate.cdb",
@@ -149,7 +132,7 @@
           }
         ],
         "aliasRows": 747,
-        "total": 4415
+        "total": 4421
       },
       "variants": {
         "en": {
@@ -157,13 +140,13 @@
             "translations": 4210,
             "mdpro4": 93,
             "alias.mdpro4": 112,
-            "zh": 0
+            "zh": 6
           },
           "desc": {
             "translations": 4201,
             "mdpro4": 91,
             "alias.mdpro4": 112,
-            "zh": 11
+            "zh": 17
           }
         },
         "es": {
@@ -175,7 +158,7 @@
             "en.translations": 1052,
             "en.mdpro4": 29,
             "en.alias.mdpro4": 37,
-            "zh": 0
+            "zh": 6
           },
           "desc": {
             "translations": 483,
@@ -185,7 +168,7 @@
             "en.translations": 20,
             "en.mdpro4": 0,
             "en.alias.mdpro4": 0,
-            "zh": 11
+            "zh": 17
           },
           "telltales": {
             "count": 761,
@@ -213,27 +196,27 @@
         ]
       },
       "effectStrings": {
-        "total": 6060,
+        "total": 6067,
         "en": {
-          "replaced": 4860,
-          "nonChinese": 6025,
+          "replaced": 4864,
+          "nonChinese": 6029,
           "sources": {
-            "dictionary": 3818,
+            "dictionary": 3822,
             "mdpro4": 1042,
             "mdpro4.en": 0,
             "original": 1165,
-            "zh": 35
+            "zh": 38
           }
         },
         "es": {
-          "replaced": 4859,
-          "nonChinese": 6024,
+          "replaced": 4863,
+          "nonChinese": 6028,
           "sources": {
-            "dictionary": 3804,
+            "dictionary": 3808,
             "mdpro4": 1050,
             "mdpro4.en": 5,
             "original": 1165,
-            "zh": 36
+            "zh": 39
           }
         }
       },
@@ -274,30 +257,48 @@
     }
   ],
   "events": {
-    "cardsAdded": [],
-    "cardsRemoved": [],
-    "translationsAdded": [
+    "cardsAdded": [
       {
-        "id": "120313044",
-        "zh": "悠悠王",
-        "en": "Mokey Mokey King",
+        "id": "120313017",
+        "zh": "红月之吸血鬼婴儿",
+        "en": null,
         "es": null
       },
       {
-        "id": "120313047",
-        "zh": "凭依装着-希塔",
-        "en": "Familiar-Possessed - Hiita",
+        "id": "120313018",
+        "zh": "吸血鬼幼龙",
+        "en": null,
         "es": null
       },
       {
-        "id": "120313061",
-        "zh": "心之灯",
-        "en": "Ever Partner",
+        "id": "120313020",
+        "zh": "吸血鬼原型",
+        "en": null,
+        "es": null
+      },
+      {
+        "id": "120313056",
+        "zh": "吸血鬼生成",
+        "en": null,
+        "es": null
+      },
+      {
+        "id": "120313057",
+        "zh": "吸血鬼的魔眼",
+        "en": null,
+        "es": null
+      },
+      {
+        "id": "120313064",
+        "zh": "吸血鬼的门徒",
+        "en": null,
         "es": null
       }
     ],
+    "cardsRemoved": [],
+    "translationsAdded": [],
     "unresolved": {
-      "count": 135,
+      "count": 141,
       "sample": [
         "120181011",
         "120195004",
