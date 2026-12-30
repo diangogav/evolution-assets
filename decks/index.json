@@ -18,5 +18,42 @@
 		"[JTP] Hand Toss.ydk",
 		"[JTP] Mill.ydk",
 		"[JTP] Uber Beatdown.ydk"
+	],
+	"starters": [
+		{
+			"file": "[2010.3 Edison] Black Wings.ydk",
+			"blurb": {
+				"en": "Fast and aggressive, easy to learn",
+				"es": "Rápido y agresivo, fácil de aprender"
+			}
+		},
+		{
+			"file": "[2010.3 Edison] Lightsworn.ydk",
+			"blurb": {
+				"en": "Fill your Graveyard, then swarm the field",
+				"es": "Llena tu Cementerio y arrasa el campo"
+			}
+		},
+		{
+			"file": "[JTP] Beatdown.ydk",
+			"blurb": {
+				"en": "Aggressive and easy to play",
+				"es": "Agresivo y fácil de jugar"
+			}
+		},
+		{
+			"file": "[JTP] Uber Beatdown.ydk",
+			"blurb": {
+				"en": "Big monsters and every power card",
+				"es": "Monstruos grandes y todas las cartas de poder"
+			}
+		},
+		{
+			"file": "[JTP] Cipher Soldier.ydk",
+			"blurb": {
+				"en": "Lock the field with Gravity Bind, then hit",
+				"es": "Bloquea el campo con Gravity Bind y golpea"
+			}
+		}
 	]
 }
