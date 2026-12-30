@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:32:24.261Z",
+  "generatedAt": "2026-12-30T13:49:02.576Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -144,41 +144,41 @@
     },
     "cdb:rush": {
       "path": "cdb/rush.cdb.gz",
-      "sha256": "931413e50dee076d7df62d7d754b181aa062d336a5c469217b5bdedeb78388d1",
+      "sha256": "58285f2b2cf1265c7f2787dbf48f8d2389404edafbba8fddfa9efc53366ce75c",
       "bytes": 1904640,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-29T14:41:55.220Z",
-      "commitSha": "3d18dfbb1d266f253695171f190198a249269f6a",
-      "commitDate": "2026-12-21T14:30:56Z",
+      "mirroredAt": "2026-12-30T13:49:02.576Z",
+      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
+      "commitDate": "2026-12-29T14:41:55Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "695b15b04b7002198ec20b1a986c87bad223de4b"
+        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
       }
     },
     "cdb:rush:en": {
       "path": "cdb/rush.en.cdb.gz",
-      "sha256": "815aae8b1de80575b7cfcd3dbe0ff7abed6b2a6cf4f97a703cfcc9c11ee8b510",
+      "sha256": "4e091259b0a5ae441d2fa849e90e087084a9d0dd13052eb5bc19d916233b3dd6",
       "bytes": 1916928,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-29T14:41:55.220Z",
-      "commitSha": "dcd3806d0000c8b9b3915a1258b05e8695afd223",
-      "commitDate": "2026-12-22T13:39:13Z",
+      "mirroredAt": "2026-12-30T13:49:02.576Z",
+      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
+      "commitDate": "2026-12-29T14:41:55Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "695b15b04b7002198ec20b1a986c87bad223de4b"
+        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
       }
     },
     "cdb:rush:es": {
       "path": "cdb/rush.es.cdb.gz",
-      "sha256": "b08fafecacd265bf99285aee17dcb180dbcfb68e8c6b1c4b15e949267a45663c",
-      "bytes": 2256896,
+      "sha256": "1697e3a83dce96d403741c5260ee0f057fe59040d45efa88c9a23787e63a3acb",
+      "bytes": 2252800,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-29T14:41:55.220Z",
-      "commitSha": "dcd3806d0000c8b9b3915a1258b05e8695afd223",
-      "commitDate": "2026-12-22T13:39:13Z",
+      "mirroredAt": "2026-12-30T13:49:02.576Z",
+      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
+      "commitDate": "2026-12-29T14:41:55Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "695b15b04b7002198ec20b1a986c87bad223de4b"
+        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
       }
     },
     "lflist:evolution:rush": {

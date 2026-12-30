@@ -27719,10 +27719,34 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313017": {
+    "en": "Vampire Baby of the Red Moon",
+    "en_lore": "Take control of 1 face-up Level 8 or lower monster on your opponent's field, except a Maximum Monster. This turn, you cannot activate the effect of \"Vampire Baby of the Red Moon\".",
+    "en_req": "Send 1 face-up \"Vampire Lord\" or \"Vampire Lady\" and this card from your field to the Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313018": {
+    "en": "Vampire Drake",
+    "en_lore": "Set 1 \"Vampire's Mystical Eyes\" or \"Disciple of Vampire\" from your Graveyard to your Spell & Trap Zone.",
+    "en_req": "During your Main Phase that you Normal or Special Summoned this card.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313019": {
     "en": "Vampire Lord",
     "en_lore": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of the Draw Phase of your next turn, you can Special Summon 1 \"Vampire Lord\" from your Graveyard face-up to your field.",
     "en_req": "None",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313020": {
+    "en": "Vampire Origin",
+    "en_lore": "Special Summon 1 Level 8 or lower monster with 800 or more DEF from either Graveyard face-up to your field.",
+    "en_req": "You have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard during a turn you have not activated the effect of \"Vampire Origin\".",
     "es": "",
     "es_lore": "",
     "es_req": ""
@@ -27783,10 +27807,34 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313056": {
+    "en": "Vampire Generate",
+    "en_lore": "Special Summon 1 DARK Attribute Zombie Type monster with 2000 or more ATK from your Graveyard face-up to your field. Then, you can destroy 1 face-up monster on your opponent's field.",
+    "en_req": "You have 4 or more DARK Attribute monsters in your Graveyard during a turn you have not activated \"Vampire Generate\".",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313057": {
+    "en": "Vampire's Mystical Eyes",
+    "en_lore": "Destroy 1 Spell/Trap Card on your opponent's field. Then, you can Special Summon 1 \"Vampire Lord\" or \"Vampire Lady\" from your Graveyard face-up to your field.",
+    "en_req": "Shuffle 2 DARK Attribute monsters from your Graveyard into the Deck.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313061": {
     "en": "Ever Partner",
     "en_lore": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your opponent's Graveyard into the Deck as material (cannot use additional monsters as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
     "en_req": "You have a card in your Field Zone or a Field Spell Card in your Graveyard.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
+  "120313064": {
+    "en": "Disciple of Vampire",
+    "en_lore": "Change 1 monster on your opponent's field to face-down Defense Position.",
+    "en_req": "When your opponent Normal Summons a monster while you have 3 or more DARK Attribute Zombie Type monsters in your Graveyard or you have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard.",
     "es": "",
     "es_lore": "",
     "es_req": ""
