@@ -13,6 +13,8 @@ const LFLIST_DIR = join(ROOT, "lflist");
 
 export const MAX_STARTERS_PER_FORMAT = 3;
 export const MAX_BLURB_LENGTH = 60;
+/** The points a deck may add up to under a list that gives its cards points. */
+export const POINT_CAP = 100;
 
 const FILENAME_RE = /^\[([^\]]+)\] (.+)\.ydk$/;
 
@@ -43,8 +45,9 @@ export function parseYdk(text) {
 }
 
 /**
- * Every section of a ban list text: its name, whether it is a whitelist, and the copies it
- * allows per card. A card a whitelist does not name is not allowed; elsewhere it is allowed at 3.
+ * Every section of a ban list text: its name, whether it is a whitelist, the copies it allows
+ * per card and, in a points list, the points of each card. A card a whitelist does not name is
+ * not allowed; elsewhere it is allowed at 3.
  */
 export function parseSections(text) {
 	const sections = [];
@@ -52,13 +55,15 @@ export function parseSections(text) {
 	for (const raw of text.split("\n")) {
 		const line = raw.trim();
 		if (line.startsWith("!")) {
-			current = { name: line.slice(1).trim(), whitelist: false, limits: new Map() };
+			current = { name: line.slice(1).trim(), whitelist: false, limits: new Map(), points: new Map() };
 			sections.push(current);
 		} else if (current !== null && line === "$whitelist") {
 			current.whitelist = true;
 		} else if (current !== null) {
-			const entry = /^(\d+)\s+(-?\d+)/.exec(line);
-			if (entry) current.limits.set(Number(entry[1]), Number(entry[2]));
+			const entry = /^(\d+)\s+(-?\d+)(?:\s+(\d+))?/.exec(line);
+			if (!entry) continue;
+			current.limits.set(Number(entry[1]), Number(entry[2]));
+			if (entry[3] !== undefined) current.points.set(Number(entry[1]), Number(entry[3]));
 		}
 	}
 	return sections;
@@ -85,5 +90,8 @@ export function deckProblems(deck, section) {
 		const limit = Math.min(3, section.limits.get(code) ?? (section.whitelist ? 0 : 3));
 		if (count > limit) problems.push(`card ${code}: ${count} copies, ${limit} allowed`);
 	}
+	let points = 0;
+	for (const [code, count] of copies) points += (section.points.get(code) ?? 0) * count;
+	if (points > POINT_CAP) problems.push(`deck adds up to ${points} points, ${POINT_CAP} allowed`);
 	return problems;
 }

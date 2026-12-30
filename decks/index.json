@@ -1,7 +1,14 @@
 {
 	"version": 1,
 	"decks": [
+		"[2005.4 GOAT] Beast Aggro.ydk",
+		"[2005.4 GOAT] Chaos Control.ydk",
+		"[2005.4 GOAT] Chaos Turbo.ydk",
 		"[2005.4 GOAT] Goat Control.ydk",
+		"[2005.4 GOAT] Panda Burn.ydk",
+		"[2005.4 GOAT] Soul Control.ydk",
+		"[2005.4 GOAT] Warrior.ydk",
+		"[2005.4 GOAT] Zombie.ydk",
 		"[2010.3 Edison] Black Wings.ydk",
 		"[2010.3 Edison] Gladiator Beasts.ydk",
 		"[2010.3 Edison] Halloween - Cursed Garden.ydk",
@@ -9,8 +16,23 @@
 		"[2010.3 Edison] Halloween - Necromancer.ydk",
 		"[2010.3 Edison] Lightsworn.ydk",
 		"[2010.3 Edison] Quickdraw Dandywarrior.ydk",
+		"[2026.10 TCG] Ars Magna Elfnote.ydk",
+		"[2026.10 TCG] Exosister.ydk",
+		"[2026.10 TCG] Primite Blue-Eyes.ydk",
+		"[2026.10 TCG] Radiant Typhoon.ydk",
+		"[2026.10 TCG] Rokket.ydk",
+		"[2026.10 TCG] Sky Striker.ydk",
+		"[2026.10 TCG] Toon.ydk",
+		"[2026.10 TCG] Unchained.ydk",
 		"[2026.5 TCG] Mitsurugi.ydk",
-		"[2026.5 TCG] Toon.ydk",
+		"[Genesys] Blitzclique.ydk",
+		"[Genesys] Endymion Witchcrafter.ydk",
+		"[Genesys] Exosister.ydk",
+		"[Genesys] Fire King.ydk",
+		"[Genesys] HERO.ydk",
+		"[Genesys] Junk Synchron.ydk",
+		"[Genesys] Labrynth.ydk",
+		"[Genesys] Monarch.ydk",
 		"[JTP] Beatdown.ydk",
 		"[JTP] Cipher Soldier.ydk",
 		"[JTP] Exodia.ydk",
@@ -53,6 +75,69 @@
 			"blurb": {
 				"en": "Lock the field with Gravity Bind, then hit",
 				"es": "Bloquea el campo con Gravity Bind y golpea"
+			}
+		},
+		{
+			"file": "[2026.10 TCG] Primite Blue-Eyes.ydk",
+			"blurb": {
+				"en": "The classic dragon, 3000 ATK hits",
+				"es": "El dragón clásico, golpes de 3000 de ATK"
+			}
+		},
+		{
+			"file": "[2026.10 TCG] Radiant Typhoon.ydk",
+			"blurb": {
+				"en": "Destroy Spells and Traps, then attack",
+				"es": "Destruye Mágicas y Trampas, luego ataca"
+			}
+		},
+		{
+			"file": "[2026.10 TCG] Exosister.ydk",
+			"blurb": {
+				"en": "Xyz Summons that punish your opponent",
+				"es": "Invocaciones Xyz que castigan al rival"
+			}
+		},
+		{
+			"file": "[Genesys] Monarch.ydk",
+			"blurb": {
+				"en": "Tribute for big bosses, no Extra Deck",
+				"es": "Sacrifica e invoca jefes, sin Deck Extra"
+			}
+		},
+		{
+			"file": "[Genesys] Exosister.ydk",
+			"blurb": {
+				"en": "Xyz Summons that punish your opponent",
+				"es": "Invocaciones Xyz que castigan al rival"
+			}
+		},
+		{
+			"file": "[Genesys] HERO.ydk",
+			"blurb": {
+				"en": "Heroes and Fusion finishers",
+				"es": "Héroes y Fusiones para rematar"
+			}
+		},
+		{
+			"file": "[2005.4 GOAT] Warrior.ydk",
+			"blurb": {
+				"en": "Aggressive, direct Warriors",
+				"es": "Guerreros agresivos y directos"
+			}
+		},
+		{
+			"file": "[2005.4 GOAT] Beast Aggro.ydk",
+			"blurb": {
+				"en": "2000 ATK monsters, pure attack",
+				"es": "Monstruos de 2000 de ATK, puro ataque"
+			}
+		},
+		{
+			"file": "[2005.4 GOAT] Chaos Turbo.ydk",
+			"blurb": {
+				"en": "The most played deck of the format",
+				"es": "El mazo más jugado del formato"
 			}
 		}
 	]

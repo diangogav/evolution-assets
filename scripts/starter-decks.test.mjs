@@ -80,3 +80,10 @@ test("a deck outside the size limits is reported", () => {
 	const deck = { main: [1, 2, 3], extra: Array.from({ length: 16 }, (_, i) => 100 + i), side: [] };
 	assert.deepEqual(deckProblems(deck, section), ["main deck has 3 cards", "extra deck has 16 cards"]);
 });
+
+test("a deck over the point cap of a points list is reported", () => {
+	const section = parseSections("!Points\n1 3 60 --costly\n2 3 20\n3 3 0\n")[0];
+	const filler = Array.from({ length: 37 }, (_, i) => 100 + i);
+	assert.deepEqual(deckProblems({ main: [1, 2, 2, ...filler], extra: [], side: [] }, section), []);
+	assert.deepEqual(deckProblems({ main: [1, 2, 2, ...filler], extra: [], side: [2] }, section), ["deck adds up to 120 points, 100 allowed"]);
+});
