@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Writes decks/index.json, the list of deck templates the web client offers.
+ * Writes decks/index.json: the deck templates the web client offers and, copied from
+ * decks/starters.json, the ones it offers as starter decks.
  *
  * The client reads this file from raw.githubusercontent.com, which follows `main` within
  * minutes; jsDelivr's directory listing for `@main` can stay stale for a long time.
@@ -13,6 +14,8 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { readStarters } from "./starter-decks.mjs";
+
 const DECKS_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "decks");
 const INDEX_FILE = "index.json";
 
@@ -23,9 +26,9 @@ export function listTemplates(dir = DECKS_DIR) {
 		.sort((a, b) => a.localeCompare(b, "en"));
 }
 
-/** The index document for these file names. */
-export function renderIndex(files) {
-	return `${JSON.stringify({ version: 1, decks: files }, null, "\t")}\n`;
+/** The index document for these file names and the starter decks of decks/starters.json. */
+export function renderIndex(files, starters = readStarters()) {
+	return `${JSON.stringify({ version: 1, decks: files, starters }, null, "\t")}\n`;
 }
 
 function main() {
