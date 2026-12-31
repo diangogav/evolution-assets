@@ -1,0 +1,1373 @@
+{
+	"version": 1,
+	"bots": [
+		{
+			"id": "Joey",
+			"name": {
+				"en": "Red-Eyes Warriors",
+				"es": "Guerreros Ojos Rojos"
+			},
+			"archetype": "red-eyes-warrior",
+			"deck": "JTP",
+			"format": "jtp",
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Yugi",
+			"name": {
+				"en": "Dark Magician",
+				"es": "Mago Oscuro"
+			},
+			"archetype": "dark-magician",
+			"deck": "Yugi",
+			"format": "jtp",
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Salamangreat",
+			"name": {
+				"en": "Salamangreat",
+				"es": "Salamangreat"
+			},
+			"archetype": "salamangreat",
+			"deck": "Salamangreat",
+			"format": "tcg",
+			"difficulty": 2,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Sky Striker",
+			"name": {
+				"en": "Sky Striker",
+				"es": "Sky Striker"
+			},
+			"archetype": "sky-striker",
+			"deck": "SkyStriker",
+			"format": "tcg",
+			"difficulty": 2,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Labrynth",
+			"name": {
+				"en": "Labrynth",
+				"es": "Labrynth"
+			},
+			"archetype": "labrynth",
+			"deck": "Labrynth",
+			"format": "tcg",
+			"difficulty": 3,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Yubel",
+			"name": {
+				"en": "Yubel",
+				"es": "Yubel"
+			},
+			"archetype": "yubel",
+			"deck": "Yubel",
+			"format": "tcg",
+			"difficulty": 3,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Swordsoul",
+			"name": {
+				"en": "Swordsoul",
+				"es": "Swordsoul"
+			},
+			"archetype": "swordsoul",
+			"deck": "Swordsoul",
+			"format": "tcg",
+			"difficulty": 2,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Ryzeal",
+			"name": {
+				"en": "Ryzeal",
+				"es": "Ryzeal"
+			},
+			"archetype": "ryzeal",
+			"deck": "Ryzeal",
+			"format": "tcg",
+			"difficulty": 3,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Maliss",
+			"name": {
+				"en": "Maliss",
+				"es": "Maliss"
+			},
+			"archetype": "maliss",
+			"deck": "Maliss",
+			"format": "tcg",
+			"difficulty": 3,
+			"queue": true,
+			"listed": true,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Blackwing",
+			"name": {
+				"en": "Blackwing",
+				"es": "Blackwing"
+			},
+			"archetype": "blackwing",
+			"deck": "EdisonBlackwing",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Lightsworn",
+			"name": {
+				"en": "Lightsworn",
+				"es": "Lightsworn"
+			},
+			"archetype": "lightsworn",
+			"deck": "EdisonLightsworn",
+			"format": "edison",
+			"difficulty": 2,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Machina",
+			"name": {
+				"en": "Machina",
+				"es": "Machina"
+			},
+			"archetype": "machina",
+			"deck": "EdisonMachina",
+			"format": "edison",
+			"difficulty": 2,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Blitzclique",
+			"name": {
+				"en": "Blitzclique",
+				"es": "Blitzclique"
+			},
+			"archetype": "blitzclique",
+			"deck": "Blitzclique",
+			"format": "genesys",
+			"difficulty": 3,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Time Wizard",
+			"name": {
+				"en": "Chimera",
+				"es": "Quimera"
+			},
+			"archetype": "chimera",
+			"deck": "DarkTimeWizard",
+			"format": "genesys",
+			"difficulty": 2,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Labrynth Gen",
+			"name": {
+				"en": "Labrynth",
+				"es": "Labrynth"
+			},
+			"archetype": "labrynth",
+			"deck": "LabrynthGenesys",
+			"format": "genesys",
+			"difficulty": 3,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "Horde",
+			"name": {
+				"en": "Zombie Horde",
+				"es": "Horda Zombi"
+			},
+			"archetype": "zombie",
+			"deck": "HalloweenHorde",
+			"format": "edison",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Zombie Horde",
+						"es": "Horda Zombi"
+					},
+					"avatar": "avatars/bot-horde/",
+					"playmat": "playmats/halloween-wave-easy/",
+					"sleeve": "sleeves/halloween-wave-easy/",
+					"lane": "lanes/halloween-wave-easy/"
+				}
+			}
+		},
+		{
+			"id": "Vampires",
+			"name": {
+				"en": "Vampires",
+				"es": "Vampiros"
+			},
+			"archetype": "vampire",
+			"deck": "HalloweenVampires",
+			"format": "edison",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Vampires",
+						"es": "Vampiros"
+					},
+					"avatar": "avatars/bot-vampires/",
+					"playmat": "playmats/halloween-wave-medium/",
+					"sleeve": "sleeves/halloween-wave-medium/",
+					"lane": "lanes/halloween-wave-medium/"
+				}
+			}
+		},
+		{
+			"id": "Haunted",
+			"name": {
+				"en": "Ghosts",
+				"es": "Fantasmas"
+			},
+			"archetype": "ghost",
+			"deck": "HalloweenHaunted",
+			"format": "edison",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Haunted House",
+						"es": "Casa Embrujada"
+					},
+					"avatar": "avatars/bot-haunted/",
+					"playmat": "playmats/halloween-wave-easy/",
+					"sleeve": "sleeves/halloween-wave-easy/",
+					"lane": "lanes/halloween-wave-easy/"
+				}
+			}
+		},
+		{
+			"id": "Skeletons",
+			"name": {
+				"en": "Skull Servant",
+				"es": "Sirviente Calavera"
+			},
+			"archetype": "skull-servant",
+			"deck": "HalloweenSkeletons",
+			"format": "edison",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Skeletons",
+						"es": "Esqueletos"
+					},
+					"avatar": "avatars/bot-skeletons/",
+					"playmat": "playmats/halloween-wave-easy/",
+					"sleeve": "sleeves/halloween-wave-easy/",
+					"lane": "lanes/halloween-wave-easy/"
+				}
+			}
+		},
+		{
+			"id": "Gravekeepers",
+			"name": {
+				"en": "Gravekeepers",
+				"es": "Cuidatumbas"
+			},
+			"archetype": "gravekeeper",
+			"deck": "HalloweenGravekeepers",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Gravekeepers",
+						"es": "Guardianes de Tumbas"
+					},
+					"avatar": "avatars/bot-gravekeepers/",
+					"playmat": "playmats/halloween-gravekeepers/",
+					"sleeve": "sleeves/halloween-gravekeepers/",
+					"lane": "lanes/halloween-gravekeepers/",
+					"ambience": "ambience/graveyard-bats/"
+				}
+			}
+		},
+		{
+			"id": "Witches",
+			"name": {
+				"en": "Dark Magicians",
+				"es": "Magos Oscuros"
+			},
+			"archetype": "dark-magician",
+			"deck": "HalloweenWitches",
+			"format": "edison",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Witches",
+						"es": "Brujas"
+					},
+					"avatar": "avatars/bot-witches/",
+					"playmat": "playmats/halloween-wave-medium/",
+					"sleeve": "sleeves/halloween-wave-medium/",
+					"lane": "lanes/halloween-wave-medium/"
+				}
+			}
+		},
+		{
+			"id": "Archfiends",
+			"name": {
+				"en": "Archfiends",
+				"es": "Archidemonios"
+			},
+			"archetype": "archfiend",
+			"deck": "HalloweenArchfiends",
+			"format": "edison",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Archfiends",
+						"es": "Archidemonios"
+					},
+					"avatar": "avatars/bot-archfiends/",
+					"playmat": "playmats/halloween-wave-medium/",
+					"sleeve": "sleeves/halloween-wave-medium/",
+					"lane": "lanes/halloween-wave-medium/"
+				}
+			}
+		},
+		{
+			"id": "Lich",
+			"name": {
+				"en": "Zombie Synchro",
+				"es": "Zombis Sincro"
+			},
+			"archetype": "zombie-synchro",
+			"deck": "HalloweenLich",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Lich King",
+						"es": "Rey Liche"
+					},
+					"avatar": "avatars/bot-lich/",
+					"playmat": "playmats/halloween-lich/",
+					"sleeve": "sleeves/halloween-lich/",
+					"lane": "lanes/halloween-lich/"
+				}
+			}
+		},
+		{
+			"id": "DarkWorld",
+			"name": {
+				"en": "Dark World",
+				"es": "Mundo Oscuro"
+			},
+			"archetype": "dark-world",
+			"deck": "PilotDarkWorld",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Dark World",
+						"es": "Mundo Oscuro"
+					},
+					"avatar": "avatars/bot-dark-world/",
+					"playmat": "playmats/halloween-wave-hard/",
+					"sleeve": "sleeves/halloween-wave-hard/",
+					"lane": "lanes/halloween-wave-hard/"
+				}
+			}
+		},
+		{
+			"id": "CursedGarden",
+			"name": {
+				"en": "Plant Synchro",
+				"es": "Plantas Sincro"
+			},
+			"archetype": "plant-synchro",
+			"deck": "PilotCursedGarden",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Cursed Garden",
+						"es": "Jardín Maldito"
+					},
+					"avatar": "avatars/bot-cursed-garden/",
+					"playmat": "playmats/halloween-wave-hard/",
+					"sleeve": "sleeves/halloween-wave-hard/",
+					"lane": "lanes/halloween-wave-hard/"
+				}
+			}
+		},
+		{
+			"id": "Necromancer",
+			"name": {
+				"en": "Necromancer",
+				"es": "Nigromante"
+			},
+			"archetype": "zombie-synchro",
+			"deck": "PilotNecromancer",
+			"format": "edison",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"halloween-2026": {
+					"name": {
+						"en": "Necromancer",
+						"es": "Nigromante"
+					},
+					"avatar": "avatars/bot-necromancer/",
+					"playmat": "playmats/halloween-wave-hard/",
+					"sleeve": "sleeves/halloween-wave-hard/",
+					"lane": "lanes/halloween-wave-hard/"
+				}
+			}
+		},
+		{
+			"id": "AdvFenn",
+			"name": {
+				"en": "Water Beatdown",
+				"es": "Agua de golpeo"
+			},
+			"archetype": "water-beatdown",
+			"deck": "AdvFenn",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Frostbite Fenn",
+						"es": "Fenn Escarcha"
+					},
+					"avatar": "avatars/advent-fenn/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvCeniza",
+			"name": {
+				"en": "Fire Burn",
+				"es": "Quemadura de Fuego"
+			},
+			"archetype": "fire-burn",
+			"deck": "AdvCeniza",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Cinder Nan",
+						"es": "Abuela Ceniza"
+					},
+					"avatar": "avatars/advent-sentinel-ember/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvFarolero",
+			"name": {
+				"en": "Fairy Beatdown",
+				"es": "Hadas de golpeo"
+			},
+			"archetype": "fairy",
+			"deck": "AdvFarolero",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "The Lamplighter",
+						"es": "El Farolero"
+					},
+					"avatar": "avatars/advent-sentinel-sakura/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvPina",
+			"name": {
+				"en": "Plants & Beasts",
+				"es": "Plantas y Bestias"
+			},
+			"archetype": "plant-beast",
+			"deck": "AdvPina",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Pinecone Brute",
+						"es": "Bruto Piña"
+					},
+					"avatar": "avatars/advent-sentinel-wood/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvCascabel",
+			"name": {
+				"en": "Light Spellcasters",
+				"es": "Lanzadores de Conjuros de Luz"
+			},
+			"archetype": "spellcaster",
+			"deck": "AdvCascabel",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Sleighbell Sy",
+						"es": "Sy Cascabel"
+					},
+					"avatar": "avatars/advent-sentinel-arcane/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvCarambano",
+			"name": {
+				"en": "Gagagigo",
+				"es": "Gagagigo"
+			},
+			"archetype": "gagagigo",
+			"deck": "AdvCarambano",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Baron Icicle",
+						"es": "Barón Carámbano"
+					},
+					"avatar": "avatars/advent-sentinel-frost/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvJengibre",
+			"name": {
+				"en": "Machine Beatdown",
+				"es": "Máquinas de golpeo"
+			},
+			"archetype": "machine",
+			"deck": "AdvJengibre",
+			"format": "goat",
+			"difficulty": 1,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Gingerbread Golem",
+						"es": "Gólem de Jengibre"
+					},
+					"avatar": "avatars/advent-sentinel-ember/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvGemelas",
+			"name": {
+				"en": "Insects",
+				"es": "Insectos"
+			},
+			"archetype": "insect",
+			"deck": "AdvGemelas",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Mistletoe Twins",
+						"es": "Gemelas Muérdago"
+					},
+					"avatar": "avatars/advent-sentinel-wood/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvCarbon",
+			"name": {
+				"en": "Fire Beatdown",
+				"es": "Fuego de golpeo"
+			},
+			"archetype": "fire-beatdown",
+			"deck": "AdvCarbon",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Old Coalsack",
+						"es": "Viejo Carbón"
+					},
+					"avatar": "avatars/advent-sentinel-ember/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvVentisca",
+			"name": {
+				"en": "Water Control",
+				"es": "Control de Agua"
+			},
+			"archetype": "water-control",
+			"deck": "AdvVentisca",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Snowdrift Sage",
+						"es": "Sabia Ventisca"
+					},
+					"avatar": "avatars/advent-sentinel-frost/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvOropel",
+			"name": {
+				"en": "Harpies",
+				"es": "Arpías"
+			},
+			"archetype": "harpie",
+			"deck": "AdvOropel",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Tinsel Thief",
+						"es": "Ladrón Oropel"
+					},
+					"avatar": "avatars/advent-sentinel-sakura/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvVillancico",
+			"name": {
+				"en": "Light Warriors",
+				"es": "Guerreros de Luz"
+			},
+			"archetype": "warrior",
+			"deck": "AdvVillancico",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Carol Knight",
+						"es": "Caballero Villancico"
+					},
+					"avatar": "avatars/advent-sentinel-arcane/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvAurora",
+			"name": {
+				"en": "Chaos Spellcasters",
+				"es": "Lanzadores de Conjuros del Caos"
+			},
+			"archetype": "chaos-spellcaster",
+			"deck": "AdvAurora",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Queen Aurora",
+						"es": "Reina Aurora"
+					},
+					"avatar": "avatars/advent-sentinel-arcane/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvNox",
+			"name": {
+				"en": "Zombies",
+				"es": "Zombis"
+			},
+			"archetype": "zombie",
+			"deck": "AdvNox",
+			"format": "goat",
+			"difficulty": 2,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Nutcracker Nox",
+						"es": "Nox Cascanueces"
+					},
+					"avatar": "avatars/hollow-revenant/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvSabueso",
+			"name": {
+				"en": "Beast Control",
+				"es": "Control de Bestias"
+			},
+			"archetype": "beast-control",
+			"deck": "AdvSabueso",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Hearth Hound",
+						"es": "Sabueso del Hogar"
+					},
+					"avatar": "avatars/advent-sentinel-wood/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvBardo",
+			"name": {
+				"en": "Spellcaster Beatdown",
+				"es": "Lanzadores de Conjuros de golpeo"
+			},
+			"archetype": "spellcaster",
+			"deck": "AdvBardo",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Blizzard Bard",
+						"es": "Bardo Tormenta"
+					},
+					"avatar": "avatars/advent-sentinel-arcane/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvVelera",
+			"name": {
+				"en": "Light Control",
+				"es": "Control de Luz"
+			},
+			"archetype": "light-control",
+			"deck": "AdvVelera",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "The Candlemaker",
+						"es": "La Velera"
+					},
+					"avatar": "avatars/advent-sentinel-sakura/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvReno",
+			"name": {
+				"en": "Beastdown",
+				"es": "Bestias de golpeo"
+			},
+			"archetype": "beastdown",
+			"deck": "AdvReno",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Reindeer Rex",
+						"es": "Rex Reno"
+					},
+					"avatar": "avatars/advent-sentinel-wood/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvRelojeria",
+			"name": {
+				"en": "Dark Machines",
+				"es": "Máquinas Oscuras"
+			},
+			"archetype": "machine",
+			"deck": "AdvRelojeria",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Frozen Clockwork",
+						"es": "Relojería Helada"
+					},
+					"avatar": "avatars/advent-sentinel-ember/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvSierpe",
+			"name": {
+				"en": "Sea Serpent Chaos",
+				"es": "Serpientes marinas y Caos"
+			},
+			"archetype": "sea-serpent-chaos",
+			"deck": "AdvSierpe",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Yule Wyrm",
+						"es": "Sierpe de Yule"
+					},
+					"avatar": "avatars/advent-sentinel-sakura/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvSolsticio",
+			"name": {
+				"en": "Fiend Beatdown",
+				"es": "Demonios de golpeo"
+			},
+			"archetype": "fiend-beatdown",
+			"deck": "AdvSolsticio",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Solstice Shade",
+						"es": "Sombra del Solsticio"
+					},
+					"avatar": "avatars/hollow-revenant/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvEspectro",
+			"name": {
+				"en": "Fiend Chaos",
+				"es": "Demonios del Caos"
+			},
+			"archetype": "chaos-fiend",
+			"deck": "AdvEspectro",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "Wrapping Wraith",
+						"es": "Espectro Envoltorio"
+					},
+					"avatar": "avatars/advent-espectro/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvGuardia",
+			"name": {
+				"en": "Earth Warriors",
+				"es": "Guerreros de Tierra"
+			},
+			"archetype": "warrior",
+			"deck": "AdvGuardia",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "The Night Watch",
+						"es": "La Guardia Nocturna"
+					},
+					"avatar": "avatars/advent-guardia/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "AdvPrimero",
+			"name": {
+				"en": "Chaos Control",
+				"es": "Control del Caos"
+			},
+			"archetype": "chaos-control",
+			"deck": "AdvPrimero",
+			"format": "goat",
+			"difficulty": 3,
+			"queue": true,
+			"listed": false,
+			"looks": {
+				"default": {},
+				"advent-2026": {
+					"name": {
+						"en": "The First Sentinel",
+						"es": "El Primer Centinela"
+					},
+					"avatar": "avatars/advent-primero/",
+					"playmat": "playmats/frost-village-cenital/",
+					"sleeve": "sleeves/advent-frost-seal/",
+					"lane": "lanes/advent-pine/",
+					"ambience": "ambience/snowfall/"
+				}
+			}
+		},
+		{
+			"id": "CrWarrior",
+			"name": {
+				"en": "Montu",
+				"es": "Montu"
+			},
+			"archetype": "warrior",
+			"deck": "CrWarrior",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrInsect",
+			"name": {
+				"en": "Khepri",
+				"es": "Khepri"
+			},
+			"archetype": "insect",
+			"deck": "CrInsect",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrOcean",
+			"name": {
+				"en": "Anuket",
+				"es": "Anuket"
+			},
+			"archetype": "water",
+			"deck": "CrOcean",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrZombie",
+			"name": {
+				"en": "Anubis",
+				"es": "Anubis"
+			},
+			"archetype": "zombie",
+			"deck": "CrZombie",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrFlip",
+			"name": {
+				"en": "Nephthys",
+				"es": "Nephthys"
+			},
+			"archetype": "flip",
+			"deck": "CrFlip",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrDragon",
+			"name": {
+				"en": "Atum",
+				"es": "Atum"
+			},
+			"archetype": "dragon",
+			"deck": "CrDragon",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrReptile",
+			"name": {
+				"en": "Sobek",
+				"es": "Sobek"
+			},
+			"archetype": "reptile",
+			"deck": "CrReptile",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrSpell",
+			"name": {
+				"en": "Thoth",
+				"es": "Thoth"
+			},
+			"archetype": "spellcaster",
+			"deck": "CrSpell",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrBurn",
+			"name": {
+				"en": "Sekhmet",
+				"es": "Sekhmet"
+			},
+			"archetype": "pyro",
+			"deck": "CrBurn",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrGrave",
+			"name": {
+				"en": "Osiris",
+				"es": "Osiris"
+			},
+			"archetype": "zombie",
+			"deck": "CrGrave",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrFiend",
+			"name": {
+				"en": "Set",
+				"es": "Set"
+			},
+			"archetype": "fiend",
+			"deck": "CrFiend",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrSerpent",
+			"name": {
+				"en": "Apophis",
+				"es": "Apophis"
+			},
+			"archetype": "dragon",
+			"deck": "CrSerpent",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		},
+		{
+			"id": "CrFalcon",
+			"name": {
+				"en": "Horus",
+				"es": "Horus"
+			},
+			"archetype": "winged-beast",
+			"deck": "CrFalcon",
+			"format": "chronicles",
+			"queue": false,
+			"listed": false,
+			"looks": {
+				"default": {}
+			}
+		}
+	]
+}
