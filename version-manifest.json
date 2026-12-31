@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T08:48:59.740Z",
+  "generatedAt": "2026-12-31T14:00:57.390Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -148,11 +148,11 @@
       "bytes": 1904640,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-30T13:49:02.576Z",
-      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
-      "commitDate": "2026-12-29T14:41:55Z",
+      "mirroredAt": "2026-12-31T14:00:57.390Z",
+      "commitSha": "6e88c274bcbfdbb8ede1ec348e05b752cbafe1b9",
+      "commitDate": "2026-12-30T13:49:03Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
+        "ElderLich/MDPro4_Data": "d4aaede505f6ea00729f753f428eb604b0f557b8"
       }
     },
     "cdb:rush:en": {
@@ -161,11 +161,11 @@
       "bytes": 1916928,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-30T13:49:02.576Z",
-      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
-      "commitDate": "2026-12-29T14:41:55Z",
+      "mirroredAt": "2026-12-31T14:00:57.390Z",
+      "commitSha": "6e88c274bcbfdbb8ede1ec348e05b752cbafe1b9",
+      "commitDate": "2026-12-30T13:49:03Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
+        "ElderLich/MDPro4_Data": "d4aaede505f6ea00729f753f428eb604b0f557b8"
       }
     },
     "cdb:rush:es": {
@@ -174,11 +174,11 @@
       "bytes": 2252800,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-30T13:49:02.576Z",
-      "commitSha": "f3f739749dc9da4f59c6265005d586539f396b9b",
-      "commitDate": "2026-12-29T14:41:55Z",
+      "mirroredAt": "2026-12-31T14:00:57.390Z",
+      "commitSha": "6e88c274bcbfdbb8ede1ec348e05b752cbafe1b9",
+      "commitDate": "2026-12-30T13:49:03Z",
       "upstreamCommits": {
-        "ElderLich/MDPro4_Data": "c274260cce9b205e30cdff61c3172e0b2eb133f2"
+        "ElderLich/MDPro4_Data": "d4aaede505f6ea00729f753f428eb604b0f557b8"
       }
     },
     "lflist:evolution:rush": {
