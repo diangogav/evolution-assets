@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "pipeline": "rush",
-  "generatedAt": "2026-12-30T13:49:02.685Z",
-  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/52763214675",
+  "generatedAt": "2027-01-01T14:39:48.432Z",
+  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/53153121967",
   "steps": [
     {
       "step": "check-mdpro4",
-      "status": "changed",
-      "upstreamCommit": "c274260cce9b205e30cdff61c3172e0b2eb133f2",
-      "previousCommit": "695b15b04b7002198ec20b1a986c87bad223de4b",
+      "status": "unchanged",
+      "upstreamCommit": "d4aaede505f6ea00729f753f428eb604b0f557b8",
+      "previousCommit": "d4aaede505f6ea00729f753f428eb604b0f557b8",
       "counts": {
         "en": {
           "datas": 4278,
@@ -20,54 +20,12 @@
         }
       },
       "idsAdded": {
-        "count": 60,
-        "sample": [
-          120302501,
-          120302502,
-          120302503,
-          120302504,
-          120302505,
-          120307059,
-          120315001,
-          120315002,
-          120315003,
-          120315004,
-          120315005,
-          129021971,
-          129021972,
-          129022048,
-          129022684,
-          129022685,
-          129022686,
-          129023184,
-          129023279,
-          129023280
-        ]
+        "count": 0,
+        "sample": []
       },
       "idsRemoved": {
-        "count": 46,
-        "sample": [
-          129021969,
-          129021970,
-          129023129,
-          129023188,
-          129023189,
-          129023190,
-          129023191,
-          129023192,
-          129023193,
-          129023194,
-          129023195,
-          129023196,
-          129023197,
-          129023277,
-          129023278,
-          129023292,
-          129023293,
-          129023686,
-          129023687,
-          129023792
-        ]
+        "count": 0,
+        "sample": []
       }
     },
     {
@@ -83,35 +41,10 @@
     },
     {
       "step": "resolve-pages",
-      "status": "changed",
-      "mapped": [
-        {
-          "id": "120313017",
-          "title": "Vampire Baby of the Red Moon"
-        },
-        {
-          "id": "120313018",
-          "title": "Vampire Drake"
-        },
-        {
-          "id": "120313020",
-          "title": "Vampire Origin"
-        },
-        {
-          "id": "120313056",
-          "title": "Vampire Generate"
-        },
-        {
-          "id": "120313057",
-          "title": "Vampire's Mystical Eyes"
-        },
-        {
-          "id": "120313064",
-          "title": "Disciple of Vampire"
-        }
-      ],
+      "status": "unchanged",
+      "mapped": [],
       "unresolved": {
-        "count": 135,
+        "count": 136,
         "sample": [
           "120181011",
           "120195004",
@@ -164,15 +97,8 @@
     },
     {
       "step": "fetch-translations",
-      "status": "changed",
-      "gained": [
-        "120313017",
-        "120313018",
-        "120313020",
-        "120313056",
-        "120313057",
-        "120313064"
-      ],
+      "status": "unchanged",
+      "gained": [],
       "missing": [
         "Dynamight Dino Dynamix",
         "Dynamail Dino Dynamix"
@@ -198,7 +124,7 @@
           },
           {
             "name": "RD Patch.cdb",
-            "rows": 83
+            "rows": 84
           },
           {
             "name": "RD Alternate.cdb",
@@ -206,7 +132,7 @@
           }
         ],
         "aliasRows": 750,
-        "total": 4424
+        "total": 4425
       },
       "variants": {
         "en": {
@@ -214,13 +140,13 @@
             "translations": 4219,
             "mdpro4": 98,
             "alias.mdpro4": 107,
-            "zh": 0
+            "zh": 1
           },
           "desc": {
             "translations": 4210,
             "mdpro4": 96,
             "alias.mdpro4": 107,
-            "zh": 11
+            "zh": 12
           }
         },
         "es": {
@@ -232,7 +158,7 @@
             "en.translations": 1054,
             "en.mdpro4": 30,
             "en.alias.mdpro4": 36,
-            "zh": 0
+            "zh": 1
           },
           "desc": {
             "translations": 483,
@@ -242,7 +168,7 @@
             "en.translations": 26,
             "en.mdpro4": 0,
             "en.alias.mdpro4": 0,
-            "zh": 11
+            "zh": 12
           },
           "telltales": {
             "count": 761,
@@ -270,33 +196,33 @@
         ]
       },
       "effectStrings": {
-        "total": 6067,
+        "total": 6069,
         "en": {
-          "replaced": 4864,
-          "nonChinese": 6029,
+          "replaced": 4865,
+          "nonChinese": 6030,
           "sources": {
-            "dictionary": 3822,
+            "dictionary": 3823,
             "mdpro4": 1042,
             "mdpro4.en": 0,
             "original": 1165,
-            "zh": 38
+            "zh": 39
           }
         },
         "es": {
-          "replaced": 4863,
-          "nonChinese": 6028,
+          "replaced": 4864,
+          "nonChinese": 6029,
           "sources": {
-            "dictionary": 3808,
+            "dictionary": 3809,
             "mdpro4": 1050,
             "mdpro4.en": 5,
             "original": 1165,
-            "zh": 39
+            "zh": 40
           }
         }
       },
       "alternate": {
         "rows": 750,
-        "status": "changed"
+        "status": "unchanged"
       },
       "renumbered": {
         "admitted": [
@@ -331,48 +257,18 @@
     }
   ],
   "events": {
-    "cardsAdded": [],
-    "cardsRemoved": [],
-    "translationsAdded": [
+    "cardsAdded": [
       {
-        "id": "120313017",
-        "zh": "红月之吸血鬼婴儿",
-        "en": "Vampire Baby of the Red Moon",
-        "es": null
-      },
-      {
-        "id": "120313018",
-        "zh": "吸血鬼幼龙",
-        "en": "Vampire Drake",
-        "es": null
-      },
-      {
-        "id": "120313020",
-        "zh": "吸血鬼原型",
-        "en": "Vampire Origin",
-        "es": null
-      },
-      {
-        "id": "120313056",
-        "zh": "吸血鬼生成",
-        "en": "Vampire Generate",
-        "es": null
-      },
-      {
-        "id": "120313057",
-        "zh": "吸血鬼的魔眼",
-        "en": "Vampire's Mystical Eyes",
-        "es": null
-      },
-      {
-        "id": "120313064",
-        "zh": "吸血鬼的门徒",
-        "en": "Disciple of Vampire",
+        "id": "120313027",
+        "zh": "艺术天使·视音连接线",
+        "en": null,
         "es": null
       }
     ],
+    "cardsRemoved": [],
+    "translationsAdded": [],
     "unresolved": {
-      "count": 135,
+      "count": 136,
       "sample": [
         "120181011",
         "120195004",
