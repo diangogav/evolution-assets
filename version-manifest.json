@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:39:48.322Z",
+  "generatedAt": "2027-01-01T15:56:12.668Z",
   "assets": {
     "cdb:base:en": {
       "path": "cdb/base.en.cdb.gz",
@@ -54,33 +54,33 @@
     },
     "cdb:prerelease": {
       "path": "cdb/prerelease.cdb.gz",
-      "sha256": "efcefae6a98aa5d85836b76d562caf83ea04b5f1f51d33bef53eb23689e46697",
+      "sha256": "8e235490cfc3967294410fa903043969de864425fab4111f982c37da221c459c",
       "bytes": 69632,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-31T15:31:14.157Z",
-      "commitSha": "91c9e6f60d63fe6983996131eeea5963e12bd25d",
-      "commitDate": "2026-12-30T15:21:30Z"
+      "mirroredAt": "2027-01-01T15:56:12.668Z",
+      "commitSha": "2b4ae58421c5471db31988c44e22f5ce71b907bd",
+      "commitDate": "2026-12-31T15:31:14Z"
     },
     "cdb:prerelease:en": {
       "path": "cdb/prerelease.en.cdb.gz",
-      "sha256": "623ae5b8bb999a24499704b0a1731996714d7433440b986b804cb1ef13e90c67",
+      "sha256": "c694c0d3ed6a1e8c655411f8e9c742c208a59f01ce9a3d57038a8179b7cf62fe",
       "bytes": 73728,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-31T15:31:14.157Z",
-      "commitSha": "91c9e6f60d63fe6983996131eeea5963e12bd25d",
-      "commitDate": "2026-12-30T15:21:30Z"
+      "mirroredAt": "2027-01-01T15:56:12.668Z",
+      "commitSha": "2b4ae58421c5471db31988c44e22f5ce71b907bd",
+      "commitDate": "2026-12-31T15:31:14Z"
     },
     "cdb:prerelease:es": {
       "path": "cdb/prerelease.es.cdb.gz",
-      "sha256": "4747d827e830eae30f72c578085059328e0862bbaf780ddbcd2c36d0b40308b6",
+      "sha256": "03904e6556b9b9a9682a0350d5c5bbedada516fdbd20c1f05f90df94a298c1fc",
       "bytes": 81920,
       "upstreamUrl": null,
       "upstreamLastModified": null,
-      "mirroredAt": "2026-12-31T15:31:14.157Z",
-      "commitSha": "91c9e6f60d63fe6983996131eeea5963e12bd25d",
-      "commitDate": "2026-12-30T15:21:30Z"
+      "mirroredAt": "2027-01-01T15:56:12.668Z",
+      "commitSha": "2b4ae58421c5471db31988c44e22f5ce71b907bd",
+      "commitDate": "2026-12-31T15:31:14Z"
     },
     "lflist:evolution:genesys": {
       "path": "lflist/genesys.lflist.conf",
