@@ -27759,6 +27759,14 @@
     "es_lore": "",
     "es_req": ""
   },
+  "120313027": {
+    "en": "Art Angel Buzzconnector",
+    "en_lore": "Special Summon 1 \"Art Angel Metal Position\" or 1 DARK Attribute Fairy Type Normal Monster from your Graveyard face-up to your field. Then, you can change 1 face-up monster on your opponent's field to face-down Defense Position.",
+    "en_req": "Pay 1000 LP.",
+    "es": "",
+    "es_lore": "",
+    "es_req": ""
+  },
   "120313036": {
     "en": "Prodigy Phrase the Ode to the Colors of the Moon",
     "en_lore": "Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\".",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "rush",
-  "generatedAt": "2027-01-01T14:39:48.432Z",
-  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/53153121967",
+  "generatedAt": "2027-01-02T13:13:05.687Z",
+  "runUrl": "https://github.com/diangogav/evolution-assets/actions/runs/53302169131",
   "steps": [
     {
       "step": "check-mdpro4",
@@ -41,8 +41,13 @@
     },
     {
       "step": "resolve-pages",
-      "status": "unchanged",
-      "mapped": [],
+      "status": "changed",
+      "mapped": [
+        {
+          "id": "120313027",
+          "title": "Art Angel Buzzconnector"
+        }
+      ],
       "unresolved": {
         "count": 136,
         "sample": [
@@ -97,17 +102,19 @@
     },
     {
       "step": "fetch-translations",
-      "status": "unchanged",
-      "gained": [],
+      "status": "changed",
+      "gained": [
+        "120313027"
+      ],
       "missing": [
         "Dynamight Dino Dynamix",
         "Dynamail Dino Dynamix"
       ],
-      "entries": 3486,
+      "entries": 3487,
       "coverage": {
-        "en": 3486,
-        "en_lore": 3479,
-        "en_req": 3050,
+        "en": 3487,
+        "en_lore": 3480,
+        "en_req": 3051,
         "es": 529,
         "es_lore": 419,
         "es_req": 302
@@ -124,7 +131,7 @@
           },
           {
             "name": "RD Patch.cdb",
-            "rows": 84
+            "rows": 85
           },
           {
             "name": "RD Alternate.cdb",
@@ -132,18 +139,18 @@
           }
         ],
         "aliasRows": 750,
-        "total": 4425
+        "total": 4426
       },
       "variants": {
         "en": {
           "name": {
-            "translations": 4219,
+            "translations": 4220,
             "mdpro4": 98,
             "alias.mdpro4": 107,
             "zh": 1
           },
           "desc": {
-            "translations": 4210,
+            "translations": 4211,
             "mdpro4": 96,
             "alias.mdpro4": 107,
             "zh": 12
@@ -155,7 +162,7 @@
             "base": 420,
             "mdpro4": 2198,
             "alias.mdpro4": 83,
-            "en.translations": 1054,
+            "en.translations": 1055,
             "en.mdpro4": 30,
             "en.alias.mdpro4": 36,
             "zh": 1
@@ -165,7 +172,7 @@
             "base": 120,
             "mdpro4": 3662,
             "alias.mdpro4": 122,
-            "en.translations": 26,
+            "en.translations": 27,
             "en.mdpro4": 0,
             "en.alias.mdpro4": 0,
             "zh": 12
@@ -196,12 +203,12 @@
         ]
       },
       "effectStrings": {
-        "total": 6069,
+        "total": 6071,
         "en": {
-          "replaced": 4865,
-          "nonChinese": 6030,
+          "replaced": 4867,
+          "nonChinese": 6032,
           "sources": {
-            "dictionary": 3823,
+            "dictionary": 3825,
             "mdpro4": 1042,
             "mdpro4.en": 0,
             "original": 1165,
@@ -209,10 +216,10 @@
           }
         },
         "es": {
-          "replaced": 4864,
-          "nonChinese": 6029,
+          "replaced": 4866,
+          "nonChinese": 6031,
           "sources": {
-            "dictionary": 3809,
+            "dictionary": 3811,
             "mdpro4": 1050,
             "mdpro4.en": 5,
             "original": 1165,
@@ -259,14 +266,21 @@
   "events": {
     "cardsAdded": [
       {
-        "id": "120313027",
-        "zh": "艺术天使·视音连接线",
+        "id": "120313031",
+        "zh": "邮件铠女",
         "en": null,
         "es": null
       }
     ],
     "cardsRemoved": [],
-    "translationsAdded": [],
+    "translationsAdded": [
+      {
+        "id": "120313027",
+        "zh": "艺术天使·视音连接线",
+        "en": "Art Angel Buzzconnector",
+        "es": null
+      }
+    ],
     "unresolved": {
       "count": 136,
       "sample": [
